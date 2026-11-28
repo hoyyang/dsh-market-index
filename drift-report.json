@@ -1,27 +1,48 @@
 {
-  "generated_at": "2026-11-28T10:04:37.003Z",
-  "count": 3,
+  "generated_at": "2026-11-28T18:54:10.575Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "linhuanwen/dsh-plugin-agent-browser",
-      "previous": "document",
+      "full_name": "1624318455/dsh-plugin-tts",
+      "previous": "other",
       "current": "web-ui",
-      "desc_now": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（快照 / 点选与框选 / 页面阅读 / 表单批量填写 / 批量上传下载 / 标签页 / 拖拽 / 落点痕迹 / 动作时间线 / 网络与 console 尾巴）+ 人机验证交接",
-      "desc_prev": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：18 个 browser_* 工具（快照 / 点选与框选 / 页面文字与表格阅读 / 标签页 / 拖拽 / 页面内落点痕迹 / 动作时间线 / 网络与 console 尾巴）+ 人机验证交接"
+      "desc_now": "Read DSH replies aloud — 7 TTS backends: Edge, Google Cloud, RVC, Index-TTS2, Breeze TTS 2, CosyVoice, GPT-SoVITS. One panel, local cloning, streaming.",
+      "desc_prev": "Read DeepSeek Harness replies aloud — zero-config Edge TTS, local voice cloning when you want it. Gapless long reads."
+    },
+    {
+      "full_name": "linhuanwen/dsh-plugin-agent-browser",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（预算感知快照 / 多标签定向与读并行 / 点选与框选 / 页面阅读 / 表单批量填写 / 批量上传下载 / 拖拽 / 落点痕迹 / 动作时间线 / 网络与 console 尾巴）+ 人机验证交接",
+      "desc_prev": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（快照 / 点选与框选 / 页面阅读 / 表单批量填写 / 批量上传下载 / 标签页 / 拖拽 / 落点痕迹 / 动作时间线 / 网络与 console 尾巴）+ 人机验证交接"
+    },
+    {
+      "full_name": "Ryuu-64/dsh-find-all",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Full-text conversation search for DeepSeek Harness. Search across workspaces, keep results in the right sidebar, and jump to the original message.",
+      "desc_prev": "Search saved conversation titles and messages across DeepSeek Harness (DSH) workspaces, with Ctrl+F / Cmd+F inside the current chat."
+    },
+    {
+      "full_name": "kirkchinese/harness-forge",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Use your Claude Code, Codex and OpenCode plugins and settings in DeepSeek Harness (DSH). 在 DeepSeek Harness 里使用你的 Claude Code、Codex 和 OpenCode 插件与设置。",
+      "desc_prev": null
+    },
+    {
+      "full_name": "54dsb1/dsh-stream-agent",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness single-stream agent plugin: streaming tool calls, context compaction, token budgets, prefix-cache-aware requests, and PTC-compatible code execution.",
+      "desc_prev": "[Based on github program xuxiang-thinkflow]针对deepseekharness推理优化插件，大幅60%以上节省token消耗。"
     },
     {
       "full_name": "egg2023001-cmd/dsh-fish-pay-counter",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "摸鱼发薪局 · DSH 摸鱼桌宠。等 AI 干活时，点一下金鱼放烟花，右键喂宠物、戳泡泡。想看钱涨？填班表就能估算今天的工资。",
-      "desc_prev": "摸鱼发薪局：左键点鱼放烟花，右键喂鱼或在 DSH 工作台上戳泡泡。"
-    },
-    {
-      "full_name": "WantToSnuggle/dsh-cocos-workbench",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH 插件：在 DSH 里驱动 Cocos Creator 4 项目——建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。",
-      "desc_prev": null
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "摸鱼发薪局 · DSH 工作台桌宠。摸摸鱼背放烟花，甩竿捞班味，金漂一钩捞两件。另有戳泡泡、换装和每日新梗。",
+      "desc_prev": "摸鱼发薪局 · DSH 摸鱼桌宠。等 AI 干活时，点一下金鱼放烟花，右键喂宠物、戳泡泡。想看钱涨？填班表就能估算今天的工资。"
     }
   ]
 }
