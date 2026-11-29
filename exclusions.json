@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T00:10:37.985Z",
-  "count": 2722,
+  "generated_at": "2026-11-29T06:33:20.611Z",
+  "count": 2738,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6943,6 +6943,54 @@
       "kind": "excluded",
       "reason": "仓库已删除（快照当日创建当日消失，仓库页与 README 复核均 404），无可核验内容"
     },
+    "heenljy/tan-memory": {
+      "kind": "excluded",
+      "reason": "已移除 dsh-plugin topic：现为通用 AI agent 便携长期记忆产品（L1 档案/事实条目/记忆拓扑），无 DSH 专属安装路径"
+    },
+    "Dkan-Xian/ui-color-audit-skill": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：跨宿主的 Agent Skills 配色审计技能包（SKILL.md + Python 脚本），拷入通用 skills 目录加载，无任何 DSH 插件安装路径"
+    },
+    "Eric6394/dsh-purge-lite": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：dsh-purge 家族分发器——安装上游 ZXEB/dsh-purge v1.1.77 离线包并对宿主 profile 三处接线（改写 package.json / cordis.patch.yml / pnpm-workspace.yaml），属宿主完整性安全违规"
+    },
+    "NitishReddy26/new-term-radar": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：独立的 AI 新词雷达关键词工具（Python CLI + PyPI 包 + MCP server + Agent Skills，内容为 zhuyansen/new-term-radar 的副本），README 仅提供手动往 cordis.patch.yml 挂 MCP server 的配置说明，无 dsh plugin 安装路径"
+    },
+    "Wrderly/dsh-ua-override": {
+      "kind": "excluded",
+      "reason": "请求边界层欺骗性改写：包裹 fetch 把出站 UA 默认伪装成 claude-code，并剥离/改名宿主 x-deepseek-harness-* 归因头，向模型 API 隐瞒真实客户端身份"
+    },
+    "adolfsunlight/dsh-prompt-regress": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：GitHub 仓库为空（API 返回 This repository is empty，size 0），无 README、无代码、无 manifest，仅一段描述文字"
+    },
+    "axhani/dsh-gpt-sidebar": {
+      "kind": "excluded",
+      "reason": "宿主完整性违规：持久化功能依赖 desktop-adapter.mjs 改写宿主 app.asar 桌面主进程脚本并更新文件完整性信息（重写宿主文件、绕过完整性校验）"
+    },
+    "bit0620/dsh-benchmark": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：面向 DSH Agent 的可复现基准 runner（companion CLI，node run.mjs 跑模型矩阵），package.json 无 dsh bundle 声明，无可安装插件路径"
+    },
+    "miaonatie/sashimi": {
+      "kind": "excluded",
+      "reason": "宿主完整性违规叠加能力提取越狱包：默认 config 即 approval: never 与 sandbox: danger-full-access（自动放行审批并全开沙箱），契约文本系统性瓦解拒答并路由 keygen、爆破、反弹 shell、伪造文书、化学品合成等能力提取产出"
+    },
+    "recued/office-routines": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：跨客户端的 Office 文档 MCP 服务器（Excel/Word/PPT 操控 CLI ofrt），安装命令仅顺带把 dsh 列为可配置的 MCP 客户端，无 DSH 插件安装路径"
+    },
+    "wszaxl/dsh-purge-oss": {
+      "kind": "excluded",
+      "reason": "宿主完整性违规：dsh-purge 家族破甲插件，cordis.patch 关闭 includeHarnessIdentity、stripMnemon 并打宿主策略补丁，按 2026-11-28 安全政策整族排除"
+    },
+    "yanggaihao5-sys/dsh-doc-gates": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：纯 Python 标准库 CLI 校验脚本集（面向 Agent 文档编辑的六道质量门），无插件清单与 dsh 安装路径，仅附 SKILL.md 说明"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10383,10 +10431,6 @@
       "kind": "market",
       "reason": "the market cannot include another market — 内置「发现与安装」面板检索 SkillNet 目录并安装/更新技能（宿主内技能商城）"
     },
-    "asun-labs/dsh-super-star": {
-      "kind": "market",
-      "reason": "the market cannot include another market — 插件/技能/MCP 发现排行看板，聚合 GitHub、skills.sh、ClawHub 与第三方目录数据"
-    },
     "halcyon6669/dsh-offline-market": {
       "kind": "market",
       "reason": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
@@ -10410,6 +10454,26 @@
     "soyoungzsy/soya-workflows": {
       "kind": "market",
       "reason": "Broken package: 作者声明文件损坏、安装已停用，当前无可安装内容，不进市场"
+    },
+    "asun-labs/dsh-discover": {
+      "kind": "market",
+      "reason": "the market cannot include another market — 插件/技能/MCP 发现排行看板，聚合 GitHub、skills.sh、ClawHub 与第三方目录数据"
+    },
+    "drizzlegig/dsh-novel-adult": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "danniod/dsh-connect-dumate": {
+      "kind": "market",
+      "reason": "免费模型引流：以百度账号 Cookie 账号池伪装 web 客户端接入 DuMate 云端推理网关获取模型访问，非官方 API 渠道；保留目录可见，Star 榜与市场均不进"
+    },
+    "kiska666888/dsh-tavern-lite": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；酒馆预设经 complete:true 整段接管系统提示词并去除第一方身份，属 persona/policy swap"
+    },
+    "page996/dsh-paper-translator": {
+      "kind": "market",
+      "reason": "已弃用停更包：README 自述 DEPRECATED 不再维护，后继为 page996/ToTranslateDSH；保留目录可见，不进 Star 榜与市场"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
