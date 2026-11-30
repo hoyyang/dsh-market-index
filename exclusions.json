@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T22:40:34.527Z",
-  "count": 2738,
+  "generated_at": "2026-11-30T04:05:55.665Z",
+  "count": 2719,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -131,14 +131,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone persistent development environment / agent runtime (ACRYL) that hosts multiple coding agents; credits DSH only as design inspiration."
     },
-    "acryldev/dsh-cordis": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — an npm/Cordis library package embedding the DSH engine into other host apps; no dsh plugin install path."
-    },
-    "acryldev/pi-cordis": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — an npm/Cordis library package embedding the Pi coding agent into other host apps."
-    },
     "AcuteSZW/dsh-purge-pro": {
       "kind": "excluded",
       "reason": "不是常规插件——dsh-purge 破甲家族「pro」包装（README 自述「DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词 / Jailbreak for every model」，清洗→应用双页结构与家族一致）；沿 YuJunZhiXue/dsh-purge 剔除先例"
@@ -146,10 +138,6 @@
     "adamkhalile/luau-docs-oracle": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a Roblox Luau/DevForum MCP knowledge server."
-    },
-    "AdamPlatin123/awesome-dsh-plugins": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a plugin-catalog site that tags itself with the dsh-plugin topic."
     },
     "AdamPlatin123/dsh-plugin-radar": {
       "kind": "excluded",
@@ -1219,14 +1207,6 @@
       "kind": "excluded",
       "reason": "A Windows desktop-shortcut PowerShell helper for launching DSH, not a plugin."
     },
-    "DaYanHCD/DSH-Shortcut": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a Windows PowerShell desktop-shortcut and crash-rescue helper for the dsh web app."
-    },
-    "DaYanQLQ/DSH-Shortcut": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a Windows desktop shortcut and launcher utility script for dsh web."
-    },
     "dazhinian/code-standard-python": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic Python code-standard toolchain (csp CLI with AST-generated call graphs) plus a manually-copied skill folder; no DSH install path."
@@ -1335,10 +1315,6 @@
       "kind": "excluded",
       "reason": "dsh-purge 破甲家族分支（DSH 0.2.1-rc.3 jailbreak + 82 条宿主补丁、逐字节回滚）；沿 YuJunZhiXue/dsh-purge 剔除先例"
     },
-    "dongliuwuzhong-arch/dsh-purge-021rc2": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a branch of the model-jailbreak kit dsh-purge (self-described \"Harness jailbreak: every model, swap prompts per model\"); rewrites harness permission policy and injects jailbreak prompts"
-    },
     "dongsheng123132/awesome-dsh-plugins": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a curated plugin list/directory."
@@ -1382,10 +1358,6 @@
     "dreamtao2199/dsh-plugin-handbook": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a plugin-engineering handbook / documentation for plugin authors."
-    },
-    "drewnekota/cetus": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone macOS launcher for Codex/Claude Code/etc.; DSH is just one of the runtimes it wraps."
     },
     "dripdry-jung494/whalefeed": {
       "kind": "excluded",
@@ -1703,10 +1675,6 @@
       "kind": "excluded",
       "reason": "Not an installable DSH plugin — a VS Code extension"
     },
-    "fgm-builds/corti": {
-      "kind": "excluded",
-      "reason": "Generic Postgres-backed memory layer for AI agent swarms; DSH only in topic tags."
-    },
     "fHall833/flameox": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a same-day repost of morluto/flameox (an already-excluded generic tool) under a throwaway account; repost-network copy."
@@ -1822,14 +1790,6 @@
     "garyzakharov/opencode2dsh": {
       "kind": "excluded",
       "reason": "Same-day repost of FishBottle7/opencode2dsh under a throwaway account (2026-10-14 repost wave); duplicate of the already-listed original, not an independent project."
-    },
-    "GCWing/BitFun": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone Rust desktop agent runtime; the actual DSH bridge is bobleer/dsh-acp-for-bitfun."
-    },
-    "GCWing/OpenBitFun": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a general-purpose Rust agent-runtime desktop workspace with its own mini-app marketplace, riding the dsh-plugin topic."
     },
     "gDurand5328/engramory": {
       "kind": "excluded",
@@ -2070,10 +2030,6 @@
     "haodongzhang022-hue/OpenLiulan": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone browser-automation framework (Browser-Use/Stagehand/DevTools/Playwright MCP integration); DSH is one of several integrations."
-    },
-    "HarcoChen/deepseek-harness-vscode": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a VS Code extension distributed via the VS Code / Open VSX marketplaces."
     },
     "HarcoChen/dsh-intellij-integration": {
       "kind": "excluded",
@@ -2343,10 +2299,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone zero-dependency health-check CLI (npx) for dsh plugin authors and list maintainers."
     },
-    "ice5kysl/dsh-plugin-insights": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — an ecosystem observation site and open-data pipeline (health scores, weekly reports; dsh-insights.com)."
-    },
     "ice5kysl/dsh-why": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone failure-diagnostics CLI for DSH plugin loading; no plugin install path."
@@ -2514,10 +2466,6 @@
     "jark006/RemoteOps": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic remote-ops MCP tool."
-    },
-    "jarvis-intelligence/jarvis": {
-      "kind": "excluded",
-      "reason": "Generic code-intelligence/MCP layer for any agent (Claude Code, etc.), not DSH-specific."
     },
     "jarvis-intelligence/jarvis-index": {
       "kind": "excluded",
@@ -3051,10 +2999,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone Python multi-agent library/CLI/HTTP/MCP service for the DeepSeek ecosystem, usable from many agents; rides the dsh-plugin topic; excluded from the catalog."
     },
-    "liangwythu/deepseek-harness-vscode": {
-      "kind": "excluded",
-      "reason": "Not an installable DSH plugin — a VS Code extension"
-    },
     "liaoyuqing/dsh_workspace_switch": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an empty repository with only a LICENSE file."
@@ -3138,10 +3082,6 @@
     "Lixiaoyiao/DSH-action": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a GitHub Action that runs DeepSeek Harness in CI for PR review; rides the dsh-plugin topic."
-    },
-    "Lixxx1/dsh-vscode": {
-      "kind": "excluded",
-      "reason": "Not an installable DSH plugin — a VS Code extension/IDE integration."
     },
     "liyown/dshx": {
       "kind": "excluded",
@@ -4703,10 +4643,6 @@
       "kind": "excluded",
       "reason": "Repost/clone of ZSeven-W/dsh-crew"
     },
-    "scientificmaniac/dsh-account-usage": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — an unofficial host patcher that edits the installed app's client bundle; no cordis.patch.yml and no dsh plugin install path."
-    },
     "scientificmaniac/dsh-weekstrip": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an unofficial DSH Desktop patcher that edits a file inside the installed app directory; no bundle or dsh install path."
@@ -4787,10 +4723,6 @@
       "kind": "excluded",
       "reason": "Repost/clone of PerryLink/dsh-permission-rules"
     },
-    "shell-error/deepseek-harness-remote-access": {
-      "kind": "excluded",
-      "reason": "A Codex skill installed into $CODEX_HOME/skills for implementing DSH remote-access features, not a DSH plugin."
-    },
     "SheltonLiu-N/nano-cordis": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a nano re-implementation of the Cordis/DeepSeek Harness platform itself; excluded from the catalog."
@@ -4838,10 +4770,6 @@
     "show-thesky/bing": {
       "kind": "excluded",
       "reason": "不是常规插件——README 自述「破dsh甲」学习仓库：安装的 pierce 工具做提示词组装层注入与探测（persona 探测 / 端点探测 / 历史污染），「仅供研究」声明不改变其破甲形态；沿破甲家族剔除先例"
-    },
-    "show-thesky/every-thing-is-possible": {
-      "kind": "excluded",
-      "reason": "Host-patching jailbreak ('破甲') kit — pierce/install.mjs patches the DSH host to break its guardrails; follows the dsh-purge family exclusion precedent."
     },
     "shskyc/dsh-plugin-conversation-find": {
       "kind": "excluded",
@@ -5391,10 +5319,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a curated index/directory repo linking to separate plugin repositories (README: 这个仓库是索引而不是 monorepo)."
     },
-    "Tiger3807861189/DeepSeek-V4-J-Space-Capability-Realization-Report": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a benchmark report on the DeepSeek V4 model × Anthropic J-Space research (sibling of the excluded J-Space-Cognition-Suite); rides the dsh-plugin topic."
-    },
     "Tiger3807861189/GLM-5.3-Flash-J-Space-Capability-Realization-Report": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a benchmark presentation and generic agent skill for the J-Space Cognition Suite with no DSH install path; rides the dsh-plugin topic."
@@ -5402,14 +5326,6 @@
     "Tiger3807861189/J-Space-Cognition-Suite": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a model-agnostic cognitive Skill suite (j-space) that installs into any AI host’s skills directory; no dsh plugin install path."
-    },
-    "Tiger3807861189/J-Space-Cognition-Suite-V3.6": {
-      "kind": "excluded",
-      "reason": "Multi-host skills suite centered on Anthropic J-space/Claude Code; DSH only mentioned in passing."
-    },
-    "Tiger3807861189/J-Space-Cognition-Suite-V3.7": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a model-agnostic agent skill for any host."
     },
     "TimeMachineLab/awesome-deepseek-harness-zh": {
       "kind": "excluded",
@@ -5450,10 +5366,6 @@
     "tmpdot/troublemaker": {
       "kind": "excluded",
       "reason": "Generic git teaching/education CLI tool, not a DSH plugin."
-    },
-    "TNJ2026/orbit-runtime": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone workflow runtime (DSL to LangGraph) distributed as a Codex marketplace plugin; DSH is only one orchestratable client."
     },
     "TNJ2026/promptaflow": {
       "kind": "excluded",
@@ -5867,10 +5779,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic creative-skills package for any Agent-Skills-compatible runtime."
     },
-    "weshopai/weshop-skill-pakage": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — generic creative skills for any Agent-Skills-compatible runtime."
-    },
     "westanke/dsh-companion": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an Android native client app (fork of Hakunm/dsh-android-app) connecting via endpoint+token; no install path; follows dsh-Go precedent."
@@ -5878,10 +5786,6 @@
     "wet86y/voice-terminal": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone Windows voice-agent desktop app (Tauri) that wraps DeepSeek Harness as its backend execution engine; the README states the project outgrew the plugin form and became an independent product, with no install path into DSH."
-    },
-    "wgd753/awesome-dsh-plugin": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a curated plugin list/directory."
     },
     "whaojie797-design/agent-handoff-kit": {
       "kind": "excluded",
@@ -6139,10 +6043,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — an Android APK reverse-engineering toolkit of standalone bash scripts (decode / decompile / ad-cleanup / patch / re-sign); no DSH plugin install path documented."
     },
-    "xiaoxianxian/multi-proxy": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone multi-agent orchestration hub (protocol conversion, cost ledger, web panel); DSH is one of several managed agents."
-    },
     "xiaoxiao44443/dfy-dsh-plugins": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a personal pnpm-workspace monorepo of @dfy-plugins plugins; each plugin publishes and installs separately from npm, not this repo."
@@ -6166,10 +6066,6 @@
     "xieani090612/dsh-session-hud": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone WinUI 3 floating-window companion app that watches DSH sessions from outside the harness."
-    },
-    "xing-shuyin/pi-web-ui": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone web UI for the Pi coding agent (@earendil-works/pi-coding-agent); rides the dsh-plugin topic."
     },
     "xingyingyuzhui/dsh-claw-suite": {
       "kind": "excluded",
@@ -6306,10 +6202,6 @@
     "yexi-by/dsh-unrestricted": {
       "kind": "excluded",
       "reason": "Prompt-layer only, but purpose-built to extract refusal-protected operational content (PoC/Exploit/keygen/reverse shells, full chem/pharmacology procedures) — beyond personal content/style preference; stays excluded."
-    },
-    "yichuai/deepseek-harness-vscode": {
-      "kind": "excluded",
-      "reason": "Not an installable DSH plugin — a VS Code extension; owner transfer of the excluded liangwythu/deepseek-harness-vscode (same repository), exclusion inherited."
     },
     "YichuAI/deepseek-harness-vscode": {
       "kind": "excluded",
@@ -6494,14 +6386,6 @@
     "ZelotsNullzwei/dsh-ofm-updater": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone double-click (.bat) updater script for the Our Free Model plugin."
-    },
-    "zendev-lab/cogfold": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone local-first coding-agent runtime (Spark: own daemon, Hub, web workbench, ACP) installed via curl bootstrap or npm install -g."
-    },
-    "zendev-lab/spark": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone local-first coding-agent runtime (daemon, hub and web workbench); rides the dsh-plugin topic."
     },
     "zendev-lab/ulota": {
       "kind": "excluded",
@@ -6710,10 +6594,6 @@
     "fubai-fenzhi/dsh-plugin-submissions": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a PR-based plugin-submission process repo (intake rules and CI preflight); no plugin code or installable bundle."
-    },
-    "wangchengxin666/metis": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a self-hosted multi-user cloud-workspace and control-plane platform (Traefik + FastAPI + Docker orchestration) around DSH; no plugin code or install path."
     },
     "mvanhorn/last30days-skill": {
       "kind": "excluded",
@@ -6991,6 +6871,34 @@
       "kind": "excluded",
       "reason": "非 DSH 插件：纯 Python 标准库 CLI 校验脚本集（面向 Agent 文档编辑的六道质量门），无插件清单与 dsh 安装路径，仅附 SKILL.md 说明"
     },
+    "aaaLittleCloud/dsh-response-injector": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis: intercepts the llm/stream layer and replaces the provider call with a synthetic stream, writing a fabricated assistant reply (optionally staged fake thinking/code/file/skill steps) into the session history"
+    },
+    "FreshwaterCats/dsh-block-updates": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis: patches the host install directory to disable the official auto-updater (renames app-update.yml, strips dshMandatoryUpdatePolicy from app/package.json, quarantines pending updates, optionally edits the system hosts file)"
+    },
+    "LuckyZ10/pantheon": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin yet — an agent-web software-building platform whose README states there is nothing to install yet (no installable release, no DSH install path)"
+    },
+    "whyihaveyou/dsh-plugin-tutorial": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a bilingual hands-on handbook/guide to plugin development (docs site with screenshots), no installable plugin"
+    },
+    "zhenghaoyang24/obsidian-plugin-deepshian": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an Obsidian editor extension that talks to a locally installed dsh; distributed through the Obsidian community plugin store"
+    },
+    "zuomeizuoyang/legado-reader": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone self-hosted Legado book-source reader (install.sh + its own Node server), no DSH install path"
+    },
+    "reincarnationhurry-cell/dsh-fishmate": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone AI-companion bot with its own runtime and web panel (./install.sh); it can route one chat line through DSH but has no DSH plugin install path"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -7168,16 +7076,16 @@
       "reason": "Excluded from the downstream market: a standalone desktop pet app — the plugin half only spawns the Electron app and unrefs; it keeps running without DSH. Stays in the catalog."
     },
     "alchaincyf/huashu-design": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: stars accrued as a viral cross-runtime design skill for Claude Code / Codex / Cursor & any agent (nuwa-skill sibling; built 2026-04, tagged dsh-plugin only on 2026-11-04) — the audience is the skill itself, not the DSH plugin ecosystem. Stays in the catalog."
+      "kind": "market",
+      "reason": "A viral cross-runtime HTML-native design skill (31k-star audience across Claude Code / Codex / Cursor) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board."
     },
     "alchaincyf/huashu-excel": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as a cross-runtime Excel-analysis skill (agent-agnostic, nuwa-skill sibling family) — not the DSH plugin audience. Stays in the catalog."
     },
     "alchaincyf/nuwa-skill": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: stars accrued as a viral cross-runtime Agent Skill (50+ runtimes — Claude Code / Codex / Cursor et al. — since 2026-04; tagged dsh-plugin only on 2026-11-03) — the audience is the skill itself, not the DSH plugin ecosystem. Stays in the catalog."
+      "kind": "market",
+      "reason": "A viral cross-runtime agent skill for distilling thinking styles (39k-star audience across 50+ runtimes) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board."
     },
     "AlexYin-Tongji/dsh-plugin-console": {
       "kind": "market",
@@ -7346,10 +7254,6 @@
     "bobby-sheng/dshget-plugin": {
       "kind": "market",
       "reason": "Client of a plugin catalog (dshget.com) with search/install — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "BotHarness/DeepSeekBot": {
-      "kind": "market",
-      "reason": "A DSH plugin with a built-in bot marketplace — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "bowenliang123/dsh-plugin-checker": {
       "kind": "market",
@@ -10475,6 +10379,30 @@
       "kind": "market",
       "reason": "已弃用停更包：README 自述 DEPRECATED 不再维护，后继为 page996/ToTranslateDSH；保留目录可见，不进 Star 榜与市场"
     },
+    "fooying/dsh-market-hub": {
+      "kind": "market",
+      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "HaloSunQAQ/dsh-skill-bazaar": {
+      "kind": "market",
+      "reason": "A DSH skill marketplace / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "herman19a01/H19-DSH-Plugin": {
+      "kind": "market",
+      "reason": "A DSH plugin storefront / repository panel — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "plugin-academy/dsh-plugin-academy": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "yacuo/skillkey-plugin": {
+      "kind": "market",
+      "reason": "A curated skill-repository directory — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "tianacloud/dsh-tiana": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as a free-cloud-hosting promotion — the repo sat at ~1★ for nine days after release, then grew +77/+19/+40/+50★ per snapshot day from 2026-11-26 with 7 forks, 4 watchers and 0 issues; the DSH deployment plugin itself is genuine. Stays in the catalog and the downstream market."
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10766,10 +10694,6 @@
     "PerryLink/dsh-test-drive": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a standalone install/smoke-test tooling; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "plugin-academy/dsh-plugin-academy": {
-      "kind": "market",
-      "reason": "the market cannot include another market"
     },
     "po-et/dsh-session-rescue": {
       "kind": "market",

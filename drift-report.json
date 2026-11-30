@@ -1,62 +1,13 @@
 {
-  "generated_at": "2026-11-29T18:56:25.107Z",
-  "count": 8,
+  "generated_at": "2026-11-30T04:05:53.391Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "fyjgtddco/DSH-SW-and-CAD",
-      "previous": "memory",
+      "full_name": "project-felys/dsh-background-image",
+      "previous": "other",
       "current": "web-ui",
-      "desc_now": "将你的DeepSeek Harenss变成一个专业级的覆盖设计方案到建模到仿真的工程Agent，并且完全免费。                        Turn your DeepSeek Harness into a professional-grade engineering agent for coverage design, modeling, and simulation, completely free of charge.",
-      "desc_prev": "（不是不更新了，只是目前在看论文和学习相关知识，所以会极慢更的）担心AI在SW上面画的好看，实际组装又是另外一个事故？有这个项目在！材料、力学、规范三重校核，凭可追溯证据交付工图。让AI画的图真正能进入工程世界，而不是只是一个漂亮的玩具"
-    },
-    {
-      "full_name": "scifmat/dsh-bidgenie",
-      "previous": "web-ui",
-      "current": "document",
-      "desc_now": "BidGenie 是 DSH（DeepSeek Harness） 的投标技术方案插件：读取招标文件，提取关键信息，生成大纲与正文，完成审查与优化，最后导出可直接交付的 Word。",
-      "desc_prev": "BidGenie 是专为 DSH（DeepSeek Harness）打造的投标技术方案撰写插件。作为投标专员，我们深知写标书的痛苦，因此它被设计成一个具备高智能、工程化、防漏项、可随时中断并恢复的技术标撰写智能体"
-    },
-    {
-      "full_name": "BNViking/dsh-diagram-design",
-      "previous": "document",
-      "current": "vision",
-      "desc_now": "Self-provisioning DeepSeek Harness bundle for the diagram-design skill: 52 diagram types, draw.io/Mermaid import, SVG/PNG/PDF export, inline diagrams in chat.",
-      "desc_prev": "Установщик скилла diagram-design для DeepSeek Harness: 52 типа диаграмм, импорт draw.io/Mermaid/Excalidraw/PlantUML, экспорт SVG/PNG/PDF. Само-провижининг, без форка апстрима."
-    },
-    {
-      "full_name": "bit0620/dsh-benchmark",
-      "previous": "coding",
-      "current": "tool",
-      "desc_now": "An open, reproducible benchmark for DeepSeek Harness agents: an 8-task starter suite plus long-horizon and exact-contract packs (13 tasks, 54 deterministic checks).",
-      "desc_prev": "An open, reproducible benchmark for DeepSeek Harness agents: coding repair, plugin scaffolding, and structured extraction."
-    },
-    {
-      "full_name": "bit0620/dsh-regress",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Regression testing for DeepSeek Harness agents: YAML eval suites, headless runs, deterministic checks, baseline gates, HTML and JUnit reports.",
-      "desc_prev": "pytest for DeepSeek Harness agents: YAML eval suites, headless regression runs, baseline gates, and HTML reports."
-    },
-    {
-      "full_name": "dli7319/dsh-provider-quota",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "Provider subscription quota for DeepSeek Harness: a composer pill that follows the selected model provider, a popover with the reported windows, and a provider_quota agent tool. Ships with an OpenCode Go reader.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "kmeng/3d-magic-house",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "3D 造梦工场 · DeepSeek Harness 儿童 3D 打印工坊。用自然语言创建和修改可打印模型，预览并导出 STL，分享社区作品；小熊猫「跳跳」会跟随拓竹 P2S 的打印状态起舞。",
-      "desc_prev": "3D 魔法屋 — a five-step 3D-printing workshop for kids, as a DeepSeek Harness plugin. Ideas → sizing → queue → print (Bambu Lab P2S, LAN read-only) → stars."
-    },
-    {
-      "full_name": "16bh/dsh-hhc",
-      "previous": "coding",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness 程序员日历：会话标题栏显示今天日期、星期和农历，点开是自己的日历页",
-      "desc_prev": "Programming calendar for DeepSeek Harness: a conversation-header icon showing today's date, weekday, lunar date and your own calendar page."
+      "desc_now": "Wallpaper for DeepSeek Harness",
+      "desc_prev": "Background Image for DeepSeek Harness"
     }
   ]
 }
