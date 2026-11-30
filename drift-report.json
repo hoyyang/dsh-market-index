@@ -1,13 +1,69 @@
 {
-  "generated_at": "2026-11-30T04:05:53.391Z",
-  "count": 1,
+  "generated_at": "2026-11-30T21:06:06.546Z",
+  "count": 9,
   "items": [
     {
-      "full_name": "project-felys/dsh-background-image",
+      "full_name": "regrevia/Envoy",
+      "previous": "memory",
+      "current": "vision",
+      "desc_now": "蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI a video, an article, or a local file. Envoy aligns keyframes and transcripts on one timeline, so vision models follow what’s shown and what’s said—without burning tokens frame by frame.",
+      "desc_prev": "蒸馏一切链接：长视频、长 PDF、网页 → 带来源定位的材料，Wiki 和知识库交给你的 AI 组装。别刷干货视频，让 AI 替你刷。 / Distill any link into located material; your AI writes the wiki."
+    },
+    {
+      "full_name": "Ying-Kong/dsh-clinode",
       "previous": "other",
+      "current": "coding",
+      "desc_now": "A vim-style terminal workspace for DeepSeek Harness — in-process chat, tool calls, sessions and files, plus a local relay for read-only live viewing. Linux/SSH first.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "lanechenhku/dsh-claude-project-ui",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "想要 Claude Projects 的项目界面，就用它：DeepSeek Harness 侧栏「项目看板」页签把项目、讨论串与任务铺在一屏，每个项目可挂多个辅助文件夹（系统原生选择器），讨论串回报自动变任务，中英双语、设置面板直改。@kyf-eng/dsh-threads 可选，装了共存不冲突，没装也能用知识库、简报与文件夹。 Claude-Projects-style project UI for DSH: one page for projects, threads and tasks; extra folders per project; reports become tasks. dsh-threads optional, no conflict.",
+      "desc_prev": "把 Claude Code 的项目 + 讨论串体验搬进 DSH：主对话当 lead 派活、回报自动汇总成看板与任务，最多 6 个讨论串并发、上下文自动接续，按项目挂多个文件夹、面板中英双语——接近 Claude（Opus 5.5 一代）的项目功能，基于 @kyf-eng/dsh-threads。 ｜ Claude-style Projects + Threads for DSH: lead/thread split, auto-delegate, report roll-up into tasks, 6 threads, carried context, extra folders, bilingual — close to Claude (Opus 5.5 era)."
+    },
+    {
+      "full_name": "lanechenhku/dsh-post-draft-auto",
+      "previous": "tool",
       "current": "web-ui",
-      "desc_now": "Wallpaper for DeepSeek Harness",
-      "desc_prev": "Background Image for DeepSeek Harness"
+      "desc_now": "说一句「我做了 YYY，想发条推特」→ post_facts 取带 source_url 的真实事实（新版本 / npm 包 / 博客 / DOI / 链接），出中英推文＋卡片图，你粘贴到 X。工作台从面板一键打开，不用记端口。 ｜ Say \"I built YYY, want to post it on X\" — sourced facts (new release, package, blog, DOI, any URL) in, EN + ZH posts and a card out. Workbench opens from the panel, one click. You paste into X.",
+      "desc_prev": "本地出稿工作台 + DSH 插件：模型用 post_facts 抓带 source_url 的真实事实（bioRxiv DOI / 2HAI 版本 / npm 包 / URL），自己写中英双语推文与卡片图，你手动复制到 X。不发推、不调 X API、零依赖。 ｜ A local draft desk for DeepSeek Harness: sourced facts in, EN + ZH posts and a card out — you paste it into X yourself. No X API, no credentials, zero dependencies."
+    },
+    {
+      "full_name": "ChenYichener/dsh-nce",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "Learn New Concept English Book 1 inside DeepSeek Harness: a daily study loop (listen → dictation → intensive reading → shadowing → back-translation → exercises), 144 lessons, human audio, Anki-style SRS flashcards, a mistake notebook, and fillable exercise papers graded by your own model.",
+      "desc_prev": "144 New Concept English Book 1 lessons in one DSH panel — one page per lesson, SRS flashcards, and exercise papers graded by your own model."
+    },
+    {
+      "full_name": "total-quality/dsh-total-quality",
+      "previous": "document",
+      "current": "memory",
+      "desc_now": "全质开源质量平台 · DeepSeek Harness 插件，支持员工与主管协作、现场异常上报、SPC 和企业知识库",
+      "desc_prev": "全质开源质量平台：DeepSeek Harness 插件，本地 SQLite 质量问题与 8D 项目管理、SPC 统计、体系文件和 Word/Excel 导出。"
+    },
+    {
+      "full_name": "Vikrant-Aleph/dsh-antigravity-gateway",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "把 Google Antigravity 账号可用的模型接入 DeepSeek Harness，自带 OAuth 登录、按账号实时的模型目录、多账号配额面板与设置页。|  Brings the Google Antigravity models available to your account into DeepSeek Harness, with built-in OAuth sign-in, a live per-account model list, multi-account quota meters and a settings page.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "fabulousnm/HiFairy",
+      "previous": "other",
+      "current": "agent",
+      "desc_now": "模仿绝区零智能体Fairy,面向 Android 环境的agent助手",
+      "desc_prev": null
+    },
+    {
+      "full_name": "qinghong-hash/dsh-cabin-chat",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "把小屋世界（Cabin World）的游戏内聊天接到 DSH 伙伴身上：游戏里的消息她会接话、发表情、收送礼，头顶显示心情与情绪值；游戏更新后自动把改动补回。",
+      "desc_prev": "????(Cabin World)? DSH ???????:???????????????,?????????"
     }
   ]
 }
