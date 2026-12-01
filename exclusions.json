@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T21:06:08.286Z",
+  "generated_at": "2026-12-01T06:45:01.465Z",
   "count": 2719,
   "entries": {
     "01men/CDPP": {
@@ -7367,10 +7367,6 @@
       "kind": "market",
       "reason": "a skill store importing skills from curated and custom GitHub sources; the market cannot include another market"
     },
-    "ChisaAlter/WhaleIsle": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market."
-    },
     "Chiyang001/DSH_Plugin_Store": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10402,6 +10398,10 @@
     "tianacloud/dsh-tiana": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as a free-cloud-hosting promotion — the repo sat at ~1★ for nine days after release, then grew +77/+19/+40/+50★ per snapshot day from 2026-11-26 with 7 forks, 4 watchers and 0 issues; the DSH deployment plugin itself is genuine. Stays in the catalog and the downstream market."
+    },
+    "ChisaAlter/Wisle": {
+      "kind": "market",
+      "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
