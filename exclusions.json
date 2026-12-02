@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T06:45:01.465Z",
-  "count": 2719,
+  "generated_at": "2026-12-02T04:10:59.431Z",
+  "count": 2729,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6899,6 +6899,38 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone AI-companion bot with its own runtime and web panel (./install.sh); it can route one chat line through DSH but has no DSH plugin install path"
     },
+    "Blueeye1/memecub": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — README advertises an unrelated Windows \"PlanMaker-2026\" spreadsheet installer via an external download page; the meme-library description does not match the repo content (SEO/spam pattern riding the topic)."
+    },
+    "leecyno1/one-person-hedge-fund": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an AgentScope-based multi-agent investment committee system (React frontend + Python agents); no DSH install path or plugin manifest anywhere in the README."
+    },
+    "limingzxc/BlockPilot": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone CLI Minecraft launcher kernel with an install skill and a read-only MCP; no DSH install path."
+    },
+    "ITC-cloud-soft/biz-ai-agent": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone Node.js business-agent framework that vendors the DSH CLI as its runtime engine; no plugin manifest or dsh plugin add path (installs alongside DSH, not into it)."
+    },
+    "birdLark/deepseek-harness-web": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a promotional placeholder repo with only a one-line slogan README; no plugin manifest, no install path."
+    },
+    "2776709994/dsh-hakimi-star-orbit": {
+      "kind": "excluded",
+      "reason": "Not verifiable as a DSH plugin — the repository was deleted before review; no README or manifest remains to confirm the claimed Web GUI skin plugin."
+    },
+    "lcxie9710-lang/dsh-cot-steer": {
+      "kind": "excluded",
+      "reason": "Hooks the llm/stream waterfall to interrupt and redirect in-flight reasoning streams and re-enter them via ctx.llm.stream() — stream-layer interception/rewriting of model traffic (host-integrity axis, 2026-11-28 adjudication axes)."
+    },
+    "Sakayorilove/dsh-laurel": {
+      "kind": "excluded",
+      "reason": "Not verifiable as a DSH plugin — the recycled slug was deleted again before review; no README or manifest remains to confirm the claimed modular control center."
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10403,6 +10435,10 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market."
     },
+    "double-coding-lab/dsh-skill-center": {
+      "kind": "market",
+      "reason": "the market cannot include another market — a skill center panel that browses, ranks and installs skills from the ClawHub skill market."
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10878,6 +10914,10 @@
     "Thao6020/dsh-fuck": {
       "kind": "market",
       "reason": "Middle tier (2026-11-28 re-adjudication): prompt-section injection via system-prompt/assemble plus locally-stored toggleable reverse-engineering skills; settings persist in its own dsh-fuck directory, no host file edits, no stream hooks; kept visible in the catalog, excluded from the market (the market does not distribute jailbreak tooling)."
+    },
+    "rj-yejianping/dsh-infinite-gen-4-session-only": {
+      "kind": "market",
+      "reason": "prompt-layer only refusal-lowering preset (session-scoped, opt-in, reversible) — no host patching, stream hooks or approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling."
     }
   }
 }
