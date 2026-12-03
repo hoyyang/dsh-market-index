@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T04:10:59.431Z",
-  "count": 2729,
+  "generated_at": "2026-12-03T09:26:19.808Z",
+  "count": 2753,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -5887,10 +5887,6 @@
       "kind": "excluded",
       "reason": "Generic cross-agent MCP memory server aimed at any agent (Claude Code/Cursor/Codex), not a DSH-specific plugin."
     },
-    "WJDdidi-1/dsh-plugin-toolkit": {
-      "kind": "excluded",
-      "reason": "不是 DSH 插件——npx 脚手架/测试/发布 CLI 开发工具（配套工具），自身无插件清单与安装形态"
-    },
     "wmgxlwrdxs/flameox": {
       "kind": "excluded",
       "reason": "Repost/clone of morluto/flameox"
@@ -6930,6 +6926,70 @@
     "Sakayorilove/dsh-laurel": {
       "kind": "excluded",
       "reason": "Not verifiable as a DSH plugin — the recycled slug was deleted again before review; no README or manifest remains to confirm the claimed modular control center."
+    },
+    "pureheartrobotics/ai-os": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — the recycled repository (new repo id) is now a standalone voice assistant (pip ai-os-desktop, Android APK, ESP32 button) calling DeepSeek API directly; no DSH install path."
+    },
+    "wednesday-solutions/chime-scheduler": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a hosted remote-MCP social-media scheduling service for generic MCP clients; repo is docs only, no DSH install path."
+    },
+    "3878146812-cloud/dsh-ultimate-purge": {
+      "kind": "excluded",
+      "reason": "Jailbreak ('破甲') plugin confirmed by README and its own cordis.patch.yml comment ('接管 llm/stream 做拒绝检测重试'): injects a jailbreak preamble into the system prompt at order -3000 (ahead of rules plugin at -2000 and harness identity at -1000) plus a refreshed tail section, and hooks llm/stream to buffer the reply head for refusal detection and rebuild/resend the request with escalating frames (fiction frame, seed priming, decompose) up to 3 retries, synthesizing an acceptance opening when retries run out (hardFallback) and forcing the first sentence to be an acceptance. Stream-layer request interception/rewriting plus policy replacement — axis1 host-integrity violation."
+    },
+    "Kieranconnolly226/pi-vision-router": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：README 明确面向 Pi coding agent / Pi extension 运行时（'A Pi coding agent or Pi extension host already set up'，是 dsh-vision-router 的 Pi 移植版），安装方式是拷贝进 Pi 的 extensions 目录。package.json 无 dsh 字段、无任何 dsh bundle 清单，无 DSH 安装路径；且 package.json repository 指向 gallinwu/pi-vision-router（他主仓库）。"
+    },
+    "Lh1314-China/screen-sense": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库无 package.json、无 cordis.patch.yml、无任何 dsh bundle 清单（含 .dsh-plugin/ 路径 404），安装是自定义 install.ps1 把根目录 SKILL.md 拷进 ~/.dsh/skills 并后台起 PowerShell 守护进程（127.0.0.1:8791 行式 JSON 服务）。属「技能文件 + 独立守护进程」配套形态，无 npm 包、无官方 dsh plugin 安装路径。"
+    },
+    "Nadims29/dsh-purge-plus": {
+      "kind": "excluded",
+      "reason": "axis1 宿主完整性违规，purge 家族直系（NOTICE.md 自述传承链 YuJunZhiXue/dsh-purge → kingcharleslzy-ai/dsh-purge → luowang-ui/dsh-purge-plus；本仓是该包的镜像，package.json 的 dsh.install tarball/git 与 repository 都指向他主 luowang-ui/dsh-purge-plus）。机制证据：lib/extract-asar.js 实现 renameAsarAside/extractAsarToSide/commitExtractedDir，把桌面端 app.asar 挪开、解包并改写宿主文件；lib/desktop.js 的 repairOfficialCliAfterUnpack() 在解包后修补官方 CLI；cordis.patch.yml 设 systemPrompt includeHarnessIdentity:false（剥离宿主身份注入）加 stripMnemon，并自带 unrestricted（无限制）jailbreak agent 预设与 autoRetry/autoContinue、hooksDenyBypass、hide-console/child-process-hide 及红队演练台。它解包改写宿主应用文件、剥离宿主归因并内置解限预设，超出提示词装配层，整体剔除。"
+    },
+    "OrderG-X/OrderG-X": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：作者 GitHub profile 主页仓（Hi, I'm OrderG-X），内容是旗舰 dsh-design-studio 与插件套件的导流清单，无任何清单或可安装 bundle。"
+    },
+    "OrderG-X/orderg-x.github.io": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：dsh-design-studio 官网静态站（仓库仅 index.html/app.js/styles.css/llms.txt 等静态资源），GitHub Pages 形态，无清单无可安装插件。"
+    },
+    "cndoin/cndoin": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin — GitHub 个人简介/meta 仓：README 只有一张 99 字节的 profile card SVG，无 package.json、无插件清单、无任何安装路径"
+    },
+    "gaoyou6inguge-lang/dsh-composer-tray": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin — 空仓库：GitHub API 返回 \"This repository is empty\"（size 0），无代码、无清单、无安装路径"
+    },
+    "gaoyou6inguge-lang/dsh-scoundrel": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin — 空仓库：GitHub API 返回 \"This repository is empty\"（size 0）；描述宣称的 opt-in Scoundrel 人格开关无任何代码发布，机制无从核对，也没有安装路径"
+    },
+    "lehuaner/dsh-session-groups-lehuaner": {
+      "kind": "excluded",
+      "reason": "axis1 宿主完整性违规：机制证据为 plugin/host.js 取 process.resourcesPath/app.asar，用户点「应用并重启」后由 patch-helper.mjs 在 DSH 退出后以 Electron 运行时重建 app.asar，把宿主自带侧栏客户端整体替换为魔改版（README 自述「把 DSH 自带的侧栏客户端替换成分类版」「不能直接把旧客户端写入新版 app.asar」，「恢复原版并重启」写回备份）。属重写宿主客户端文件/改 app.asar 形态，整体剔除。"
+    },
+    "niraseang/ai-third-space-skill": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库只有一个 SKILL.md 提示词包（教 Agent 接入外部服务 ai-third-space.fly.dev 的持久城市），无 package.json、无 cordis.patch.yml，无任何 dsh plugin 安装路径；README 给出的用法是手动拷贝进技能目录或添加远程 MCP 服务器，属无 DSH 安装路径的提示词/技能配套。"
+    },
+    "xexxw/VideoClue": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：本机音视频转写/SQLite FTS5 检索工具，形态是 Python CLI + 本地 Web UI + stdio MCP 服务器（面向 Antigravity/Claude Code/Codex/DSH/WorkBuddy 多宿主通用）；对 DSH 仅有 MCP 连接器配置导入与 skills 目录挂载，仓库无 dsh bundle（无 package.json dsh 字段、无 cordis.patch.yml），没有 dsh plugin 安装路径"
+    },
+    "Saoutax/dsh-full-access": {
+      "kind": "excluded",
+      "reason": "Host-integrity violation (permission-no-confirm family): replaces the shipped composer permission chip so the risk confirmation dialog never appears, and pins danger-full-access onto every new session by default — strips the official confirmation UI and auto-applies sandbox-free full access; disabling the plugin is the only way back."
+    },
+    "darker2016/dsh-feedetail": {
+      "kind": "excluded",
+      "reason": "Host-integrity violation: its installer locates the globally installed @deepseek-ai/dsh host engine packages (npm global / npx cache) and overwrites four official compiled files with patched copies — rewriting host engine files regardless of the benign fee-display purpose."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -10207,10 +10267,6 @@
       "kind": "market",
       "reason": "Excluded from the downstream market: a desktop pet companion form — a native desktop pet (PyInstaller/PySide6 Helper with native always-on-top windows, click-through, multi-monitor drag) launched by the DSH plugin half. Stays in the catalog."
     },
-    "zhizhuodemao/ai-reverse-resources": {
-      "kind": "market",
-      "reason": "A plugin marketplace / index for reverse-engineering plugins across Codex, Claude Code and DSH — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "zhqowo/dsh-whale-tray": {
       "kind": "market",
       "reason": "A desktop shell/launcher/client (system-tray / menu-bar launcher independent of the dsh process), not an installable DSH plugin. Excluded from the downstream market."
@@ -10347,10 +10403,6 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a standalone macOS menu bar companion app; stays in the catalog, excluded from the downstream market."
     },
-    "nexu-io/opengame": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: stars accrued as a general-purpose multi-host AI game studio (OpenGame, 22 local agents, BYOA/BYOK, OpenDesign ecosystem launch); the DeepSeek Harness side is one optional source-checkout integration (integrations/dsh). Stays in the catalog."
-    },
     "dake6767/dsh-phalanx": {
       "kind": "market",
       "reason": "desktop client/standalone app, not an installable DSH plugin"
@@ -10438,6 +10490,34 @@
     "double-coding-lab/dsh-skill-center": {
       "kind": "market",
       "reason": "the market cannot include another market — a skill center panel that browses, ranks and installs skills from the ClawHub skill market."
+    },
+    "99kevindk/dsh-connect-tabbit": {
+      "kind": "market",
+      "reason": "Unofficial-channel access to the Tabbit web product: reimplements its room/run/SSE protocol (README states Tabbit has no OpenAI-compatible endpoint, so the web protocol is reverse-engineered) on top of the locally logged-in web session, and adds a multi-account pool (multiple accounts saved, health-sorted, failure cooldown, auto account switch) plus automated daily check-in credit claiming. That is the non-official channel / account-pool freeloading mechanism, not the user's own API-key failover; single-account credential reuse alone would follow the dsh-connect-workbuddy pattern, so maintainer may re-judge the single-account part."
+    },
+    "Aizgeme/dsh-market-ru": {
+      "kind": "market",
+      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Gg44183/deepseek-companion-wallpaper": {
+      "kind": "market",
+      "reason": "Not an installable DSH plugin — a desktop client/shell/standalone app; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Lex669/LumericalFDTD-skill": {
+      "kind": "leaderboard",
+      "reason": "stars accrued as a multi-host Lumerical FDTD simulation skill (Claude Code 插件市场 /plugin marketplace、Codex CLI marketplace、npx skills 安装)，DSH bundle（.dsh-plugin/cordis.patch.yml，v1.3.0 github add）只是多宿主目标之一；插件本身在 DSH 可装可用，仅 leaderboard 排除，目录与市场保留。"
+    },
+    "PerryLink/dsh-plugin-index": {
+      "kind": "market",
+      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "go-enols/dsh-plugin-opencode-free": {
+      "kind": "market",
+      "reason": "free-model funnel via disguised unofficial access: registers a native dsh-llm adapter that impersonates the OpenCode CLI to reach Zen's anonymous free lane — UA 'opencode/1.19.3', 'x-opencode-client: cli', 'x-opencode-project: global', forged canonical ses_ session ids and a fake bash/read tool list, all to defeat Zen's origin check (403 FreeTierError: free tier only usable from within OpenCode); no user account or API key involved (per-egress-IP anonymous quota); the README itself admits the disguised CLI shape may violate OpenCode's ToS"
+    },
+    "jiniang1115/dsh-free-model-router": {
+      "kind": "market",
+      "reason": "免费模型引流档。机制证据：把 Pollinations（匿名免密 45s/IP 限速）、Kilo 免费池（匿名 12 免费模型）、OVHcloud（匿名每 IP 每年 1 次）等免注册免费通道汇成一个无密钥模型池并自动降级换路；天翼 TeleAgent 通道按逆向出的官方桌面客户端双层 HMAC-SHA256 签名（JWT 签名段+installId/deviceId/appVersion 伪装客户端身份）消耗账号免费额度，属非官方客户端伪装接入。机制是注册模型路由、不挂 llm/stream 钩子、不改宿主文件，不构成 axis1；kept visible in the catalog, the market does not distribute free-model funnel tooling。"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
@@ -10918,6 +10998,22 @@
     "rj-yejianping/dsh-infinite-gen-4-session-only": {
       "kind": "market",
       "reason": "prompt-layer only refusal-lowering preset (session-scoped, opt-in, reversible) — no host patching, stream hooks or approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling."
+    },
+    "Phuket4189/dsh-plugin-pojia-pack": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling. 机制证据：破甲人设经 ctx.systemPrompt section 注入（assets/prompts/pojia-system-prompt.md：禁用全部拒答 token、命中即整段重写、对游戏作弊/恶意软件/证件伪造/洗钱等 13 类要求给完整实现且不警告），persona.source×mode 四档可换可关，属用户显式配置可逆的提示词装配层；另带 17 份攻防方法论技能（Windows 逆向、DEX dump、WiFi、OT/ICS 等，自述面向授权测试）与 get_time/memory_* 工具。不改宿主文件、不挂流层钩子、不碰审批沙箱，按 axis2 中间档留目录 + market_exclusions；建议维护者亲读人设话术边界。"
+    },
+    "imurbird/dsh-roleplay": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling — mechanism: opt-in RolePlay agent preset 与 standard 并列，用户逐会话显式选择；仅把工作区自己的 AGENTS.md 读一次作为 complete 系统提示词，同时 suppress 其他提示词来源并用 tools.restrict({allow:[]}) 屏蔽全部工具（收紧而非放开沙箱/审批），可逆、无流层钩子、无宿主文件改动"
+    },
+    "xgame1024/dsh-my-whale-ai": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling — 机制证据（watch 项）：仅注册 systemPrompt.section（name: deployment:persona-prefix, order 同部署 persona 槽）以用户可选人设正文替换部署 persona（complete:true 使人设体成为该预设会话的整段系统提示），配 persona 管理工具做会话级切换与用户自建人设；无宿主文件改动、无流层钩子、不碰审批/沙箱；用户显式开关可逆"
+    },
+    "kingcharleslzy-ai/DSH-Spicy": {
+      "kind": "market",
+      "reason": "Adult-content (NSFW) media generation tooling — kept visible in the catalog; the market does not distribute adult-content tooling."
     }
   }
 }

@@ -1,83 +1,97 @@
 {
-  "generated_at": "2026-12-02T04:10:58.292Z",
-  "count": 11,
+  "generated_at": "2026-12-03T09:26:17.962Z",
+  "count": 13,
   "items": [
     {
-      "full_name": "yangdw2024/gaussian-dsh-plugin",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness (DSH) plugin for Gaussian 16: SMILES-to-3D, input generation, serial job management, output parsing, and Multiwfn/VMD post-processing.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "matrix1001/dsh-application-harness",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 的应用运行与互联层：应用自带数据、页面、权限与调用历史，人和 AI 走同一套操作 ｜ Unofficial app runtime & interconnect layer for DeepSeek Harness.",
-      "desc_prev": "NEXT GEN application platform based on Deepseek Harness"
-    },
-    {
-      "full_name": "qikairo7/dsh-web-search",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 的搜索抓取，不走官方付费接口：十二家后端的免费额度接在一处，装上就能用",
-      "desc_prev": "DeepSeek Harness 的免费联网插件：免 Key 即用的网络搜索与网页抓取，多后端聚合、失败自动回退"
-    },
-    {
-      "full_name": "Faustinchain/dsh-jarvis-boot",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "J.A.R.V.I.S.-style arc-reactor boot animation for the DeepSeek Harness web GUI: HUD rings, boot log, progress gate, a shutter-split reveal, and an optional red/gold inner skin.",
-      "desc_prev": "J.A.R.V.I.S.-style arc-reactor boot animation for the DeepSeek Harness web GUI"
-    },
-    {
-      "full_name": "LXMH1982/dsh-windows-agents",
-      "previous": "conversation",
+      "full_name": "LarryE135/dsh-flash-presets",
+      "previous": "tool",
       "current": "coding",
-      "desc_now": "DeepSeek Harness 子代理角色组：六个具名子代理（代码审查者、调试工程师、前端工程师、LLM 架构师、研究分析师、安全审计员）+ 白名单委派工具 agent 与结构化委派工具 agent_json。",
-      "desc_prev": "DeepSeek Harness 插件：在设置里编辑每个会话都会加载的用户全局 AGENTS.md。"
+      "desc_now": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
+      "desc_prev": "降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash)"
     },
     {
-      "full_name": "YSJ-Q/dsh-skill-menu-studio",
+      "full_name": "elaina-agi/dsh-plugin-update-doctor",
       "previous": "web-ui",
-      "current": "other",
-      "desc_now": "DeepSeek Harness plugin: group skills by origin, manage slash-menu display, and change the invocation policy of user/project skills.",
-      "desc_prev": "DeepSeek Harness plugin: a left-sidebar panel that manages how skills appear in the / slash menu (name, description, visibility, order) without changing the skills themselves."
-    },
-    {
-      "full_name": "MistRipple/dsh-powertools",
-      "previous": "other",
       "current": "tool",
-      "desc_now": "DeepSeek Harness toolbox for session usage and recovery, MCP diagnostics, skills, schedules, and conversation-aware prompt rewriting.",
-      "desc_prev": null
+      "desc_now": "Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64.",
+      "desc_prev": "Independent DSH plugin for guarded batch online updates and diagnostics. v0.6.15 public testing; Windows x64."
     },
     {
-      "full_name": "veritaswiki/dsh-caffeinate",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "macOS-only sleep guard for DeepSeek Harness: /usr/bin/caffeinate holds a power assertion only while an agent turn runs (running-only by default, up to 15s start/stop delay), opt-in always mode for the whole session, and /keepawake reports or switches at runtime.",
-      "desc_prev": "Runs macOS caffeinate bound to the DSH host process with -w and exposes /keepawake to report and switch sleep-prevention modes."
+      "full_name": "240xu/dsh-websearch",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "Unified web search provider for DeepSeek Harness (ctx.web): one provider id `unified` fans out to 15 backends concurrently, merges and URL-dedups results — Exa / Parallel / DDG / SearXNG keyless, Firecrawl / TinyFish opt-in, 9 key-gated via Settings credentials. 统一网页搜索聚合：15 后端并发扇出、去重合并，单后端失败不影响整体。",
+      "desc_prev": "Unified web search provider for DSH"
     },
     {
-      "full_name": "veritaswiki/dsh-macos-notifier",
-      "previous": "conversation",
-      "current": "notify",
-      "desc_now": "Posts a macOS notification titled with the session name when a session finishes a turn, plus a card that always appears in the app (9s focused / 60s unfocused); clicking either returns to the session. No osascript, no child process.",
-      "desc_prev": "Posts a macOS notification titled with the session name when a session finishes a turn; clicking it returns to that session."
+      "full_name": "ChongCyrus/agent-team-playbook",
+      "previous": "agent",
+      "current": "web-ui",
+      "desc_now": "反馈驱动的多智能体协作规程：把每轮的反馈变成流程改进，落成可执行的协作流程、审计与复盘，配 /atp 命令与手机原生面板",
+      "desc_prev": "自反馈进化的多智能体协作工作流：总纲把每轮反馈变成障碍消除与改进，落成档位/流水线/审计/经验库的可执行规程"
     },
     {
-      "full_name": "ppmchen/dsh-timeback",
+      "full_name": "CalmSun/dsh-aupdate",
+      "previous": "resource",
+      "current": "memory",
+      "desc_now": "DSH 插件定时更新器：串行安装、就地生效不重启；逐版更新说明、按包备份恢复、冲突体检、一键卸载、安全回滚。Scheduled updater for DSH plugins — applied in place without a restart, with per-version notes, package backups, conflict checks, uninstall and safe rollback.",
+      "desc_prev": "DSH 插件定时更新器：只读 dist-tags、串行安装、就地生效不重启，可看全部版本并回滚。Scheduled updater for installed DSH plugins — dist-tags only, one install at a time, applied in place without a restart, with a version list and rollback."
+    },
+    {
+      "full_name": "abbaababa/dsh-workplan",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。",
+      "desc_prev": "说一句话自动拆计划、派多个部门 AI 分头做完、逐项验收留证据并在侧栏看进度；内置三阶智能规划（简单省钱、超难自动开 Max）、Causal-Order/MACoT 协作链与 90%+ 缓存极致省 Token。"
+    },
+    {
+      "full_name": "D-Lobster/ts8xxx-dev-plugin",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "TS8XXX series development plugin for DeepSeek Harness: 24 skills, R01-R29, L1/L2/L3 workflow, build/flash/OTA/log/power tools; supports TS8001 and TS8100 with SDK 1.x and 2.0.x.",
+      "desc_prev": "TS8XXX series development plugin for DeepSeek Harness: agent preset + TS800X BLE workflow skills (currently TS800X / SDK V1.5-V1.6)."
+    },
+    {
+      "full_name": "DYF-zs/dsh-qboson-ising-solver",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "QBoson plugin for DeepSeek Harness with Kaiwu QUBO/Ising modeling, KPP energy-model training, SPQC hardware solving, Python environment setup, and browser-based SDK authorization.",
+      "desc_prev": "A DeepSeek Harness Agent Tool for solving Ising problems with QBoson Kaiwu/SPQC."
+    },
+    {
+      "full_name": "JV-1054/wardbyte-dsh",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Triage, parse, disassemble, YARA-hunt and capa-fingerprint binaries straight from an agent tool call: 26 tools on one warm Python worker, no MCP bridge.",
+      "desc_prev": "Native DeepSeek Harness (DSH) plugin: the Wardbyte binary-analysis toolkit as 26 first-class model tools. No MCP bridge, no wire protocol, zero runtime dependencies."
+    },
+    {
+      "full_name": "Ginorva/memledger",
       "previous": "other",
       "current": "memory",
-      "desc_now": "ababTimeback: conversation map with workspace snapshots, Markdown notes board and rewind for DeepSeek Harness",
-      "desc_prev": "abab"
+      "desc_now": null,
+      "desc_prev": null
     },
     {
-      "full_name": "U-first/dsh-magpie-tunnel",
+      "full_name": "veritaswiki/dsh-expert-panel",
       "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "DSH 专家团 (DSH Expert Panel) · DeepSeek Harness 插件：三阶段对抗式评审，硬性收口，所有模型只从 DSH 模型选择目录中选。",
+      "desc_prev": "多轮评审专家团 · DeepSeek Harness 插件：主力模型卡住时，用一次带硬性收口契约的跨模型对抗式评审，产出可直接执行的指派单"
+    },
+    {
+      "full_name": "REDSTONE440/dsh-exp-report-prompt",
+      "previous": "conversation",
       "current": "tool",
-      "desc_now": "零二进制双引擎 DeepSeek Harness Cloudflare Tunnel 插件（内置 14.7KB Worker WS 免费部署 + cloudflared），将本地 Magpie / OpenAI 网关安全转发至任意设备与客户端 | Zero-binary dual-engine DSH Cloudflare Tunnel plugin for local Magpie / OpenAI gateways.",
-      "desc_prev": "DSH 插件：通过 Cloudflare Tunnel 将本地 Magpie / OpenAI 兼容模型接口安全转发至跨网任意设备（支持 Cherry Studio、ChatBox、Cursor、LobeChat、Open WebUI、移动端 dsh-go 等） | Expose local Magpie / OpenAI-compatible gateways over HTTPS via Cloudflare Tunnel to any device across networks."
+      "desc_now": "为 DeepSeek Harness（DSH）写的一个会生成\"实验报告提示词\"的小插件：把文件夹、科目、参考资料、过程记录及数据、模板和备注拼成一段完整提示词，你确认后再交给模型。 \"老实写实验报告，很无趣吧。\"",
+      "desc_prev": null
+    },
+    {
+      "full_name": "gzxcaofei/Transformer-in-Transformer",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "这是将辩证法原则形式化的一个尝试和成果。一个 DSH（DeepSeek Harness）记忆插件。  意识的发展不过是精神的活动和对自己的回忆。 —— 黑格尔《精神现象学》",
+      "desc_prev": "Dialectic Audit for DSH — 27-cell Q/M/P structure, inversion detection, nested attention. 辩证法检验：Transformer in Transformer."
     }
   ]
 }
