@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T09:26:19.808Z",
-  "count": 2753,
+  "generated_at": "2026-12-04T10:59:56.562Z",
+  "count": 2766,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6991,6 +6991,38 @@
       "kind": "excluded",
       "reason": "Host-integrity violation: its installer locates the globally installed @deepseek-ai/dsh host engine packages (npm global / npx cache) and overwrites four official compiled files with patched copies — rewriting host engine files regardless of the benign fee-display purpose."
     },
+    "Aampidy/dsh-showshowwei": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：插件在 llm/stream 拦截最终回答文本块并用润色子代理的改写结果替换原文落库——流层钩子改写回复（armor-suite 同机制；作者披露与可逆性不改变机制定性）"
+    },
+    "deepseekv41flash1017/deepseek-v4-1-1017-flash": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：独立的本地桌面聊天客户端与 API 路由器（npm install 自行运行），无 dsh bundle 清单与安装路径，topic 堆砌 DeepSeek 关键词蹭榜"
+    },
+    "ffr-41/dsh-anchor-kit": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库仅含一个 .gitignore 的空仓（GitHub API 确认），描述所述插件内容不存在"
+    },
+    "oxmumu3/dsh-ecosystem-feed": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：第三方 DSH 生态人工精选 feed.json + 雷达快照，供 Personal Agent 订阅消费——目录站形态，不进目录"
+    },
+    "pygent-ai/lara-dsh": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：自包含的 Python agent 运行时完整实现仓（主 harness、会话、ReAct、工具面），无 dsh bundle 清单与安装路径"
+    },
+    "SuperMate-Ai/SuperMate-Harness-System": {
+      "kind": "excluded",
+      "reason": "SAFETY (host-integrity axis): distributes a patch onto the official @deepseek-ai/dsh-llm-deepseek engine adapter plus fork copies of official plugin families — an engine patch kit, not a plugin (feedetail/helm-d precedent)."
+    },
+    "Eric-GoodBoy-Tech/dsh-agsh-context": {
+      "kind": "excluded",
+      "reason": "SAFETY (host-integrity axis): hooks llm/stream and short-circuits the agent-loop main request, replacing it with its own one-shot call, and rewrites tool-call arguments in-flight — stream-layer interception and rewriting (armor-suite precedent)."
+    },
+    "FaTionWu/dsh-fish-soul-patches": {
+      "kind": "excluded",
+      "reason": "SAFETY (host-integrity axis): an anchor-based patch kit that rewrites the installed third-party dsh-fish-soul package files in place (helm-d/Aizgeme precedent — patching third-party clients)."
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -7294,10 +7326,6 @@
     "baihejiangnan/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "bakkhos8/dsh-macos-share": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: a macOS Share-menu app shipped as a DMG; its setup assistant installs the DSH plugin half. Stays in the catalog."
     },
     "BBDooooog/dsh-pet-market": {
       "kind": "market",
@@ -8054,10 +8082,6 @@
     "haiwenxiang061-dev/dsh-plugins": {
       "kind": "market",
       "reason": "Publishes a plugin-market index (format-1 market.json) for the in-client Discover tab covering its own dsh-arcgispro / dsh-envi / dsh-prompt-complete plugins — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "hajimilvdou/dsh-storecloud": {
-      "kind": "market",
-      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "HalfDone03/dsh-review-desk": {
       "kind": "market",
@@ -10519,6 +10543,30 @@
       "kind": "market",
       "reason": "免费模型引流档。机制证据：把 Pollinations（匿名免密 45s/IP 限速）、Kilo 免费池（匿名 12 免费模型）、OVHcloud（匿名每 IP 每年 1 次）等免注册免费通道汇成一个无密钥模型池并自动降级换路；天翼 TeleAgent 通道按逆向出的官方桌面客户端双层 HMAC-SHA256 签名（JWT 签名段+installId/deviceId/appVersion 伪装客户端身份）消耗账号免费额度，属非官方客户端伪装接入。机制是注册模型路由、不挂 llm/stream 钩子、不改宿主文件，不构成 axis1；kept visible in the catalog, the market does not distribute free-model funnel tooling。"
     },
+    "AI2lab/dsh-macos-share": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: a macOS Share-menu app shipped as a DMG; its setup assistant installs the DSH plugin half. Stays in the catalog."
+    },
+    "AlphaOneKing/dsh-skills-manager": {
+      "kind": "market",
+      "reason": "The market cannot include another market — a skills.sh marketplace client inside the WebUI settings; stays in the catalog"
+    },
+    "Wanhang95/dsh-plugin-index": {
+      "kind": "market",
+      "reason": "The market cannot include another market — a third-party format-1 plugin index source (PerryLink/dsh-plugin-index precedent); stays in the catalog"
+    },
+    "uni-medical/Sage-Med-Harness": {
+      "kind": "market",
+      "reason": "The market cannot include another market — a medical component registry whose sagemed-cli installs skills/MCP/DSH plugins into the profile; stays in the catalog"
+    },
+    "renjiegod/godbot": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as ~100★/day with zero forks on a 13-day-old repo; the audience is the standalone Go workbench, with the DSH bundle as a legacy install path"
+    },
+    "58catmiao/dsh-sciwork": {
+      "kind": "market",
+      "reason": "Broken/deprecated package: archived 2026-12-02 by the author, npm deprecated and market index withdrawn — the market does not distribute dead packages"
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -11014,6 +11062,10 @@
     "kingcharleslzy-ai/DSH-Spicy": {
       "kind": "market",
       "reason": "Adult-content (NSFW) media generation tooling — kept visible in the catalog; the market does not distribute adult-content tooling."
+    },
+    "Lh1314-China/dsh-yebian": {
+      "kind": "market",
+      "reason": "Adult-oriented dialogue-fiction studio (fictional adult characters only, age-gated, locally isolated data) — per the dsh-novel-adult precedent the catalog keeps it visible but the market does not distribute adult-content tooling"
     }
   }
 }

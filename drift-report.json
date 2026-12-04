@@ -1,97 +1,125 @@
 {
-  "generated_at": "2026-12-03T09:26:17.962Z",
-  "count": 13,
+  "generated_at": "2026-12-04T10:59:54.753Z",
+  "count": 17,
   "items": [
     {
-      "full_name": "LarryE135/dsh-flash-presets",
+      "full_name": "angel291592/dsh-submodel",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DSH plugin: route objectively checkable work to a cheap model, keep judgment and hard problems on a strong one. 给 DSH 的按能力派活：有客观对错的执行块下放便宜模型，判断与难题留给强模型；模型按用途备注点名。",
+      "desc_prev": "DSH plugin: a cheap model does the routine work, a strong model handles the hard problems. 官方 subagent 的双向跨模型派活：常规执行走便宜模型、难题升级强模型，token 花在刀刃上。"
+    },
+    {
+      "full_name": "upstash/skills",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
-      "desc_prev": "降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash)"
+      "desc_now": "Upstash Redis, QStash & Vector skills for AI coding agents",
+      "desc_prev": "Collection of skills for Upstash"
     },
     {
-      "full_name": "elaina-agi/dsh-plugin-update-doctor",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64.",
-      "desc_prev": "Independent DSH plugin for guarded batch online updates and diagnostics. v0.6.15 public testing; Windows x64."
-    },
-    {
-      "full_name": "240xu/dsh-websearch",
+      "full_name": "pscly/dsh-sub2api",
       "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "DSH 接入 Sub2API 中转站（官方 Psapi 或你自建）：邮箱密码登录即自动建密钥、同步模型，余额/用量/充值/兑换码集中在一个面板；内置 24 个模型实测上下文容量。",
+      "desc_prev": "DeepSeek Harness (DSH) 接入 Psapi 中转站：装完在设置里填一次账号，自动建密钥、同步模型、显示余额与充值入口。"
+    },
+    {
+      "full_name": "OrderG-X/dsh-chrome-bridge",
+      "previous": "coding",
       "current": "resource",
-      "desc_now": "Unified web search provider for DeepSeek Harness (ctx.web): one provider id `unified` fans out to 15 backends concurrently, merges and URL-dedups results — Exa / Parallel / DDG / SearXNG keyless, Firecrawl / TinyFish opt-in, 9 key-gated via Settings credentials. 统一网页搜索聚合：15 后端并发扇出、去重合并，单后端失败不影响整体。",
-      "desc_prev": "Unified web search provider for DSH"
+      "desc_now": "让 DeepSeek Harness (DSH) 直接操控你正在用的 Chrome（Native Messaging + CDP，免端口，已上架 Chrome 商店）· Drive your real Chrome browser from DSH via native CDP with 12 browser_* tools.",
+      "desc_prev": "DSH (DeepSeek Harness) browser plugin: your agent drives the Chrome you already use. Native messaging + real CDP, no port, no Connect button, 12 browser_* tools, on the Chrome Web Store. · 让 DSH 在你正在用的 Chrome 里动手。"
     },
     {
-      "full_name": "ChongCyrus/agent-team-playbook",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "反馈驱动的多智能体协作规程：把每轮的反馈变成流程改进，落成可执行的协作流程、审计与复盘，配 /atp 命令与手机原生面板",
-      "desc_prev": "自反馈进化的多智能体协作工作流：总纲把每轮反馈变成障碍消除与改进，落成档位/流水线/审计/经验库的可执行规程"
-    },
-    {
-      "full_name": "CalmSun/dsh-aupdate",
-      "previous": "resource",
-      "current": "memory",
-      "desc_now": "DSH 插件定时更新器：串行安装、就地生效不重启；逐版更新说明、按包备份恢复、冲突体检、一键卸载、安全回滚。Scheduled updater for DSH plugins — applied in place without a restart, with per-version notes, package backups, conflict checks, uninstall and safe rollback.",
-      "desc_prev": "DSH 插件定时更新器：只读 dist-tags、串行安装、就地生效不重启，可看全部版本并回滚。Scheduled updater for installed DSH plugins — dist-tags only, one install at a time, applied in place without a restart, with a version list and rollback."
-    },
-    {
-      "full_name": "abbaababa/dsh-workplan",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。",
-      "desc_prev": "说一句话自动拆计划、派多个部门 AI 分头做完、逐项验收留证据并在侧栏看进度；内置三阶智能规划（简单省钱、超难自动开 Max）、Causal-Order/MACoT 协作链与 90%+ 缓存极致省 Token。"
-    },
-    {
-      "full_name": "D-Lobster/ts8xxx-dev-plugin",
-      "previous": "agent",
-      "current": "tool",
-      "desc_now": "TS8XXX series development plugin for DeepSeek Harness: 24 skills, R01-R29, L1/L2/L3 workflow, build/flash/OTA/log/power tools; supports TS8001 and TS8100 with SDK 1.x and 2.0.x.",
-      "desc_prev": "TS8XXX series development plugin for DeepSeek Harness: agent preset + TS800X BLE workflow skills (currently TS800X / SDK V1.5-V1.6)."
-    },
-    {
-      "full_name": "DYF-zs/dsh-qboson-ising-solver",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "QBoson plugin for DeepSeek Harness with Kaiwu QUBO/Ising modeling, KPP energy-model training, SPQC hardware solving, Python environment setup, and browser-based SDK authorization.",
-      "desc_prev": "A DeepSeek Harness Agent Tool for solving Ising problems with QBoson Kaiwu/SPQC."
-    },
-    {
-      "full_name": "JV-1054/wardbyte-dsh",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Triage, parse, disassemble, YARA-hunt and capa-fingerprint binaries straight from an agent tool call: 26 tools on one warm Python worker, no MCP bridge.",
-      "desc_prev": "Native DeepSeek Harness (DSH) plugin: the Wardbyte binary-analysis toolkit as 26 first-class model tools. No MCP bridge, no wire protocol, zero runtime dependencies."
-    },
-    {
-      "full_name": "Ginorva/memledger",
+      "full_name": "hldz-top/dsh_story_weaver",
       "previous": "other",
-      "current": "memory",
-      "desc_now": null,
-      "desc_prev": null
+      "current": "model",
+      "desc_now": "Independent novel-writing plugin for DeepSeek Harness (DSH): 5-stage model routing, drama engine, anti-AI-tone review, and interactive HTML reading archive.",
+      "desc_prev": "Independent novel-writing plugin for DSH: settings, outlines, chapters, review and continuity."
     },
     {
-      "full_name": "veritaswiki/dsh-expert-panel",
-      "previous": "web-ui",
-      "current": "resource",
-      "desc_now": "DSH 专家团 (DSH Expert Panel) · DeepSeek Harness 插件：三阶段对抗式评审，硬性收口，所有模型只从 DSH 模型选择目录中选。",
-      "desc_prev": "多轮评审专家团 · DeepSeek Harness 插件：主力模型卡住时，用一次带硬性收口契约的跨模型对抗式评审，产出可直接执行的指派单"
-    },
-    {
-      "full_name": "REDSTONE440/dsh-exp-report-prompt",
+      "full_name": "oxmumu3/ai-twin-starter",
       "previous": "conversation",
-      "current": "tool",
-      "desc_now": "为 DeepSeek Harness（DSH）写的一个会生成\"实验报告提示词\"的小插件：把文件夹、科目、参考资料、过程记录及数据、模板和备注拼成一段完整提示词，你确认后再交给模型。 \"老实写实验报告，很无趣吧。\"",
-      "desc_prev": null
+      "current": "memory",
+      "desc_now": "Turn your existing work agent into an online twin: portable setup templates and a DeepSeek Harness initializer.",
+      "desc_prev": "Turn your existing work agent into an online twin: portable setup templates and a DeepSeek Harness initializer."
     },
     {
-      "full_name": "gzxcaofei/Transformer-in-Transformer",
+      "full_name": "OrderG-X/dsh-mobile",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "扫二维码在手机浏览器远程操控电脑上的 DSH 任务（内置 Cloudflare 隧道，随时审批和追问）· Use DeepSeek Harness from your phone: scan a QR code to watch, reply and approve tasks anywhere.",
+      "desc_prev": "Use DeepSeek Harness (DSH) from your phone: scan a QR code, watch and steer the tasks on your computer from anywhere via a free Cloudflare tunnel. · DSH 手机端：扫码在手机浏览器里看电脑上的任务。"
+    },
+    {
+      "full_name": "MaxBill/dsh-file-explorer",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "文件管理器：DSH里的文件工作台——文件浏览、预览、编辑、操作、开终端、把文件交给Agent（AI 助手），一个面板全部搞定。",
+      "desc_prev": "DeepSeek Harness中的文件管理插件，可以管理本地文件，并快捷的和会话等联动操作"
+    },
+    {
+      "full_name": "oxmumu3/dot-dsh-connector",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Dot → DeepSeek Harness 原生插件：读取项目、派发任务、跟进结果。牛村木木山。",
+      "desc_prev": "Dot → DeepSeek Harness 原生插件：读取项目、派发任务、跟进结果。牛村木木山。"
+    },
+    {
+      "full_name": "tianyingAquila/minecraft-native-mcp",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Let an LLM play real Minecraft Java survival through MCP. DeepSeek played a random seed to the Ender Dragon. DSH plugin with dashboard, optional commander model, action log and stream overlay.",
+      "desc_prev": "Native Minecraft MCP with a DSH launcher, spatial perception, bounded actions and optional livestream widgets."
+    },
+    {
+      "full_name": "ITC-cloud-soft/biz-ai",
+      "previous": "conversation",
+      "current": "agent",
+      "desc_now": "Biz AI — DeepSeek Harness (DSH) plugins that make your business system speak first: it tells only the right person in Slack, LINE, Feishu, Teams…, answers with each employee's own permissions, and people approve. Works on a plain SQLite/PostgreSQL table too.",
+      "desc_prev": "Biz Assistant Framework — turn any IT system into an AI assistant that thinks, remembers and acts (Bridge v1 · conformance · server-kit)"
+    },
+    {
+      "full_name": "calisweetleaf/dsh-siwc-native",
+      "previous": "conversation",
+      "current": "resource",
+      "desc_now": "Sign in with ChatGPT provider for DeepSeek Harness: use your own ChatGPT plan through OpenAI's documented SIWC flow and the public Responses API. Not a Codex wrapper. Live model catalog, prompt-cache affinity, encrypted reasoning replay, per-model image input. English / 简体中文.",
+      "desc_prev": "Native Sign in with ChatGPT provider for DeepSeek Harness (Cordis). OAuth, live model discovery, Responses streaming, reasoning replay and cache affinity. English / 简体中文."
+    },
+    {
+      "full_name": "JiaL12/dsh-mcp-events",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Event-driven automation for DeepSeek Harness. Subscribe to MCP Events and automatically wake Agents with natural-language configuration.",
+      "desc_prev": "Opt-in MCP Events polling and durable delivery for DeepSeek Harness Sessions."
+    },
+    {
+      "full_name": "frankfurtlin/dsh-tavern",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "ARCHIVED (2026-12-04): character-card chat app for DeepSeek Harness. No longer maintained — kept read-only for reference.",
+      "desc_prev": "Character-card writing and roleplay for DeepSeek Harness"
+    },
+    {
+      "full_name": "LiuShi611/dsh-project-flow",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "Four-stage gated workflow for DeepSeek Harness: requirement, plan, build, QA — each stage in its own subagent session, with intent gate, watchdog, snapshot rollback and per-model cost accounting.",
+      "desc_prev": "Five-stage project workflow for DeepSeek Harness: intent, plan, build, self-check, acceptance"
+    },
+    {
+      "full_name": "xiaobu573040026/dsh-zh-thinking",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "DeepSeekRuntime（DSH）模型调用层插件，强制大模型用简体中文思考。不靠提示词劝说：在 llm/stream 拦截流式请求，扣住 reasoning 判语种，英文整段丢弃并重采样，只把中文思考透传给用户。v0.8 全文终审：中文开头、中途转英文同样拦下，判据用 19360 条真实思考全文校准（确定英文拦下 99.94%、确定中文误杀 0）。另含四标签控制台、/zh-thinking 斜杠命令、7 日与按模型统计、终端统计报告、事件导出与成本熔断。零第三方依赖。判据依据与可复现实验见 docs/EVIDENCE.md",
+      "desc_prev": "DeepSeekRuntime（DSH）模型调用层插件，强制大模型用简体中文思考。不靠提示词劝说：在 llm/stream 拦截每次流式请求，扣住 reasoning 开头判语种，英文就整次丢弃并重采样，只把中文思考透传给用户。v0.6.0 丝滑自动展开：rAF 实时展开、思考完成自动收起、图标不跳、用户手动优先。另含四标签统计控制台、/zh-thinking 斜杠命令、7日/按模型统计、事件导出清空与成本熔断。零第三方依赖。"
+    },
+    {
+      "full_name": "albumsean441-lang/psyche-core",
       "previous": "other",
       "current": "memory",
-      "desc_now": "这是将辩证法原则形式化的一个尝试和成果。一个 DSH（DeepSeek Harness）记忆插件。  意识的发展不过是精神的活动和对自己的回忆。 —— 黑格尔《精神现象学》",
-      "desc_prev": "Dialectic Audit for DSH — 27-cell Q/M/P structure, inversion detection, nested attention. 辩证法检验：Transformer in Transformer."
+      "desc_now": "LivingMemory v2 × Living Cognitive Engine for DeepSeek Harness (DSH 0.1.0-rc.5 .. 0.2.x) — 面向核心开发者与科研合作者的渠道无关认知陪伴实验运行时，内置七状态递归自改进（RSI）状态机、三阶认知蒸馏管线、Super-Agent 跨窗连续性与 WebUI 观测/治理控制台。",
+      "desc_prev": null
     }
   ]
 }
