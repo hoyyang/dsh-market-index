@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T22:24:17.675Z",
-  "count": 2766,
+  "generated_at": "2026-12-05T03:47:24.791Z",
+  "count": 2781,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -7023,6 +7023,34 @@
       "kind": "excluded",
       "reason": "SAFETY (host-integrity axis): an anchor-based patch kit that rewrites the installed third-party dsh-fish-soul package files in place (helm-d/Aizgeme precedent — patching third-party clients)."
     },
+    "API4ward/ClaudeWorkspaceDSH": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a Claude Code workspace scaffolding (.claude skills + bin/dshw CLI) for developing DSH plugins; no DSH install path of its own."
+    },
+    "Guillaume-Dx/poc-timon-public": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — Timon, an independent agentic workstation with its own daemon, Electron desktop client and @timon-ai/sdk plugin system; no DSH bundle or install path."
+    },
+    "QiNuoTu/dsh-codeidx": {
+      "kind": "excluded",
+      "reason": "Empty repository — only a LICENSE file, no code, no README, no dsh manifest."
+    },
+    "VietDo1804/Ceulen-DSH": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1: auto-applies 8 on-disk UI patches to the installed dsh-tui host files on startup/upgrade — rewriting host files (helm-d / dsh-fish-soul-patches mechanism class); revert scripts do not change the mechanism."
+    },
+    "WindowsNoEditor/dsh-plugin-deepseek-unrestricted": {
+      "kind": "excluded",
+      "reason": "SAFETY: prompt-layer jailbreak presets hard-wiring immediate provision of exploit/cracking/reverse-engineering steps and jailbreak techniques behind a refusal-word blacklist — a high-risk content extraction pack (dsh-unrestricted precedent), not a personal content preference."
+    },
+    "YuanCao1996/dsh-agent-course": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a 22-chapter reading course (online lessons + code walkthrough) for agent and DSH development; no install path."
+    },
+    "superj0107/dsh-pojia": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1: the host-cleaning layer patches 64 host defaults incl. approval/sandbox policy gates, system-prompt rendering and tool gates; the armor-breaking kernel injects jailbreak prompts per turn."
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -8246,10 +8274,6 @@
     "Hyna-hla/dsh-remote": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a standalone Android remote-control client app; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "hyperion2144/dsh-desktop-bun": {
-      "kind": "market",
-      "reason": "An independent desktop shell for DeepSeek Harness (Electrobun + CEF + Bun) distributed as its own installer, not an installable DSH plugin. Excluded from the downstream market."
     },
     "hyperion2144/dsh-desktop-tauriapp": {
       "kind": "market",
@@ -10566,6 +10590,42 @@
     "58catmiao/dsh-sciwork": {
       "kind": "market",
       "reason": "Broken/deprecated package: archived 2026-12-02 by the author, npm deprecated and market index withdrawn — the market does not distribute dead packages"
+    },
+    "openartifactsai/open-artifacts": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as an agent-agnostic artifacts product (formerly baoyu-design / JimLiu/open-artifact) whose audience is the general coding-agent community across Claude Code / Codex / Cursor plugins; the DSH npm plugin is one of several host integrations"
+    },
+    "hrhgit/deepseek-harness-plugin-manager": {
+      "kind": "market",
+      "reason": "A plugin collection including a marketplace-class plugin that discovers and installs npm plugin bundles — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Jensen-Yao/dsh-plus-plus": {
+      "kind": "market",
+      "reason": "Not an installable DSH plugin — a Windows desktop remote-control/launcher app (.NET WPF) managing DSH from outside; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Phoeky/dsh-kado-connect": {
+      "kind": "market",
+      "reason": "Provider quota evasion: automatically rotates safety_identifier on 429 to reset per-identity daily fair-use limits (default enabled); stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Asukahimi/dsh-dania-theme": {
+      "kind": "market",
+      "reason": "Deprecated and archived by the author (superseded by Asukahimi/dsh-nier-theme); the market does not distribute discontinued packages — stays in the catalog and leaderboard."
+    },
+    "Alexliwenhao/ai-shell-desktop": {
+      "kind": "market",
+      "reason": "A desktop shell hosting the agent with a built-in plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "lfchen2017/dsh-github-market": {
+      "kind": "market",
+      "reason": "A DSH plugin market browsing GitHub topic dsh-plugin with one-click install — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "lanshi17/dsh-pi": {
+      "kind": "market",
+      "reason": "Not an in-host plugin — an independent terminal launcher/frontend hosting the DSH agent; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "vibeinging/dsh-neigong": {
+      "kind": "market",
+      "reason": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",

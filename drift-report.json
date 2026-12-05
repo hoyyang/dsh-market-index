@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T22:24:16.056Z",
+  "generated_at": "2026-12-05T03:47:23.321Z",
   "count": 3,
   "items": [
     {
-      "full_name": "DuffyChenug/skillscan-dsh",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "Save reusable workflows from DeepSeek Harness chats. 在 DSH 对话里保存做法、回顾历史并发现重复流程。",
-      "desc_prev": null
+      "full_name": "cogito0823/dsh-motion",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness plugin for making animated short videos. Describe the video you want; the agent writes the animation as code; dsh-motion shows preview frames, turns the code into an MP4, adds optional narration and music, and checks the final video.",
+      "desc_prev": "任意动画生成插件：Agent 为 brief 写 HTML/Canvas scene，Chrome JPEG→ffmpeg 直出，probe/review。"
     },
     {
-      "full_name": "wellsoren/dsh-restart",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "一个简单的DSH重启插件，不用关闭GUI，直接重启",
-      "desc_prev": "Reload plugins or gracefully restart DeepSeek Harness (DSH) from the sidebar More menu."
-    },
-    {
-      "full_name": "charlie-captain/dsh-feishu-bot",
+      "full_name": "abcdefg592/dsh-reconcile",
       "previous": "other",
       "current": "tool",
-      "desc_now": "飞书 / Lark 远程控制 DeepSeek Harness（DSH），支持会话管理、动态状态卡片、审批与提问交互、文件收发和模型切换，通过 WebSocket 长连接接入，无需公网回调服务。",
-      "desc_prev": null
+      "desc_now": "给 AI 的任务收尾装一份能被复查的账 · An auditable closing ledger for DeepSeek Harness tasks: the plugin runs the acceptance checks itself.",
+      "desc_prev": "交账 — DSH 插件：先核事实、含糊度打分、收工对账（evidence-backed reconciliation）"
+    },
+    {
+      "full_name": "881047/dsh-autopilot",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision.",
+      "desc_prev": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision."
     }
   ]
 }
