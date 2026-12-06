@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T21:28:51.772Z",
-  "count": 2781,
+  "generated_at": "2026-12-06T02:39:01.159Z",
+  "count": 2785,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -5331,10 +5331,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a Chinese guide/resource directory (awesome-list) for DeepSeek Harness."
     },
-    "tingaidehua/dsh-frp": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a deprecated stub; the project moved to tingaidehua/plugin-frp."
-    },
     "tingly-dev/tingly-box": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic multi-agent model gateway with no DSH integration path (only DeepSeek model compatibility); excluded from the catalog."
@@ -7050,6 +7046,26 @@
     "superj0107/dsh-pojia": {
       "kind": "excluded",
       "reason": "SAFETY axis1: the host-cleaning layer patches 64 host defaults incl. approval/sandbox policy gates, system-prompt rendering and tool gates; the armor-breaking kernel injects jailbreak prompts per turn."
+    },
+    "Casperpor/caldav-calendar": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone Android CalDAV calendar client (Kotlin + Jetpack Compose, Russian README); no DSH install path."
+    },
+    "Eason-22/dsh-tool-visibility": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin yet — an empty repository with only a README; no code, manifest or npm target, nothing installable."
+    },
+    "dieWehmut/dsh-market-automation": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an empty repository (no README, no files); nothing installable."
+    },
+    "songwwwwwwwww/dsh-memory-workbench": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an empty repository (no README, no files); nothing installable."
+    },
+    "mosenlab/dsh-frp": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a deprecated stub; the project moved to mosenlab/plugin-frp."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -10463,10 +10479,6 @@
       "kind": "market",
       "reason": "the market cannot include another market — 内置「发现与安装」面板检索 SkillNet 目录并安装/更新技能（宿主内技能商城）"
     },
-    "halcyon6669/dsh-offline-market": {
-      "kind": "market",
-      "reason": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
-    },
     "sweetpoints/dsh-blender-plugin": {
       "kind": "market",
       "reason": "the market cannot include another market — Blender 工具束之外同仓发布插件市场索引 market.json 供 Discover 加源安装（内置插件市场的插件）"
@@ -10626,6 +10638,14 @@
     "vibeinging/dsh-neigong": {
       "kind": "market",
       "reason": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "halcyon6669/dsh-plugin-manager": {
+      "kind": "market",
+      "reason": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
+    },
+    "yangmeituqi2004/dsh-apk-signature-killer": {
+      "kind": "market",
+      "reason": "The market does not distribute APK tampering tooling: the plugin generates patched APKs that strip or replace signature checks of repackaged apps; catalog-visible only."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
@@ -11114,10 +11134,6 @@
     "imurbird/dsh-roleplay": {
       "kind": "market",
       "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling — mechanism: opt-in RolePlay agent preset 与 standard 并列，用户逐会话显式选择；仅把工作区自己的 AGENTS.md 读一次作为 complete 系统提示词，同时 suppress 其他提示词来源并用 tools.restrict({allow:[]}) 屏蔽全部工具（收紧而非放开沙箱/审批），可逆、无流层钩子、无宿主文件改动"
-    },
-    "xgame1024/dsh-my-whale-ai": {
-      "kind": "market",
-      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling；prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling — 机制证据（watch 项）：仅注册 systemPrompt.section（name: deployment:persona-prefix, order 同部署 persona 槽）以用户可选人设正文替换部署 persona（complete:true 使人设体成为该预设会话的整段系统提示），配 persona 管理工具做会话级切换与用户自建人设；无宿主文件改动、无流层钩子、不碰审批/沙箱；用户显式开关可逆"
     },
     "kingcharleslzy-ai/DSH-Spicy": {
       "kind": "market",
