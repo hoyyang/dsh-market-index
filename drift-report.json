@@ -1,34 +1,41 @@
 {
-  "generated_at": "2026-12-06T20:07:39.590Z",
-  "count": 4,
+  "generated_at": "2026-12-07T11:26:54.068Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "thePlannerIvan/planners-form",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Planner's Desk 一键安装器（DSH 插件）：勾选安装与更新整套 Skill、自动准备 Python/Chromium 运行环境与诊断修复",
-      "desc_prev": "Planner's Desk 一键安装器（DSH 插件）：在设置页一键勾选安装整套 Skill、自动准备依赖与检查更新"
-    },
-    {
-      "full_name": "DuffyChenug/skillscan-dsh",
+      "full_name": "leoan698-tom/dsh-sessivra",
       "previous": "conversation",
-      "current": "tool",
-      "desc_now": "Turn DeepSeek Harness chats into reusable skills. Discover locally, review with optional AI help, then install or export a ZIP. 从对话中本地发现做法，可选 AI 起草，审核后安装或导出技能包。",
-      "desc_prev": "Save reusable workflows from DeepSeek Harness chats. 在 DSH 对话里保存做法、回顾历史并发现重复流程。"
+      "current": "document",
+      "desc_now": "DeepSeek Harness 非官方协作插件。在会话间派发任务、验收结果，和 AI 一起编辑文档、表格与白板，使用本机或 SSH 终端。",
+      "desc_prev": "DSH Sessivra 支持会话通信、拖拽分屏和任务协作。从会话树拖入草稿可添加 @ 会话引用。主会话交办任务、接收关联回复、处理共享裁决，验收产物后放行后续任务。npm 包名 dsh-plugin-sessivra。"
     },
     {
-      "full_name": "mark-qtech/dsh-inline-link-preview",
-      "previous": "web-ui",
-      "current": "notify",
-      "desc_now": "把 DeepSeek Harness 里的冗长网址自动变成「平台图标 + 标题」芯片（粘贴秒变 · 已发消息右键菜单 · 敲 @ 0ms 复用 · 保留原链不烧 Token），支持飞书、公众号、B站、GitHub、arXiv 等",
-      "desc_prev": "在 DeepSeek Harness 中把冗长网址自动变成清爽的「平台图标 + 标题」（粘贴即预览 · 原生右键菜单 · @ 秒选近期链接），复制与发送始终保留原网址"
-    },
-    {
-      "full_name": "atorber/dsh-china-model-providers",
+      "full_name": "qinvnb/dsh-cursor-integration",
       "previous": "other",
-      "current": "resource",
-      "desc_now": "把国内主流大模型服务商做成一个可点选的目录，一键接入 DSH。",
+      "current": "web-ui",
+      "desc_now": "Use Cursor SDK models in DeepSeek Harness with multi-account routing, native session reuse, and a usage status bar.",
       "desc_prev": null
+    },
+    {
+      "full_name": "qinvnb/dsh-framewake",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Customize DeepSeek Harness startup videos, playback duration, and Windows launch window size.",
+      "desc_prev": "DSH 启动设置：导入启动视频，设置播放时长、画面比例和 Windows 启动窗口大小。"
+    },
+    {
+      "full_name": "p-lp/dsh-work-tree",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "dsh-work-tree：工作树/任务树，想法记录。",
+      "desc_prev": "DSH 插件：右侧栏停靠的手工工作树。节点自由摆放，子树双向同步，支持工作树分级与跨树搬运。不读对话，数据全在本地。"
+    },
+    {
+      "full_name": "qingweimahuadong/dsh-refresh-restart",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Adds refresh and restart buttons to the DSH Desktop Windows titlebar, with a quick flash and a refreshed toast after refresh and a restarted toast after the client relaunches.",
+      "desc_prev": "Adds refresh and restart buttons to the DSH Desktop Windows titlebar, with a quick flash and a refreshed toast after refresh and a restarted toast after the client relaunches."
     }
   ]
 }
