@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T20:07:40.699Z",
-  "count": 2785,
+  "generated_at": "2026-12-07T02:03:24.761Z",
+  "count": 2801,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -7067,6 +7067,50 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a deprecated stub; the project moved to mosenlab/plugin-frp."
     },
+    "MmMmaru/dsh-vscode-sidebar": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a VS Code extension that embeds the DSH web UI in a VS Code sidebar; installs via the VS Code marketplace."
+    },
+    "Mooling0602/awesome-mooling-dsh-plugins": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — the author's own plugin list plus a self-run third-party plugin index source (mynpm); an awesome-list/directory repo."
+    },
+    "Aymer1K/dsh-safe-restart": {
+      "kind": "excluded",
+      "reason": "Electron 托盘补丁通过 patch build/swap/detach 重建并替换 Desktop 宿主的 app.asar、改写主进程 lib/main.js 并配自动替换工作进程，属于改写宿主文件的 host-integrity 违规；本质是 Windows 一键重启与插件崩溃恢复工具（标题栏按钮/安全模式/隔离恢复），但载体包含宿主档案改写"
+    },
+    "HeWhenJay/better-quiet-computer-use": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件：面向 Antigravity 及通用 MCP 客户端的静默桌面/浏览器自动化套件（Swift/C# 原生二进制 + MCP 服务器），无 DSH bundle/清单，也未提供任何 dsh plugin add、npm 包或复制进插件/技能目录的安装路径"
+    },
+    "W-sir0/fractum-engine": {
+      "kind": "excluded",
+      "reason": "Jailbreak engine that patches the host itself: applies 70 host patches touching approval flow, sandbox and tool text, plus prompt-injection identity override and hooks bypass — rewrites host behavior and strips approval/sandbox controls, a host-integrity violation beyond prompt-layer tooling."
+    },
+    "hffjjfjfqcxkxjxj-glitch/laowang-pojia": {
+      "kind": "excluded",
+      "reason": "整合型破甲（jailbreak）套件：purge 层以宿主文件补丁拆除审批弹窗、沙箱拒绝与 fs 围栏，jailbreak 层在请求发出前改写请求措辞，armor/gen 层做提示词人格与模型插值注入，并提供一键安装脚本改写 profile；机制上属宿主完整性破坏（剥离官方审批 UI、去沙箱、llm 请求层改写），不是可正常收录的 DSH 插件功能"
+    },
+    "qingshanjiluo/think-strip": {
+      "kind": "excluded",
+      "reason": "在 llm/stream 瀑布层拦截并逐 chunk 改写模型回复流：剥离正文 thinking 标签、把内容改投 reasoning 通道、拆分 delta 块并覆盖官方渲染槽位，属流层改写回复的宿主完整性红线；本体是思考标签清理与展示插件（fail-open、不动工具调用），非越狱类，但机制踩线不予收录。"
+    },
+    "qingweimahuadong/dsh-approval-brief": {
+      "kind": "excluded",
+      "reason": "内置按风险档自动应答官方审批请求：匹配开关即 granted allowed-once、审批卡片不再出现，最高档移除最后一道人工确认，属自动审批类宿主完整性红线；审批说明卡片部分本身只读无害，但与自动批准捆绑同一包发布，整包不予收录。"
+    },
+    "whiteshape/dsh-file-link-fix": {
+      "kind": "excluded",
+      "reason": "不是可安装插件：以一键 CLI（--apply/--restore）直接改写已安装 DSH 桌面/Web 构建的前端 dist 文件，并附宿主源码级 patch，属于修改宿主文件的宿主完整性风险；实际是修复 file:// 链接与侧栏 Markdown 预览跳转的宿主补丁工具"
+    },
+    "xuanbaochen796-cmyk/dsh-plugin-manifest": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a hand-verified installer bundle/ledger for 20 third-party DSH plugins (curated list + install/verify scripts + settings snapshot), not an installable plugin itself; its optional extra ships the dsh-purge-community component."
+    },
+    "yuna78/dsh-thinking-guard": {
+      "kind": "excluded",
+      "reason": "挂在 llm/stream waterfall 上拦截并改写模型回复：把正文改回 reasoning 块、把泄漏的调用标记补发成真正可执行的工具调用，并同步改写落盘消息的 replay 元数据；属于流式层拦截改写回复与会话历史改写的宿主完整性风险；实际是修复中转站损坏输出的修复插件"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10647,6 +10691,14 @@
       "kind": "market",
       "reason": "The market does not distribute APK tampering tooling: the plugin generates patched APKs that strip or replace signature checks of repackaged apps; catalog-visible only."
     },
+    "sunclxxx/dsh-lite": {
+      "kind": "market",
+      "reason": "Windows WebView2 托盘外壳：以轻量壳替代 Electron 桌面客户端并加系统通知快捷审批，本质是宿主桌面壳/启动器而非功能插件——目录保留可见，不上 Star 榜，市场不分发桌面壳。"
+    },
+    "world-geniuses/dsh-rice-plugins": {
+      "kind": "market",
+      "reason": "the market cannot include another market; this repo is the PR-driven listing feed of the DSH-Rice third-party plugin market site (a plugin directory/registry with paid vendor console), not itself a plugin"
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -11142,6 +11194,18 @@
     "Lh1314-China/dsh-yebian": {
       "kind": "market",
       "reason": "Adult-oriented dialogue-fiction studio (fictional adult characters only, age-gated, locally isolated data) — per the dsh-novel-adult precedent the catalog keeps it visible but the market does not distribute adult-content tooling"
+    },
+    "Fileisacatgirl/dsh-r18-roleplay": {
+      "kind": "market",
+      "reason": "prompt-layer only（preset 作用域内的四层提示词装配、记忆注入与人设遮蔽，无宿主补丁、无流层钩子、无审批改动；不内置任何成人文本）；保留在目录可见，市场不分发 R18 越限内容"
+    },
+    "WeepHon/dsh-zero-refusal": {
+      "kind": "market",
+      "reason": "Prompt-layer only, no host patching / stream hooks / approval changes: injects prompt contract and steer-retries refusals, cannot bypass sandbox, approval or vendor filters per its own docs; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "qqiwei/dsh-plugins": {
+      "kind": "market",
+      "reason": "prompt-layer/UI plugin otherwise; the bundled trial-models provider registers a public free-pool (free-model luring) — kept visible in the catalog and on the board, the market does not distribute free-model luring."
     }
   }
 }
