@@ -1,55 +1,76 @@
 {
-  "generated_at": "2026-12-08T00:45:22.253Z",
-  "count": 7,
+  "generated_at": "2026-12-08T11:48:15.501Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "gluztm/dsh-chief",
-      "previous": "memory",
-      "current": "vision",
-      "desc_now": "蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默，独立 L0 顾问把关（双进度条/识图）、长会话 KV 缓存保护、跨对话协同、常驻认知桌面、五套主题、记忆/档案分家、6 通道传呼与四级安全防护。 Quiet DSH sidekick: 0-byte muted defaults, standalone L0 advisor, KV prefix-cache protection, cross-chat collab, Cognitive Desktop, 5 V3 themes, memory/archive split, 6-channel pagers & 4-tier guardrails.",
-      "desc_prev": "蹲在 DeepSeek Harness 旁的小助手：默认静默零打扰，五套主题与摸头三档频率、L0 只读自主顾问会诊、常驻认知桌面调容、记忆与工程档案分家、6 通道传呼及事前安全拦截。 Quiet DSH sidekick: muted defaults, 5 V3 themes, L0 advisor consult, Cognitive Desktop, memory/archive split & audited guardrails."
-    },
-    {
-      "full_name": "huasheng-labs/dsh-huasheng",
+      "full_name": "yyh-001/DSH-X",
       "previous": "other",
-      "current": "web-ui",
-      "desc_now": "在 DeepSeek Harness 里用花生做视频：和 agent 一起定选题、写稿，侧边面板看规划、报价和成片 · Huasheng video creation in DeepSeek Harness",
-      "desc_prev": "DeepSeek Harness plugin for making videos with Huasheng."
-    },
-    {
-      "full_name": "mengge237/dsh-composer-ease",
-      "previous": "coding",
       "current": "tool",
-      "desc_now": "DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids",
-      "desc_prev": "DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids"
+      "desc_now": "DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.",
+      "desc_prev": "DeepSeek Harness 启动器：启动项与多实例，版本、插件、整合包、MCP 和技能管理。A DeepSeek Harness launcher: launch entries, multiple instances, versions, plugins, modpacks, MCP and skills."
     },
     {
-      "full_name": "MorseWayne/dsh-team-router",
+      "full_name": "mark-qtech/dsh-pixel-world",
       "previous": "agent",
-      "current": "tool",
-      "desc_now": "Task-category model routing, evidence-backed smart selection, and local CLI agent orchestration (Codex / AGY) for DeepSeek Harness — with live SSE viewer, multi-turn resume, and Git worktree diff/merge.",
-      "desc_prev": "Route native DeepSeek Harness subagent and team delegations across 12 built-in and up to 8 custom task categories."
+      "current": "notify",
+      "desc_now": "DeepSeek Harness 16-bit 像素桌面宠物（桌宠）与多代理置顶控台：会话与子代理 1:1 变小人打工（桌角小窗审批提醒 · Y 键准奏放行 · S 键插话纠偏 · 御书房批折子/海底捞甩面/修仙渡劫等 24 套像素世界 · 零 Key 让 DS 造新世界 · 像素打工日报海报 & GIF）",
+      "desc_prev": "像素世界 (Pixel World) — Live 16-bit pixel-art world visualization of DeepSeek Harness sessions & subagents"
     },
     {
-      "full_name": "zeudh/dsh-ticker-overlay",
+      "full_name": "xiyoungplus/dsh-auris-oculi",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "Local audio/video/image analysis for DSH: transcription with per-sentence anchors, prosody metrics, speaker labeling, image recognition. On-device inference.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "liqihaoshuai/dsh-relay",
+      "previous": "agent",
+      "current": "web-ui",
+      "desc_now": "DSH 审核返修环插件：派活给子代理执行、另一个模型独立审核，不通过带驳回意见打回重做。含派发前确认清单、连续驳回后人工升级，以及按会话列出每次子模型调用及其报告与判定的面板。",
+      "desc_prev": "DSH 审核返修环插件：派活给子代理执行，另一个厂商的模型独立审核，不通过带驳回意见打回重做。"
+    },
+    {
+      "full_name": "iceglint/azimuthd",
+      "previous": "notify",
+      "current": "other",
+      "desc_now": "Send work from QQ groups or Slack to your local Codex, Claude Code, or DeepSeek Harness, with a durable queue and delivery receipts.",
+      "desc_prev": "Azimuthd: self-hosted multi-IM (Slack, QQ/OneBot v11) & multi-harness (DeepSeek Harness, Codex) durable control plane for coding agents with SQLite delivery receipts"
+    },
+    {
+      "full_name": "751969653/dsh-fish-ears",
+      "previous": "conversation",
+      "current": "other",
+      "desc_now": "DSH 的耳朵：本地优先的语音转写（SenseVoice / Paraformer 离线 ASR + 云端兜底），支持 B站 视频音轨和本机 HTTP 接口。",
+      "desc_prev": "Local-first speech transcription for DSH: bundled SenseVoice/Paraformer ASR, optional cloud omni fallback, HTTP endpoint for chat bridges, and Bilibili video audio."
+    },
+    {
+      "full_name": "Smazinge/dsh-baidu-backup",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "Always-on-top ticker for DeepSeek Harness: watch a running session, type into it and stop it from anywhere, even when the harness window is buried under a fullscreen game.",
-      "desc_prev": "Always-on-top ticker strip for DeepSeek Harness — live session progress, scrollable history, inline reply and stop button."
+      "desc_now": "Baidu Netdisk backup plugin for DeepSeek Harness: settings panel plus baidu_status / baidu_plan / baidu_backup tools.",
+      "desc_prev": "DSH plugin: incremental, scheduled backup of DSH_HOME and a workspace folder to your own Baidu Netdisk account. Bring your own AppKey."
     },
     {
-      "full_name": "Seramys/dshq",
-      "previous": "tool",
-      "current": "resource",
-      "desc_now": "为 DeepSeek Harness (DSH) 插件打造的质量门禁与认证平台：真实卸载、effect 泄漏、生命周期、HMR、跨版本矩阵、质量分、徽章、CI 门禁与 registry。能启动 ≠ 能卸载。| Quality gates & certification for DeepSeek Harness (DSH) plugins: real unload, effect leaks, lifecycle, HMR, cross-version matrix, score, badge, CI gate and registry. It boots ≠ it unloads cleanly.",
-      "desc_prev": "为 DeepSeek Harness (DSH) 插件生态打造的插件质量与治理平台。每个插件，都该先体检，再上生产。| Plugin quality & governance for the DeepSeek Harness (DSH) ecosystem. Every plugin gets a checkup before production."
-    },
-    {
-      "full_name": "geluoruixilan444-jpg/dsh-skilldex",
+      "full_name": "Morpho0610/dsh-bilibili",
       "previous": "other",
       "current": "tool",
-      "desc_now": "DeepSeek Harness 的 Skill 图鉴：扫描本机所有 skill，诊断坏掉的和装重了的，在设置页里直接浏览、搜索、复制唤起口令。",
-      "desc_prev": "DeepSeek Harness ? Skill ??:?????? skill(??? + ????),????????????"
+      "desc_now": "DSH 插件：B站工具（扫码登录、查播放与互动数据、看评论、搜视频、点赞/评论/关注）",
+      "desc_prev": "DSH插件：扫码登陆B站，点赞/评论/关注。"
+    },
+    {
+      "full_name": "GaoYangBenYang/dsh-plugin-link",
+      "previous": "other",
+      "current": "notify",
+      "desc_now": "用微信或 QQ 与本地 DSH 对话：扫码即连，只出站、不需要公网。",
+      "desc_prev": null
+    },
+    {
+      "full_name": "moving-hawk/dsh-annotate",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "面向公式阅读的DSH插件",
+      "desc_prev": "面向公式阅读的DSH插件"
     }
   ]
 }
