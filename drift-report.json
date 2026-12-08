@@ -1,76 +1,48 @@
 {
-  "generated_at": "2026-12-08T11:48:15.501Z",
-  "count": 10,
+  "generated_at": "2026-12-08T23:34:35.931Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "yyh-001/DSH-X",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.",
-      "desc_prev": "DeepSeek Harness 启动器：启动项与多实例，版本、插件、整合包、MCP 和技能管理。A DeepSeek Harness launcher: launch entries, multiple instances, versions, plugins, modpacks, MCP and skills."
-    },
-    {
-      "full_name": "mark-qtech/dsh-pixel-world",
-      "previous": "agent",
+      "full_name": "strukto-ai/mirage",
+      "previous": "coding",
       "current": "notify",
-      "desc_now": "DeepSeek Harness 16-bit 像素桌面宠物（桌宠）与多代理置顶控台：会话与子代理 1:1 变小人打工（桌角小窗审批提醒 · Y 键准奏放行 · S 键插话纠偏 · 御书房批折子/海底捞甩面/修仙渡劫等 24 套像素世界 · 零 Key 让 DS 造新世界 · 像素打工日报海报 & GIF）",
-      "desc_prev": "像素世界 (Pixel World) — Live 16-bit pixel-art world visualization of DeepSeek Harness sessions & subagents"
+      "desc_now": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+      "desc_prev": "The World's First Virtual Terminal for AI Agents"
     },
     {
-      "full_name": "xiyoungplus/dsh-auris-oculi",
-      "previous": "other",
-      "current": "vision",
-      "desc_now": "Local audio/video/image analysis for DSH: transcription with per-sentence anchors, prosody metrics, speaker labeling, image recognition. On-device inference.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "liqihaoshuai/dsh-relay",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "DSH 审核返修环插件：派活给子代理执行、另一个模型独立审核，不通过带驳回意见打回重做。含派发前确认清单、连续驳回后人工升级，以及按会话列出每次子模型调用及其报告与判定的面板。",
-      "desc_prev": "DSH 审核返修环插件：派活给子代理执行，另一个厂商的模型独立审核，不通过带驳回意见打回重做。"
-    },
-    {
-      "full_name": "iceglint/azimuthd",
-      "previous": "notify",
-      "current": "other",
-      "desc_now": "Send work from QQ groups or Slack to your local Codex, Claude Code, or DeepSeek Harness, with a durable queue and delivery receipts.",
-      "desc_prev": "Azimuthd: self-hosted multi-IM (Slack, QQ/OneBot v11) & multi-harness (DeepSeek Harness, Codex) durable control plane for coding agents with SQLite delivery receipts"
-    },
-    {
-      "full_name": "751969653/dsh-fish-ears",
+      "full_name": "xbzbing/dsh-privacy-gateway",
       "previous": "conversation",
-      "current": "other",
-      "desc_now": "DSH 的耳朵：本地优先的语音转写（SenseVoice / Paraformer 离线 ASR + 云端兜底），支持 B站 视频音轨和本机 HTTP 接口。",
-      "desc_prev": "Local-first speech transcription for DSH: bundled SenseVoice/Paraformer ASR, optional cloud omni fallback, HTTP endpoint for chat bridges, and Bilibili video audio."
+      "current": "tool",
+      "desc_now": "隐私网关：密钥、Cookie、个人信息在发给模型前自动脱敏，回复里还原；另附出站清单，按目标记下本进程发出的每个请求及处理方式。装上即用，覆盖所有模型。 / Privacy Gateway: keys, cookies and personal data are redacted before they reach the model and restored in the reply, plus an outbound inventory listing every request this process sends, by destination and by how it was handled. Install once, covers every model.",
+      "desc_prev": "隐私网关：密钥、Cookie、个人信息在发给模型前自动脱敏，回复里还原。装上即用，覆盖所有模型。 / Privacy Gateway: keys, cookies and personal data are redacted before they reach the model, and restored in the reply. Install once, covers every model."
     },
     {
-      "full_name": "Smazinge/dsh-baidu-backup",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "Baidu Netdisk backup plugin for DeepSeek Harness: settings panel plus baidu_status / baidu_plan / baidu_backup tools.",
-      "desc_prev": "DSH plugin: incremental, scheduled backup of DSH_HOME and a workspace folder to your own Baidu Netdisk account. Bring your own AppKey."
-    },
-    {
-      "full_name": "Morpho0610/dsh-bilibili",
+      "full_name": "jjjjjjjjnnjnn/dsh-triage",
       "previous": "other",
       "current": "tool",
-      "desc_now": "DSH 插件：B站工具（扫码登录、查播放与互动数据、看评论、搜视频、点赞/评论/关注）",
-      "desc_prev": "DSH插件：扫码登陆B站，点赞/评论/关注。"
+      "desc_now": "分诊台 / Triage — the judgment layer for DeepSeek Harness plugins: why a plugin silently disappeared, and whether a candidate survives your exact environment.",
+      "desc_prev": "分诊台 / Triage — the judgment layer for DeepSeek Harness plugins: why a plugin silently disappeared, and whether a candidate survives your exact environment."
     },
     {
-      "full_name": "GaoYangBenYang/dsh-plugin-link",
-      "previous": "other",
-      "current": "notify",
-      "desc_now": "用微信或 QQ 与本地 DSH 对话：扫码即连，只出站、不需要公网。",
-      "desc_prev": null
+      "full_name": "efef3/dsh-echo-guard",
+      "previous": "document",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness 插件：长对话里模型的思考会退化——每句盖「好」「嗯」、草稿行越堆越多、同一句复读到打转、正文还会混进推敲。它删掉成堆的收束词和过期草稿行，其余原文照录、事件日志一个字不动；急停掐掉死循环之后，下一轮第一步把留下的重复清干净；配合宿主补丁能把改写写回本人署名。附带正文漏推敲的巡看（只报不改）、删字统计、宿主补丁体检和三条只读命令。96 条测试。",
+      "desc_prev": "Strips filler-word flooding from model-visible reasoning history (DSH plugin)."
     },
     {
-      "full_name": "moving-hawk/dsh-annotate",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "面向公式阅读的DSH插件",
-      "desc_prev": "面向公式阅读的DSH插件"
+      "full_name": "coldrainthreeautumnleaves/dsh-concierge",
+      "previous": "memory",
+      "current": "vision",
+      "desc_now": "DeepSeek Harness 维护中心：更新与回退、插件管理、记忆与知识库、生图、性能调优、玻璃皮肤与动态壁纸。",
+      "desc_prev": "DeepSeek Harness 维护中心：更新与回退、插件管理、记忆与知识库、性能调优、玻璃皮肤与动态壁纸。"
+    },
+    {
+      "full_name": "UltraBlur/dsh-cowrite",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "Typora-style live Markdown editor for the DeepSeek Harness right sidebar: edit a workspace file beside the conversation, with conflict detection when the agent writes it too.",
+      "desc_prev": "Editable Markdown co-writing tab for the DeepSeek Harness right sidebar: live block editing, instant save with conflict detection, TeX and mermaid subsets, 742 offline assertions."
     }
   ]
 }
