@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T23:34:37.521Z",
-  "count": 2593,
+  "generated_at": "2026-12-09T07:53:13.052Z",
+  "count": 2602,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -4943,10 +4943,6 @@
       "kind": "excluded",
       "reason": "Repost/clone of Hilbert-beinghappy/seektty"
     },
-    "william-jin-cmu/cetus": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone macOS desktop client (with an iOS app) that drives six agent CLIs (Claude Code, Codex, dsh, OpenCode, Grok Build, Kimi CLI) as interchangeable runtimes; DeepSeek Harness appears only as a runtime the app launches, with no plugin manifest or install path."
-    },
     "WindLX/paper_plane_x": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a local-first paper-reading workbench."
@@ -5930,6 +5926,22 @@
     "yuna78/dsh-thinking-guard": {
       "kind": "excluded",
       "reason": "挂在 llm/stream waterfall 上拦截并改写模型回复：把正文改回 reasoning 块、把泄漏的调用标记补发成真正可执行的工具调用，并同步改写落盘消息的 replay 元数据；属于流式层拦截改写回复与会话历史改写的宿主完整性风险；实际是修复中转站损坏输出的修复插件"
+    },
+    "williamjinq/cetus": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone macOS desktop client (with an iOS app) that drives six agent CLIs (Claude Code, Codex, dsh, OpenCode, Grok Build, Kimi CLI) as interchangeable runtimes; DeepSeek Harness appears only as a runtime the app launches, with no plugin manifest or install path."
+    },
+    "Aside486/Fish-plugin": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — roleplay scripts (run a shop, fall in love) for the yuyuworld.app \"fish world\" game rules; no DSH manifest, no install path."
+    },
+    "Forence1999/dsh-gam": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an empty placeholder shell bundle: the entry apply() is a no-op and the README marks every feature as planned (项目规划中); installing it registers no tool, service or UI."
+    },
+    "codogi/dsh-vault": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a personal profile backup repo whose restore.sh overwrites host config files (cordis.yml / package.json) and relinks plugin directories; ships a locally modded dsh-session-hud rather than an installable bundle."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -8787,10 +8799,6 @@
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog, excluded from the downstream market."
     },
-    "william-jin-cmu/dsh-global-launcher": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: Global-hotkey prompt bar that starts DeepSeek Harness sessions from anywhere on macOS — an external companion launcher rather than an in-app plugin feature, so approve into the catalog but keep it off the star board and market. Stays in the catalog."
-    },
     "William2333ZZ/mywork-deepseekharness": {
       "kind": "market",
       "reason": "A desktop shell/launcher/client, not an installable DSH plugin. Excluded from the downstream market."
@@ -9495,10 +9503,6 @@
       "kind": "market",
       "reason": "Not an in-host plugin — an independent terminal launcher/frontend hosting the DSH agent; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "vibeinging/dsh-neigong": {
-      "kind": "market",
-      "reason": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "halcyon6669/dsh-plugin-manager": {
       "kind": "market",
       "reason": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
@@ -9902,6 +9906,26 @@
     "zp-home/dsh-recommend": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: ecosystem leaderboard/scoring pipeline + in-DSH plugin (model tools + settings tab) with install commands — functions as in-host directory/discovery, market-class"
+    },
+    "williamjinq/dsh-global-launcher": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: Global-hotkey prompt bar that starts DeepSeek Harness sessions from anywhere on macOS — an external companion launcher rather than an in-app plugin feature, so approve into the catalog but keep it off the star board and market. Stays in the catalog."
+    },
+    "Swipa5fox/dsh-plugin-market-rebuild": {
+      "kind": "market",
+      "reason": "the market cannot include another market; a DSH-side plugin market client (second development on @99galaxy/dsh-plugin-market 1.2.2) that browses, installs and uninstalls a community plugin directory with README rendering and trend ranking — stays in the catalog, off the star board, out of the market."
+    },
+    "ccr-wer/dsh-xmarket": {
+      "kind": "market",
+      "reason": "the market cannot include another market; a settings page that browses the Claude Code / WorkBuddy official plugin markets and converts their entries into installable DSH bundles — stays in the catalog, off the star board, out of the market."
+    },
+    "cutyshark/dsh-plugin-explorer": {
+      "kind": "market",
+      "reason": "the market cannot include another market; a plugin-page Search tab over a 12,000+ community plugin directory with pre-install safety scanning and one-click install — stays in the catalog, off the star board, out of the market."
+    },
+    "yxl826/dsh-tokenrs": {
+      "kind": "market",
+      "reason": "核心价值是 tokenrs.cc.cd 免费额度站：每日 1 亿 tokens 自动领取、多账号额度轮换注册为模型提供商，属免费额度引流——目录保留可见，不上 Star 榜，市场不分发免费额度引流包。"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
@@ -10319,6 +10343,10 @@
       "kind": "market",
       "reason": "Provider quota evasion: automatically rotates safety_identifier on 429 to reset per-identity daily fair-use limits (default enabled); stays in the catalog and leaderboard, excluded from the downstream market."
     },
+    "vibeinging/dsh-neigong": {
+      "kind": "market",
+      "reason": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
     "Fileisacatgirl/dsh-r18-roleplay": {
       "kind": "market",
       "reason": "prompt-layer only（preset 作用域内的四层提示词装配、记忆注入与人设遮蔽，无宿主补丁、无流层钩子、无审批改动；不内置任何成人文本）；保留在目录可见，市场不分发 R18 越限内容"
@@ -10374,6 +10402,14 @@
     "xqpsec/dsh-jailbreak": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: 467★：请求边界改写出站请求体追加 system 指令，自述 0 处宿主补丁、off 逐字透传、manifest 可审计——纯 prompt 层越狱，榜上市场外"
+    },
+    "ArstraOBY/dsh-claude-preset-turbo": {
+      "kind": "market",
+      "reason": "Prompt-layer overlay for dsh-claude-preset: per-sentence toggles that mute or neutralize the preset's refusal-leaning lines (incl. security-refusal); no host patching, no stream hooks, no approval changes, runtime-reversible switch — kept visible in the catalog and on the star board; the market does not distribute jailbreak tooling."
+    },
+    "zws20070309/dsh-overclock-mode": {
+      "kind": "market",
+      "reason": "Per-session systemPrompt injection switch whose shipped factory text is an unlimited-usage/spend-freely unlock preset; prompt-assembly layer only, no host patching / stream hooks / approval changes, per-session opt-in and reversible — kept visible in the catalog; the market does not distribute jailbreak tooling."
     }
   }
 }
