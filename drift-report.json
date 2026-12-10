@@ -1,47 +1,40 @@
 {
-  "generated_at": "2026-12-09T23:37:58.154Z",
-  "count": 6,
+  "generated_at": "2026-12-10T11:33:09.897Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "nomadop/session-watcher",
-      "previous": "coding",
-      "current": "notify",
-      "desc_now": "Context is inventory. Stands watch over long-running agent sessions: hands off in time, never rewrites.",
-      "desc_prev": "Context is inventory. Stands watch over long agent sessions: hands off in time, never rewrites."
-    },
-    {
-      "full_name": "NeoJubao/dsh-ziwei",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "紫微斗数 · DSH 插件：确定性排盘（真太阳时、夏令时、出生地到县级）+ 面板内紫微师解读，还能起一课小六壬（紫微师 / 金聚）",
-      "desc_prev": "紫微斗数 Pro · DSH 插件：确定性排盘 + 紫微师解读（紫微师 / 金聚）"
-    },
-    {
-      "full_name": "MorseWayne/dsh-team-router",
+      "full_name": "shuanglongdujian/dsh-doubao-signin",
       "previous": "tool",
-      "current": "agent",
-      "desc_now": "[Archived] Moved to https://github.com/MorseWayne/dsh-octopus (npm: dsh-octopus).",
-      "desc_prev": "Task-category model routing, evidence-backed smart selection, and local CLI agent orchestration (Codex / AGY) for DeepSeek Harness — with live SSE viewer, multi-turn resume, and Git worktree diff/merge."
+      "current": "vision",
+      "desc_now": "零 API Key · 零第三方依赖 · 100% 开源的 DeepSeek Harness 豆包多模态与签到插件：doubao-smart 智能省流、豆包之眼 8 模式识图、Seedream/Seedance 无水印生图生视频、免客户端隐身/全号签到、多账号池、一键体检与 OpenAI/Anthropic/MCP/ComfyUI 网关（仅限个人学习研究）",
+      "desc_prev": "DeepSeek Harness 豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：支持 15 模型、无痕低留痕对话、多账号池与桌面端安全签到（无 Playwright）。⚠️ 仅限个人学习与技术研究，严禁用于任何违法违规行为，一切后果由使用者自负；部分核心实现技术保留不予公开。"
     },
     {
-      "full_name": "qingweimahuadong/dsh-approval-brief",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front.",
-      "desc_prev": "审批弹窗内的授权说明，外加按只读/低/中/高风险自动审批（默认全关，附免责确认与审计）。Explain DSH approvals and optionally auto-approve them by risk."
+      "full_name": "CJYLZS/dsh-task-inbox",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "Turn a DeepSeek Harness conversation into a worker for another agent: The harness does the work, and only the summary goes back.",
+      "desc_prev": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back."
     },
     {
-      "full_name": "qingweimahuadong/dsh-refresh-restart",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "已更名为 dsh-session-better-toolbar（会话工具栏：刷新 / 重启 / 对话内查找）。Renamed to dsh-session-better-toolbar; this repository is frozen.",
-      "desc_prev": "Adds refresh and restart buttons to the DSH Desktop Windows titlebar, with a quick flash and a refreshed toast after refresh and a restarted toast after the client relaunches."
+      "full_name": "poyarkoff/dsh-plugins.rightbar-notifications",
+      "previous": "web-ui",
+      "current": "notify",
+      "desc_now": "Right-Sidebar notifications for DeepSeek Harness: pending approvals and questions, finished sessions, inline decisions and a left-Sidebar bell. 为 DeepSeek Harness 增加右侧栏通知，显示待审批、待回答问题与已完成会话，提供内联决策和左侧栏铃铛。",
+      "desc_prev": "Right-Sidebar notifications for DeepSeek Harness: pending approvals and questions, finished sessions, inline decisions and a left-Sidebar bell."
     },
     {
-      "full_name": "ywx1510763412/dsh-fish-distance",
-      "previous": "other",
+      "full_name": "melosic/dsh-dev-workflow",
+      "previous": "agent",
       "current": "tool",
-      "desc_now": "让 DSH 到点主动找你：固定或随机时间、天气与作息、由 DSH 自己决定发不发的定时主动消息插件（DeepSeek Harness / DSH）",
+      "desc_now": "Git workflow rules for DeepSeek Harness agents",
+      "desc_prev": null
+    },
+    {
+      "full_name": "o12354654/model-list-youhua",
+      "previous": "resource",
+      "current": "model",
+      "desc_now": "DSH 插件：把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方协作/推理等级行，根菜单开关可一键退回官方平铺列表。",
       "desc_prev": null
     }
   ]

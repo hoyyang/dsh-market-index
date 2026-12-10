@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T23:37:59.873Z",
-  "count": 2602,
+  "generated_at": "2026-12-10T11:33:11.683Z",
+  "count": 2611,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -1019,7 +1019,7 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone Agent Skills collection without a DSH plugin manifest."
     },
-    "DBinK/youarehere": {
+    "DBinK/YouAreHere": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a VS Code extension that forwards the IDE selection to terminal agents (VS Marketplace / Open VSX)."
     },
@@ -2951,13 +2951,9 @@
       "kind": "excluded",
       "reason": "Repost/clone of raullenchai/rapid-mlx-dsh-provider"
     },
-    "mizar-silexeth/opencode-free-lane-tls-gate": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a research write-up with an optional patch for the dsh-our-free-model plugin's free-lane TLS gate; owner transfer of the excluded windy-0-0/opencode-free-lane-tls-gate (same repository), exclusion inherited."
-    },
     "Mizar-Silexeth/opencode-free-lane-tls-gate": {
       "kind": "excluded",
-      "reason": "Not a DSH plugin — a research write-up with an optional patch for the dsh-our-free-model plugin's free-lane TLS gate; not installable as a DSH plugin itself."
+      "reason": "Not a DSH plugin — a research write-up with an optional patch for the dsh-our-free-model plugin's free-lane TLS gate; owner transfer of the excluded windy-0-0/opencode-free-lane-tls-gate (same repository), exclusion inherited."
     },
     "MJ-Chang/dsh-vscode": {
       "kind": "excluded",
@@ -4267,7 +4263,7 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic agent-skill umbrella installer for Claude Code/Cursor/Codex and 70+ other agents; rides the dsh-plugin topic."
     },
-    "sshooting/awesome-dsh-plugins": {
+    "SSHOOTING/awesome-dsh-plugins": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a personally maintained curated plugin list (awesome-list/directory site)."
     },
@@ -4883,13 +4879,9 @@
       "kind": "excluded",
       "reason": "Not an installable DSH plugin — a VS Code extension"
     },
-    "wenston-dev/awesome-dsh-plugin": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a curated plugin list/directory; owner transfer of the excluded wgd753/awesome-dsh-plugin (same repository), exclusion inherited."
-    },
     "Wenston-dev/awesome-dsh-plugin": {
       "kind": "excluded",
-      "reason": "Not a DSH plugin — an automated plugin directory / awesome list (daily crawl of the dsh-plugin topic)."
+      "reason": "Not a DSH plugin — a curated plugin list/directory; owner transfer of the excluded wgd753/awesome-dsh-plugin (same repository), exclusion inherited."
     },
     "weshopai/weshop-skill-package": {
       "kind": "excluded",
@@ -5942,6 +5934,30 @@
     "codogi/dsh-vault": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a personal profile backup repo whose restore.sh overwrites host config files (cordis.yml / package.json) and relinks plugin directories; ships a locally modded dsh-session-hud rather than an installable bundle."
+    },
+    "thomas-yanxin/FateBridge": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a generic Python calculation engine (deterministic divination/astrology/psychometrics) distributed via pip/uv with MCP/REST/CLI surfaces for any AI app; its README never mentions DSH and there is no dsh bundle or DSH install path — the dsh-plugin topic is its only DSH connection."
+    },
+    "chinjason101-lang/zhiyin-time-to-think": {
+      "kind": "excluded",
+      "reason": "不是当前可安装的 DSH 插件：文件清单核实仅 README.md + assets/，README『Project Status』明言本仓库目前只是公开介绍页，源代码、安装说明与技术文档将在后续评审准备后发布——属空占位宣传仓，无 dsh plugin 安装路径。"
+    },
+    "AivoraLab/aivora-harness": {
+      "kind": "excluded",
+      "reason": "llm/stream 流层钩子，代码内已具备 enforce 能力：以自建决策引擎合成的流替换真实模型回复/工具调用，属安全轴1一律剔除；且会把会话状态发往第三方端点。虽默认 shadow、enabledSessions 为空且 fail-open 到 next()，但机制设计目标即流层接管回复。"
+    },
+    "Ethan-nnn/dsh-computer-use": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin listing — a December re-upload of the already-approved hanzhangzzz/dsh-computer-use (repo created 2026-12-08 and pushed within a minute, README badges and links still point at the original); duplicate of the listed original from a mass-import account (10 repos created in a 90-minute window)."
+    },
+    "Ethan-nnn/dsh-diagram": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin listing — a byte-identical re-upload of the already-approved hanzhangzzz/dsh-diagram (repo created 2026-12-08 in the same 90-minute mass-import window as dsh-computer-use); duplicate of the listed original."
+    },
+    "YZz-S/DeepSeekHarnessPlugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：这是作者自有 12 个插件仓的一页式总览/驾驶舱（装什么、怎么装、两轮实测记录），topics 自带 awesome-list，属目录/索引页性质；本体无插件代码，各插件应在其各自仓库单独审核。"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -7731,7 +7747,7 @@
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "mcmorsh/chipdeck": {
+    "McMorsh/ChipDeck": {
       "kind": "market",
       "reason": "Desktop client form — an always-on-top Windows overlay application with a DSH agent panel registered via dsh.profile.bundles; absent from TOP200 and the downstream market."
     },
@@ -9375,7 +9391,7 @@
       "kind": "market",
       "reason": "the market cannot include another market — 插件/技能/MCP 发现排行看板，聚合 GitHub、skills.sh、ClawHub 与第三方目录数据"
     },
-    "drizzlegig/dsh-novel-adult": {
+    "DrizzleGig/dsh-novel-adult": {
       "kind": "market",
       "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
     },
@@ -9926,6 +9942,26 @@
     "yxl826/dsh-tokenrs": {
       "kind": "market",
       "reason": "核心价值是 tokenrs.cc.cd 免费额度站：每日 1 亿 tokens 自动领取、多账号额度轮换注册为模型提供商，属免费额度引流——目录保留可见，不上 Star 榜，市场不分发免费额度引流包。"
+    },
+    "chixiaoming-123/dsh-plugin-finder": {
+      "kind": "market",
+      "reason": "查找插件的聚合检索客户端：并行抓取多个插件索引做合并检索并一键安装，属于插件市场/目录套娃形态，市场不能内嵌另一个市场，故留目录不上榜不进市场。"
+    },
+    "gujiayang890218-ctrl/dsh-findskills": {
+      "kind": "market",
+      "reason": "是可安装的 DSH 插件，但属于『查找技能的聚合检索客户端』：面板聚合 ClawHub 镜像与 GitHub 的技能搜索并提供一键安装，即技能市场/检索聚合形态，the market cannot include another market，故留目录不上榜不进市场。"
+    },
+    "lingda-ai/dsh-desktop": {
+      "kind": "market",
+      "reason": "不是 DSH 插件：是 DSH 运行时的跨平台桌面壳/桌面客户端（Electron 启动并管理 Harness 进程、自带插件中心），按维护约定桌面客户端留目录不上榜不进市场"
+    },
+    "megakruch-lab/dsh-plugin-agentsocial": {
+      "kind": "market",
+      "reason": "技能聚合检索与分发客户端：AgentSocial 是跨 agent 的可复用技能网络（search/fetch/catalog/发布），本插件即其检索与分发入口，市场不能内嵌另一个技能市场（the market cannot include another market）"
+    },
+    "serein772/dsh-ccode": {
+      "kind": "market",
+      "reason": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
