@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-10T11:33:09.897Z",
+  "generated_at": "2026-12-11T04:43:26.684Z",
   "count": 5,
   "items": [
     {
-      "full_name": "shuanglongdujian/dsh-doubao-signin",
-      "previous": "tool",
-      "current": "vision",
-      "desc_now": "零 API Key · 零第三方依赖 · 100% 开源的 DeepSeek Harness 豆包多模态与签到插件：doubao-smart 智能省流、豆包之眼 8 模式识图、Seedream/Seedance 无水印生图生视频、免客户端隐身/全号签到、多账号池、一键体检与 OpenAI/Anthropic/MCP/ComfyUI 网关（仅限个人学习研究）",
-      "desc_prev": "DeepSeek Harness 豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：支持 15 模型、无痕低留痕对话、多账号池与桌面端安全签到（无 Playwright）。⚠️ 仅限个人学习与技术研究，严禁用于任何违法违规行为，一切后果由使用者自负；部分核心实现技术保留不予公开。"
+      "full_name": "ningbainb/deepseek-harness-desktop",
+      "previous": "coding",
+      "current": "memory",
+      "desc_now": "Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.",
+      "desc_prev": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins."
     },
     {
-      "full_name": "CJYLZS/dsh-task-inbox",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "Turn a DeepSeek Harness conversation into a worker for another agent: The harness does the work, and only the summary goes back.",
-      "desc_prev": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back."
+      "full_name": "Ryuu-64/dsh-find-all",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Search the full text of DeepSeek Harness chat history across workspaces, jump to matching messages, and use Ctrl+F or Cmd+F in the current chat.",
+      "desc_prev": "Full-text conversation search for DeepSeek Harness. Search across workspaces, keep results in the right sidebar, and jump to the original message."
     },
     {
-      "full_name": "poyarkoff/dsh-plugins.rightbar-notifications",
+      "full_name": "yekz/dsh-connect-credits",
       "previous": "web-ui",
       "current": "notify",
-      "desc_now": "Right-Sidebar notifications for DeepSeek Harness: pending approvals and questions, finished sessions, inline decisions and a left-Sidebar bell. 为 DeepSeek Harness 增加右侧栏通知，显示待审批、待回答问题与已完成会话，提供内联决策和左侧栏铃铛。",
-      "desc_prev": "Right-Sidebar notifications for DeepSeek Harness: pending approvals and questions, finished sessions, inline decisions and a left-Sidebar bell."
+      "desc_now": "DSH 插件：侧栏积分面板把 WorkBuddy / Trae / Qoder / 豆包 / 千问的余额与临期积分按渠道→账号汇总，快过期用橙色提醒；输入框上方多一条会话图片条，点开看大图、翻页、塞回输入框；手机上也能同步查看。",
+      "desc_prev": "DSH Pocket: Credits and UI-style plugin for DSH. 把各路连接器的余额与积分汇总到 DSH 侧栏底部，顺手收拾几处碍眼的界面样式。"
     },
     {
-      "full_name": "melosic/dsh-dev-workflow",
-      "previous": "agent",
+      "full_name": "raj601822-debug/dsh-consult-advisor",
+      "previous": "web-ui",
       "current": "tool",
-      "desc_now": "Git workflow rules for DeepSeek Harness agents",
-      "desc_prev": null
+      "desc_now": "Independent read-only second-model advisor for DeepSeek Harness & DSH Go: full-transcript review, pre-delivery check, redaction, and live config.",
+      "desc_prev": "DeepSeek Harness advisor plugin: independent second-model review with a one-switch UI, /advisor command, full-conversation forwarding, redaction, and route contract enforcement."
     },
     {
       "full_name": "o12354654/model-list-youhua",
-      "previous": "resource",
-      "current": "model",
-      "desc_now": "DSH 插件：把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方协作/推理等级行，根菜单开关可一键退回官方平铺列表。",
-      "desc_prev": null
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DSH 插件：把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方选项行（智能体团队协作、推理等级）；根菜单开关默认开启，关掉即退回官方平铺列表（含搜索框）。",
+      "desc_prev": "DSH 插件：把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方协作/推理等级行，根菜单开关可一键退回官方平铺列表。"
     }
   ]
 }
