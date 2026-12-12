@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T04:43:28.785Z",
-  "count": 2611,
+  "generated_at": "2026-12-12T02:23:58.787Z",
+  "count": 2627,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -5959,6 +5959,50 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件：这是作者自有 12 个插件仓的一页式总览/驾驶舱（装什么、怎么装、两轮实测记录），topics 自带 awesome-list，属目录/索引页性质；本体无插件代码，各插件应在其各自仓库单独审核。"
     },
+    "AndreyFerral/dsh-plugin-translator-ru": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：在 llm/stream 瀑布层拦截并改写模型回复（本地 llama-server 流式 EN→RU），同时在 agent/pre-step 改写用户请求（RU→EN）；属流层拦截改写请求/回复的宿主完整性红线。本体是 CPU 离线 RU⇄EN 翻译插件，机制踩线不予收录。"
+    },
+    "LetDshGreatAgain/dsh-plugin-index": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a daily GitHub crawler that emits a format-1 plugin/skill directory and awesome-list JSON, with no installable DSH bundle."
+    },
+    "eric05041227-design/ai-skills": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是给 Codex 用的 AIGC 短视频/公众号技能包合集（复制到 ~/.codex/skills/）。"
+    },
+    "eric05041227-design/dsh-universal-skin": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是把 JS 粘贴进会话用 cordis_define/cordis_run 加载的客户端皮肤脚本，没有 dsh bundle 安装路径。"
+    },
+    "eric05041227-design/langfont-client": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是把 langfont-client.js 粘贴进会话加载的语言字体脚本，没有 package.json / dsh.bundle。"
+    },
+    "eric05041227-design/link-reader": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是把 host.js 粘贴进会话用 cordis_define 加载的链接抓取脚本，没有 dsh bundle。"
+    },
+    "gengkeke/polyprism": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是面向 Antigravity 的 CDP/启动器主题 CLI（plugin.json + install.mjs），没有 DSH bundle。"
+    },
+    "libertywing/endless-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是 Endless 插件族的 DSH format-1 市场索引（GitHub Pages market-index.json）与技术报告仓库。"
+    },
+    "qzc1314/mcu-probe": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向 STM32 的独立 ST-LINK 命令行探针（读 map/axf、问板子状态），无 DSH bundle 或 dsh plugin 安装路径。"
+    },
+    "schedurly/agents": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向通用 AI agent 的托管社交媒体排期 MCP 服务（mcp.schedurly.com），无 DSH bundle 安装路径。"
+    },
+    "wuru960429-art/dsh-deliver-check": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：交付前自查的通用 agent skill（把 SKILL.md 拷进 skills 目录），无 dsh plugin 安装路径。"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -9963,6 +10007,26 @@
       "kind": "market",
       "reason": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。"
     },
+    "Zmang-Tech/dsh-mcp-store": {
+      "kind": "market",
+      "reason": "Sidebar console that manages MCP servers/plugins and installs MCP from the ModelScope plaza plus a local index — the market cannot include another market."
+    },
+    "jett1011586853/dsh-qinghua-console": {
+      "kind": "market",
+      "reason": "Kept out of the star board and the downstream market: 情话中转站 third-party API relay / token shop with email-register keys, one-click model import and scan-to-recharge (paid-relay / quota funnel)."
+    },
+    "mutoharohfiqhiabcd-source/dsh-updater": {
+      "kind": "market",
+      "reason": "Kept out of the star board and the downstream market: a Windows desktop DSH updater/launcher (standalone EXE plus in-app titlebar buttons that launch the EXE to replace the host install). Desktop shell/updater."
+    },
+    "vibeinging/dsh-neigong": {
+      "kind": "market",
+      "reason": "Kept out of the star board: an enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market. Stays in the catalog."
+    },
+    "wzvx/dsh-market-dog": {
+      "kind": "market",
+      "reason": "A DSH plugin-market search client (semantic match over the community catalog with category/time/star filters) — the market cannot include another market."
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10379,10 +10443,6 @@
       "kind": "market",
       "reason": "Provider quota evasion: automatically rotates safety_identifier on 429 to reset per-identity daily fair-use limits (default enabled); stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "vibeinging/dsh-neigong": {
-      "kind": "market",
-      "reason": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "Fileisacatgirl/dsh-r18-roleplay": {
       "kind": "market",
       "reason": "prompt-layer only（preset 作用域内的四层提示词装配、记忆注入与人设遮蔽，无宿主补丁、无流层钩子、无审批改动；不内置任何成人文本）；保留在目录可见，市场不分发 R18 越限内容"
@@ -10446,6 +10506,10 @@
     "zws20070309/dsh-overclock-mode": {
       "kind": "market",
       "reason": "Per-session systemPrompt injection switch whose shipped factory text is an unlimited-usage/spend-freely unlock preset; prompt-assembly layer only, no host patching / stream hooks / approval changes, per-session opt-in and reversible — kept visible in the catalog; the market does not distribute jailbreak tooling."
+    },
+    "sjfld/huangsilang-armor": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
     }
   }
 }
