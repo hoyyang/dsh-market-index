@@ -1,41 +1,34 @@
 {
-  "generated_at": "2026-12-12T02:23:57.268Z",
-  "count": 5,
+  "generated_at": "2026-12-12T11:49:32.251Z",
+  "count": 4,
   "items": [
     {
-      "full_name": "pscly/dsh-sub2api",
+      "full_name": "LittleChenLiya/teamlead",
+      "previous": "memory",
+      "current": "coding",
+      "desc_now": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
+      "desc_prev": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。"
+    },
+    {
+      "full_name": "angel291592/dsh-submodel",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。",
+      "desc_prev": "DSH plugin: route objectively checkable work to a cheap model, keep judgment and hard problems on a strong one. 给 DSH 的按能力派活：有客观对错的执行块下放便宜模型，判断与难题留给强模型；模型按用途备注点名。"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-pdf-jump",
+      "previous": "document",
+      "current": "resource",
+      "desc_now": "在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问；模型也能直接搜全书、按页取原文。",
+      "desc_prev": "在 DSH 侧栏里看本地 PDF：跳到任意一页，整本连着看。"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-term-dict",
       "previous": "web-ui",
-      "current": "notify",
-      "desc_now": "Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted.",
-      "desc_prev": "DSH 接入 Sub2API 中转站（官方 Psapi 或你自建）：邮箱密码登录即自动建密钥、同步模型，余额/用量/充值/兑换码集中在一个面板；内置 24 个模型实测上下文容量。"
-    },
-    {
-      "full_name": "4Nz/dsh-conch",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "One conch from the big fish summons Claude Code, Codex, Antigravity, Hermes, Doubao, and more: quiet when nothing's new, bubbles up when it matters, less window-switching and copy-pasting — heavy work runs on your desk while you chat from your phone.",
-      "desc_prev": "Connect DSH with local Claude Code, Codex, and Antigravity sessions to track progress, relay messages, and hand off tasks across agents."
-    },
-    {
-      "full_name": "Yanshi-Robotics/yanshifu-plugin-cn",
-      "previous": "resource",
-      "current": "coding",
-      "desc_now": "yanshifu是一个帮助机器人/具身智能开发者与爱好者提升开发丝滑度的插件，并内置了偃师傅公开课的资料与内容。本仓库为中文版插件仓库。",
-      "desc_prev": "偃师傅八号：把《偃师傅的 SO-101 落地指南》等四份资料做成一个能问的 DSH 插件（中文版）。英文版见 yanshifu-plugin，尚未开放。"
-    },
-    {
-      "full_name": "silverwolf2me/dsh-cli-anything",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "把任意软件或代码库变成 agent 能用的 CLI：内置上游 7 阶段 HARNESS 规程（按 commit 锁定拉取），外加 DSH 适配层与九条实战坑。",
-      "desc_prev": "CLI-Anything for DeepSeek Harness: the upstream 7-phase harness playbook as a DSH skill (pinned commit), plus a DSH adapter and the pitfalls found in real builds"
-    },
-    {
-      "full_name": "tonyli7762/dsh-remote-keymap",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "用谷歌遥控器在 DeepSeek Harness 里说话、发送、翻消息｜三区方向键导航｜Type with a Google TV remote inside DeepSeek Harness",
-      "desc_prev": "谷歌遥控器语音输入：用谷歌遥控器在 DSH 网页里说话、发送、换行、删字，少打字，不用碰键盘。 — Google TV remote voice input for DeepSeek Harness: dictate, send, insert line breaks and edit text without touching a keyboard."
+      "current": "tool",
+      "desc_now": "跨会话的术语字典：写一次口径，之后每个新会话第一次用到这个词就自动带上；带查、写、体检三个入口，能从对话里发现你没录过的新称谓，还能把词条与技能打包导出、在另一处导入。",
+      "desc_prev": "跨会话的术语字典：查词条、写词条、查重体检三条工具，加设置面板；某个称谓第一次出现时，把它的口径自动注入模型上下文。"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T02:23:58.787Z",
-  "count": 2627,
+  "generated_at": "2026-12-12T11:49:33.852Z",
+  "count": 2637,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6003,6 +6003,42 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件：交付前自查的通用 agent skill（把 SKILL.md 拷进 skills 目录），无 dsh plugin 安装路径。"
     },
+    "Avatar-stack/ai-auto-bookkeeping-skill": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是付费记账 Skill 文档包"
+    },
+    "Bai-qiyu/dsh-ipynb2pdf": {
+      "kind": "excluded",
+      "reason": "不是可安装 DSH 插件，是 Jupyter 转 PDF 的 Skill 与手动 Cordis 工具"
+    },
+    "CVPaul/mneme": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是面向多宿主的 CLI 决策账本；DSH 接入靠 setup 在本机生成 mneme-guard，仓库根无 dsh.bundle。"
+    },
+    "dawangjiaowolaixunshan-dot/dsh-go-effort": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 短路接管当轮请求，把官方模型流替换为 Web Gemini 输出（short-circuit next()，不调用原 provider）。"
+    },
+    "miorin-chan/dsh-sidebar-anchors": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是供其他客户端插件 esbuild 内联的侧栏锚点共享库。"
+    },
+    "miorin-chan/dsh-voice-dictation": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是供其他插件内联的麦克风采集与转写插入共享库。"
+    },
+    "Mirust066/qa-reader": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是独立 Python QA 阅读器；dsh-plugin 无 dsh.bundle，安装脚本直接改写宿主 profile 的 cordis.patch.yml。"
+    },
+    "proktophantasmist/dsh-become-human": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1: hooks llm/stream, buffers the assistant reply, and replaces it with a side-request rewrite before it is shown or stored (Aampidy/dsh-showshowwei precedent)."
+    },
+    "zackhng/dsh-claude-overrides": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是向 profile 的 cordis.patch.yml 和第三方 dsh-claude-style/lib/client.js 写补丁的 PowerShell 脚本（axis 1）"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -6426,10 +6462,6 @@
     "Chen-YiY/dsh-app": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "chen7712369/dsh-web-launcher": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — a standalone launcher; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "cheng249hx/dsh-one-click-launcher": {
       "kind": "market",
@@ -9535,10 +9567,6 @@
       "kind": "market",
       "reason": "Broken/deprecated package: archived 2026-12-02 by the author, npm deprecated and market index withdrawn — the market does not distribute dead packages"
     },
-    "openartifactsai/open-artifacts": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: stars accrued as an agent-agnostic artifacts product (formerly baoyu-design / JimLiu/open-artifact) whose audience is the general coding-agent community across Claude Code / Codex / Cursor plugins; the DSH npm plugin is one of several host integrations"
-    },
     "hrhgit/deepseek-harness-plugin-manager": {
       "kind": "market",
       "reason": "A plugin collection including a marketplace-class plugin that discovers and installs npm plugin bundles — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10026,6 +10054,18 @@
     "wzvx/dsh-market-dog": {
       "kind": "market",
       "reason": "A DSH plugin-market search client (semantic match over the community catalog with category/time/star filters) — the market cannot include another market."
+    },
+    "no-Lord/dsh-web-launcher": {
+      "kind": "market",
+      "reason": "Not an installable DSH plugin — a standalone launcher; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "Dataojitori/horon": {
+      "kind": "leaderboard",
+      "reason": "Kept off the star board: stars accrued as a general self-evolving memory/harness product (Claude Code, Codex, Antigravity, OpenCode, pi, plus a DSH plugin); 168-day-old 249★ audience predates the dsh-plugin topic. Stays in the catalog."
+    },
+    "hossam2111/dsh-skills-hub": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
