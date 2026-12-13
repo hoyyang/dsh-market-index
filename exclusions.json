@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T11:49:33.852Z",
-  "count": 2637,
+  "generated_at": "2026-12-13T04:07:34.723Z",
+  "count": 2648,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6039,6 +6039,42 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件，是向 profile 的 cordis.patch.yml 和第三方 dsh-claude-style/lib/client.js 写补丁的 PowerShell 脚本（axis 1）"
     },
+    "ParNal3355/dsh-fish-brain": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库仅有 LICENSE，无 README、package.json 或 dsh.bundle，描述为设计中。"
+    },
+    "Ray1073/dsh-subagent-policy-patch": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：会话日志补丁脚本，直接改写 session.v4.jsonl.zstd 中的授权事件，无 dsh.bundle。"
+    },
+    "baijinjinjin/dsh-gemini-image": {
+      "kind": "excluded",
+      "reason": "包装 globalThis.fetch，并在 llm/stream 回合结束时向流追加图片 markdown 与合成 finishReason，属流层拦截改写回复"
+    },
+    "boldandigital/dsh-minimax-native-tool-leak-guard": {
+      "kind": "excluded",
+      "reason": "在 llm/stream 瀑布层拦截 MiniMax 原生 tool-call 标记，扣留该块并改成 MALFORMED_RESPONSE 以触发重试，属流层拦截改写回复"
+    },
+    "deepseekv41flash/dsh-menu-guard": {
+      "kind": "excluded",
+      "reason": "传输层劫持 /plugins combo，把宿主客户端 Menu 源码改写成带守卫的版本，属改写宿主源码"
+    },
+    "kalyanijawalekar/aubergine-resume-typst": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：Typst 双语简历模板，无 package.json / dsh.bundle / 安装路径，仅贴 dsh-plugin Topic"
+    },
+    "kasonTz/kai-align-first": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：Skill-only / SKILL.md 技能包，安装是拷到 ~/.dsh/skills，无 cordis/`dsh.bundle`"
+    },
+    "ssahinahmet/dsh-purge": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库为 Vite/React 前端作业（package.json 名 final-project-frontend），README 与 DSH 无关，仅贴 dsh-plugin/dsh-purge topic。"
+    },
+    "xiaobu573040026/dsh-memory-nexus": {
+      "kind": "excluded",
+      "reason": "默认在水位超阈值时把会话里最旧的 role=tool 消息内容替换成摘要，属于改写会话历史"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -9599,10 +9635,6 @@
       "kind": "market",
       "reason": "The market does not distribute APK tampering tooling: the plugin generates patched APKs that strip or replace signature checks of repackaged apps; catalog-visible only."
     },
-    "sunclxxx/dsh-lite": {
-      "kind": "market",
-      "reason": "Windows WebView2 托盘外壳：以轻量壳替代 Electron 桌面客户端并加系统通知快捷审批，本质是宿主桌面壳/启动器而非功能插件——目录保留可见，不上 Star 榜，市场不分发桌面壳。"
-    },
     "world-geniuses/dsh-rice-plugins": {
       "kind": "market",
       "reason": "the market cannot include another market; this repo is the PR-driven listing feed of the DSH-Rice third-party plugin market site (a plugin directory/registry with paid vendor console), not itself a plugin"
@@ -10064,6 +10096,18 @@
       "reason": "Kept off the star board: stars accrued as a general self-evolving memory/harness product (Claude Code, Codex, Antigravity, OpenCode, pi, plus a DSH plugin); 168-day-old 249★ audience predates the dsh-plugin topic. Stays in the catalog."
     },
     "hossam2111/dsh-skills-hub": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "sunclxxx/dsh-webdesk": {
+      "kind": "market",
+      "reason": "Windows WebView2 托盘外壳：将 DSH Web UI 放进独立桌面窗口并加系统通知快捷审批，本质是宿主桌面壳/启动器而非功能插件——目录保留可见，不上 Star 榜，市场不分发桌面壳。"
+    },
+    "Aeroflot2021/dsh-market-ru": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "ZJ929-max/dsh-plugins": {
       "kind": "market",
       "reason": "the market cannot include another market"
     },
