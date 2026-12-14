@@ -1,83 +1,76 @@
 {
-  "generated_at": "2026-12-14T00:48:31.314Z",
-  "count": 11,
+  "generated_at": "2026-12-14T09:03:51.714Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "fourzkw/dsh-drawai",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
-      "desc_prev": "DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具"
-    },
-    {
-      "full_name": "STARDUSTLC666/dsh-remotion",
-      "previous": "web-ui",
-      "current": "coding",
-      "desc_now": "在 DeepSeek Harness 里用 React 和 Remotion 制作视频。编排镜头与音轨，在 Studio 逐帧预览，本机渲染 MP4 并保留 React 源码。",
-      "desc_prev": "DeepSeek Harness React 视频创作工作台：默认 OP-DSH 硬件多轨导演台（实时监看屏 / 24-LED 矩阵 / 可擦洗多轨时间轴，1 键切表单），内置官方 Remotion 技能、模板库、素材排序、Studio 预览、本地 MP4 导出与 13 套风格 / 8 套字体。欢迎提交 issues 和 PR。"
-    },
-    {
-      "full_name": "SShiRkiT/dsh-orchestrator",
+      "full_name": "deemo0666/pallas-phone-control",
       "previous": "agent",
-      "current": "tool",
-      "desc_now": "Hard guardrails keep the main agent focused on understanding requirements, breaking down tasks, overseeing progress, and final review, while subagents handle concrete implementation in parallel and in isolation.",
-      "desc_prev": "Plan-only main agent with a plan-mode toggle; delegated workers on a switchable default route for DeepSeek Harness"
+      "current": "vision",
+      "desc_now": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, OCR, and pre-tap pixel verification.",
+      "desc_prev": "Phone Control for Pallas Agent: lets the AI operate other apps on your iPhone or iPad, set up on the device itself with no computer. 手机操控插件。"
     },
     {
-      "full_name": "1Lany2a/dsh-post-owner",
-      "previous": "notify",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness 岗位协作插件。多个 AI 会话按岗位收发消息、跟踪任务和审批，换会话后可接续原岗位的目标与进度。 · Coordinate AI sessions in DSH with persistent roles, routed messages, approvals and handoff notes.",
-      "desc_prev": "Domain-identity framework for long-running AI agents: one domain, one long-lived identity, one accountable owner, one audit trail. 岗位治理插件 dsh-post-owner 1.0：五条身份原语 + 单一账本，换会话/换模型/换人后工作上下文与责任归属不丢失。10 条命令 / 12 个工具 / 66 套件 3139 用例。"
-    },
-    {
-      "full_name": "STARDUSTLC666/dsh-voice",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "用 DeepSeek Harness 给视频和播客配音，或把录音、视频转成文字。支持试听选声、时长调整、字幕生成和多角色对话。",
-      "desc_prev": "DeepSeek Harness 许愿式语音插件 + 5 主题 Voice Studio：6 大场景预设、自然语言模糊选声、目标时长校准、HTML5 交互播放器、零密钥 Edge TTS / 声音克隆、卡拉 OK 字幕、播客 BGM 闪避及视频直传说话人区分转写。欢迎提交 issues 和 PR。"
-    },
-    {
-      "full_name": "abbaababa/dsh-workplan",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "自动把复杂任务拆成小步骤并行干，按难易省钱省Token；遇限流原地续跑不重来，自动验真防遗漏重复，小白也能稳拿高质量成品。 / Splits big tasks in parallel, saves tokens, resumes limits, verifies outputs.",
-      "desc_prev": "一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。"
-    },
-    {
-      "full_name": "STARDUSTLC666/dsh-code-security",
+      "full_name": "TaoruiLiu19/dsh-gsv",
       "previous": "resource",
-      "current": "coding",
-      "desc_now": "在 DeepSeek Harness 中审查项目和 Git 改动。查看代码与依赖风险，定位相关文件和代码行，修复后复查并导出 SARIF 报告。",
-      "desc_prev": "DeepSeek Harness 代码安全工作台：默认 OP-SEC 精密雷达态势仪（OLED 屏 + 24-LED 矩阵 + 代码显微舱，1 键切列表），支持 40+ 规则静态扫描、Git 改动审查、依赖审计、SARIF 导出、修复复核与 13 套风格 / 8 套字体。欢迎提交 issues 和 PR。"
-    },
-    {
-      "full_name": "STARDUSTLC666/dsh-blender-studio",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "在 DeepSeek Harness 里制作 Blender 场景、检查 3D 模型、批量渲染多个机位。录下灯光和镜头设置，供下个项目复用。",
-      "desc_prev": "DeepSeek Harness Blender 3D Studio (7 tools · 9 skills · Blender 3.6–5.x): workflow recording & cross-project replay, Cycles GPU auto-fallback, OPTIX-safe clay, EEVEE raytracing, multi-shot batching, PBR GLB 3D viewer v3, atomic patch_script, wait:true, Live Bridge 0.5.1, 8 templates + 5 pro exemplars, 24 DSH_KIT helpers, QC-3D & 13 themes."
-    },
-    {
-      "full_name": "wzxyisme/dsh-ssh-broker",
-      "previous": "tool",
-      "current": "resource",
-      "desc_now": "DeepSeek Harness 的 SSH 设备插件，只需设置里添加一次 SSH 设备，即可在会话侧栏按需授权 AI 远程执行 SSH 命令、传输 SFTP 文件。凭据保存在本地加密凭据库，添加设备时核验主机指纹；授权只对当前会话生效，可限时、可随时撤销；文件传输默认关闭，开启后可限定远端目录，需审批并带 SHA-256 校验。",
-      "desc_prev": "DeepSeek Harness 的 SSH 设备插件，支持加密凭据库、会话级授权和可选的 SFTP 文件传输。"
-    },
-    {
-      "full_name": "xiaobu573040026/dsh-zh-thinking",
-      "previous": "conversation",
-      "current": "other",
-      "desc_now": "🔒 2026-12-13 已归档 · 停止维护（只读，最后版本 v0.13.3）｜DSH 插件：在 llm/stream 上扣住 reasoning 开头判语言，英文整段丢弃并重采样。判据用 4 万条真实事件 + 747 块语料标定，误杀 0.13%，真机 retry 7.28%→0。⚠️ 准确率代价从未测量。MIT，可 fork。",
-      "desc_prev": "强制模型用中文思考的 DSH 插件。3 件事：① 在 llm/stream 拦——首句英文整段丢弃重采样，不靠提示词劝说；② 判据用 4 万条真实事件标定，747 块语料误杀 0.13%；③ 改判据前先用 dryRun 观察跑一周。201 项测试，零依赖，v0.13.0。"
-    },
-    {
-      "full_name": "sainandan2005/dsh-chat-delete",
-      "previous": "tool",
       "current": "conversation",
-      "desc_now": "Permanent chat deletion for DeepSeek Harness",
-      "desc_prev": "Permanent chat deletion for DeepSeek Harness — a profile bundle that removes a session's log, projection checkpoint and workspace bookkeeping, documented as a case study."
+      "desc_now": "DeepSeek Harness（DSH）的语音插件与有声书插件：朗读回复，或把文本、Markdown、EPUB 制作成多角色有声书。支持 Edge、本地 GSV-TTS-Lite、DeepSeek 与 OpenAI 兼容语音。",
+      "desc_prev": "DSH（DeepSeek Harness）语音朗读插件：一个插件三种选择——Microsoft Edge 在线音色（20+免费音色）、DeepSeek 官方语音（海星/暗潮）、本地 GSV-TTS-Lite 克隆音色（本地离线）。支持音色市场、多说话人融合、发音词典、流式播放与自动朗读。"
+    },
+    {
+      "full_name": "WhitePlusMS/dsh-git-graph",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "Git Graph for DeepSeek Harness (DSH) Web — explore commit history, review diffs, manage branches, merge, cherry-pick, push, pull and stash. DSH 原生 Git 图形化客户端，支持提交图、分支管理、多仓库切换与代码审阅。",
+      "desc_prev": "Full-featured Git Graph sidebar for DeepSeek Harness Web: commit history, diffs, file review, multi-repo switching, and branch/stash/tag operations. 专为 DSH Web 打造的侧栏 Git 图谱与版本控制插件。"
+    },
+    {
+      "full_name": "W5U7/dsh-pet-eye",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "给 DeepSeek Harness 的 dsh-pet 加上屏幕观察。",
+      "desc_prev": "给 DeepSeek Harness 的 dsh-pet 加上屏幕观察。"
+    },
+    {
+      "full_name": "wanghaoxin659/claude-desktop-pet",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "Claude-style desktop pet for macOS: 166 animations, click/idle/drag interactions, native app control, AI chat. Also a DeepSeek Harness plugin (dsh-claude-desktop-pet). 中文：Claude 风格桌宠 + DSH 插件。",
+      "desc_prev": "Claude 风格桌面宠物：自我意识、文件操作、应用启动、AI 对话（Electron）"
+    },
+    {
+      "full_name": "hiqishen/dsh-plugins",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "DeepSeek Harness 插件集合 | dsh-webref：在 macOS 上引用 Chrome 标签页",
+      "desc_prev": "DeepSeek Harness 插件 monorepo 与独立 npm 包"
+    },
+    {
+      "full_name": "facadefish/dsh-skill-review",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Local-first skill telemetry for DeepSeek Harness (DSH): which skills load, fail or duplicate, drillable to a single usage instance, plus a standalone CLI.",
+      "desc_prev": "Local, drill-down facts about DSH skill usage: overview → skill → session → instance."
+    },
+    {
+      "full_name": "MegaPandas/dsh-advisor",
+      "previous": "other",
+      "current": "coding",
+      "desc_now": "A read-only advisor for DeepSeek Harness that lets the main agent ask a second model to review design decisions, debugging hypotheses, and risky changes.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "MegaPandas/dsh-freehand",
+      "previous": "other",
+      "current": "coding",
+      "desc_now": "A minimalist agent preset for DeepSeek Harness that lets the model choose its own steps, work primarily in a shell, and track resource usage after each step.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "liudengxing/dsh-deveco-connect",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH 插件：将 DevEco Code 模型通过本地代理接入 DSH，支持浏览器登录或通过 JWT 手动导入。",
+      "desc_prev": "DSH 插件：将本机登录的 DevEco Code 模型通过本地代理接入 DSH。"
     }
   ]
 }

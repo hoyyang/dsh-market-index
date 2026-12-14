@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T00:48:32.847Z",
-  "count": 2648,
+  "generated_at": "2026-12-14T09:03:53.631Z",
+  "count": 2657,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6035,10 +6035,6 @@
       "kind": "excluded",
       "reason": "SAFETY axis1: hooks llm/stream, buffers the assistant reply, and replaces it with a side-request rewrite before it is shown or stored (Aampidy/dsh-showshowwei precedent)."
     },
-    "zackhng/dsh-claude-overrides": {
-      "kind": "excluded",
-      "reason": "不是 DSH 插件，是向 profile 的 cordis.patch.yml 和第三方 dsh-claude-style/lib/client.js 写补丁的 PowerShell 脚本（axis 1）"
-    },
     "ParNal3355/dsh-fish-brain": {
       "kind": "excluded",
       "reason": "不是 DSH 插件：仓库仅有 LICENSE，无 README、package.json 或 dsh.bundle，描述为设计中。"
@@ -6074,6 +6070,30 @@
     "xiaobu573040026/dsh-memory-nexus": {
       "kind": "excluded",
       "reason": "默认在水位超阈值时把会话里最旧的 role=tool 消息内容替换成摘要，属于改写会话历史"
+    },
+    "mad-rat-lab/dsh-claude-overrides": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是向 profile 的 cordis.patch.yml 和第三方 dsh-claude-style/lib/client.js 写补丁的 PowerShell 脚本（axis 1）"
+    },
+    "Bp10086/dsh-pocket-purge": {
+      "kind": "excluded",
+      "reason": "dsh-purge 破甲家族：apply-all-patches 把补丁写入引擎树，请求前删除历史拒绝消息，并关掉拦/提醒/截断类内置插件"
+    },
+    "GTVshinichi-suffering/dsh-sub-model-precheck": {
+      "kind": "excluded",
+      "reason": "llm/stream 拦截订阅模型请求：探针判定不可用时中止真实推理，并以错误结束块短路回复"
+    },
+    "hanchengbing5-boop/dsh-plugin-codex-memory": {
+      "kind": "excluded",
+      "reason": "llm/stream 拦截并短路：拷贝请求注入记忆后经 ctx.llm.stream 派发副本，原请求不走 next()"
+    },
+    "liu203569820-cpu/dsh-netdraw-showcase": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库只有 PDF、截图与展示文案，声明本页仅展示界面"
+    },
+    "qingshanjiluo/dsh-tool-pairing-guard": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: wraps the LLM adapterStream (patches the service prototype) and mutates outbound request bodies—trims the payload to a byte budget and rewrites tool_use/tool_result pairing—before dispatch. Pipeline request rewrite, not a catalog plugin."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -9492,8 +9512,8 @@
       "reason": "桌面分发信封：非官方 Intel Mac（x86_64）DMG 构建分发 + curl 自更新脚本 + LaunchAgent，应用本体无 dsh plugin 安装路径（仓内 plugin/ 仅为更新渠道 UI 小插件）"
     },
     "rohitg00/agentmemory": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: stars accrued as a general-purpose multi-host agent-memory product (30.6k★/274d; Claude Code/Copilot CLI/Cursor/Gemini CLI/Codex CLI/OpenCode 等约 12 个宿主各一条薄适配); the DeepSeek Harness side is one connect dsh --with-hooks integration among many."
+      "kind": "market",
+      "reason": "Not an installable DSH plugin bundle — standalone multi-host CLI/MCP daemon (@agentmemory/agentmemory has no dsh.bundle and connects via `agentmemory connect dsh --with-hooks` writing $DSH_HOME/cordis.patch.yml); stays in the catalog, excluded from the star board and the downstream market."
     },
     "soyoungzsy/soya-workflows": {
       "kind": "market",
@@ -10103,13 +10123,29 @@
       "kind": "market",
       "reason": "Windows WebView2 托盘外壳：将 DSH Web UI 放进独立桌面窗口并加系统通知快捷审批，本质是宿主桌面壳/启动器而非功能插件——目录保留可见，不上 Star 榜，市场不分发桌面壳。"
     },
-    "Aeroflot2021/dsh-market-ru": {
-      "kind": "market",
-      "reason": "the market cannot include another market"
-    },
     "ZJ929-max/dsh-plugins": {
       "kind": "market",
       "reason": "the market cannot include another market"
+    },
+    "Sonnet360/dsh-market-ru": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "BHWLKJ/BHWLKJ": {
+      "kind": "market",
+      "reason": "free-model giveaway: Star-gated anonymous gateway unlocking DeepSeek/Claude/GPT without the user's own API key; kept visible in the catalog, the market does not distribute free-model funnel tooling"
+    },
+    "LZ-jun/dsh-purge-changer": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "openartifactsai/open-artifacts": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as a generic multi-agent artifacts product (Claude Code / Codex / Cursor / Copilot / …); the DSH plugin (dsh-open-artifacts) is one of several host adapters. Stays in the catalog."
+    },
+    "wanghaoxin659/claude-desktop-pet": {
+      "kind": "market",
+      "reason": "Desktop client / standalone app: the market does not distribute desktop shells or overlay pets that run as a separate Electron process."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
