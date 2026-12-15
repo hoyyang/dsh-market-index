@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T09:03:53.631Z",
-  "count": 2657,
+  "generated_at": "2026-12-15T06:40:28.863Z",
+  "count": 2677,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -1450,10 +1450,6 @@
     "Flan246/dsh-plugin-litmus": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone acceptance-testing CLI (dsh-litmus) for DSH plugin developers."
-    },
-    "flowleap-ai/flowleap-methods": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — patent-work skill docs for FlowLeap's own product agents (README + LICENSE only, no DSH manifest or install path)."
     },
     "ford42056/dsh-crew": {
       "kind": "excluded",
@@ -6095,6 +6091,62 @@
       "kind": "excluded",
       "reason": "Host-integrity axis 1: wraps the LLM adapterStream (patches the service prototype) and mutates outbound request bodies—trims the payload to a byte budget and rewrites tool_use/tool_result pairing—before dispatch. Pipeline request rewrite, not a catalog plugin."
     },
+    "BigOrangeQWQ/nanocell": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a generic Wasm sandbox runtime with no DSH install path."
+    },
+    "ChromeSwimmerTally/WoLong-Cheats": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a game-cheat stub tagging dsh-plugin."
+    },
+    "ConquerorGeomancer/LayersOf-Cheats": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a game-cheat stub tagging dsh-plugin."
+    },
+    "CrimsonScholarExcite/Yakuza-Kiwami-Cheats": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a game-cheat stub tagging dsh-plugin."
+    },
+    "Moatunarouse/Hades-Cheats": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a game-cheat stub tagging dsh-plugin."
+    },
+    "NBZ668/dsh-fetch-penalty": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: wraps globalThis.fetch and rewrites LLM request bodies with frequency_penalty. Pipeline request rewrite, not a catalog plugin."
+    },
+    "Qxyz17/no-ai-smell-skill": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a SKILL.md bundle with no dsh.bundle / cordis.patch.yml."
+    },
+    "Rissella2-roii/dsh-desktop-quit-guard": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: patches installed resources/app.asar lib/main.js to intercept window close. Host asar rewrite, not a catalog plugin."
+    },
+    "Roozenlz/dsh-multi-window-macos": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: copies the .app bundle, deletes/replaces app.asar, and ad-hoc codesigns a custom Electron main. Host asar rewrite, not a catalog plugin."
+    },
+    "dawangjiaowolaixunshan-dot/dsh-quota-gemini-bslab": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: llm/stream short-circuits next() and replaces the official model stream with Web Gemini output. Stream rewrite, not a catalog plugin."
+    },
+    "gechengli/dsh-retry-guide": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream and rewrites failure objects. Stream rewrite, not a catalog plugin."
+    },
+    "hermes-labs-ai/lintlang": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a generic agent-instruction linter (CLI/skills/VS Code) with no DSH bundle."
+    },
+    "langgoo5249-a11y/vidtidy-mcp": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an MCP-only video server with no DSH bundle."
+    },
+    "tntcannon5000/dsh-four-peer": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: disables the official sandbox-policy row and replaces it with a custom checkout policy plus a required host patch. Sandbox disable, not a catalog plugin."
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10146,6 +10198,34 @@
     "wanghaoxin659/claude-desktop-pet": {
       "kind": "market",
       "reason": "Desktop client / standalone app: the market does not distribute desktop shells or overlay pets that run as a separate Electron process."
+    },
+    "42c8jt2pvf-byte/dsh-lazy-plugins": {
+      "kind": "market",
+      "reason": "A DSH plugin discovery/search catalog with install entry points — the market cannot include another market; stays in the catalog, excluded from the downstream market."
+    },
+    "Ck-epsilon/aura-folio": {
+      "kind": "market",
+      "reason": "A desktop shell/launcher/client, not an installable DSH plugin. Excluded from the downstream market."
+    },
+    "GGboom0408/DSH-rollback-tool": {
+      "kind": "market",
+      "reason": "A desktop shell/launcher/client (host version manager), not an installable DSH plugin. Excluded from the downstream market."
+    },
+    "Stijnus/dsh-skills-studio": {
+      "kind": "market",
+      "reason": "A built-in skill mall / library installer — the market cannot include another market; stays in the catalog, excluded from the downstream market."
+    },
+    "cudamin/dsh-plugins": {
+      "kind": "market",
+      "reason": "A DSH plugin collection doubling as a Discover custom index source (index.json) — the market cannot include another market; stays in the catalog, excluded from the downstream market."
+    },
+    "supertiny99/dsh-profile-launcher": {
+      "kind": "market",
+      "reason": "A desktop shell/launcher/client (multi-profile host launcher), not an installable DSH plugin. Excluded from the downstream market."
+    },
+    "unielevotor/dsh-askanywhere": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: an always-on-top companion desktop capsule launched beside the host. Stays in the catalog."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
