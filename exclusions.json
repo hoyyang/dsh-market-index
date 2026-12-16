@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T06:17:22.833Z",
-  "count": 2677,
+  "generated_at": "2026-12-16T14:30:10.561Z",
+  "count": 2717,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -1254,10 +1254,6 @@
     "edonadei/caliper": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic skill-evaluation harness for Claude Code/Codex/Pi/Hermes."
-    },
-    "edsml-jz2321/quotemem": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone auditable long-term memory service (uv sync + HTTP serve); no DSH install path."
     },
     "edward-polat/final-cut-win": {
       "kind": "excluded",
@@ -5983,10 +5979,6 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件，是面向 Antigravity 的 CDP/启动器主题 CLI（plugin.json + install.mjs），没有 DSH bundle。"
     },
-    "libertywing/endless-plugins": {
-      "kind": "excluded",
-      "reason": "不是 DSH 插件，是 Endless 插件族的 DSH format-1 市场索引（GitHub Pages market-index.json）与技术报告仓库。"
-    },
     "qzc1314/mcu-probe": {
       "kind": "excluded",
       "reason": "不是 DSH 插件：面向 STM32 的独立 ST-LINK 命令行探针（读 map/axf、问板子状态），无 DSH bundle 或 dsh plugin 安装路径。"
@@ -6010,10 +6002,6 @@
     "CVPaul/mneme": {
       "kind": "excluded",
       "reason": "不是 DSH 插件，是面向多宿主的 CLI 决策账本；DSH 接入靠 setup 在本机生成 mneme-guard，仓库根无 dsh.bundle。"
-    },
-    "dawangjiaowolaixunshan-dot/dsh-go-effort": {
-      "kind": "excluded",
-      "reason": "SAFETY axis1：llm/stream 短路接管当轮请求，把官方模型流替换为 Web Gemini 输出（short-circuit next()，不调用原 provider）。"
     },
     "miorin-chan/dsh-sidebar-anchors": {
       "kind": "excluded",
@@ -6127,10 +6115,6 @@
       "kind": "excluded",
       "reason": "Host-integrity axis 1: copies the .app bundle, deletes/replaces app.asar, and ad-hoc codesigns a custom Electron main. Host asar rewrite, not a catalog plugin."
     },
-    "dawangjiaowolaixunshan-dot/dsh-quota-gemini-bslab": {
-      "kind": "excluded",
-      "reason": "Host-integrity axis 1: llm/stream short-circuits next() and replaces the official model stream with Web Gemini output. Stream rewrite, not a catalog plugin."
-    },
     "gechengli/dsh-retry-guide": {
       "kind": "excluded",
       "reason": "Host-integrity axis 1: hooks llm/stream and rewrites failure objects. Stream rewrite, not a catalog plugin."
@@ -6146,6 +6130,154 @@
     "tntcannon5000/dsh-four-peer": {
       "kind": "excluded",
       "reason": "Host-integrity axis 1: disables the official sandbox-policy row and replaces it with a custom checkout policy plus a required host patch. Sandbox disable, not a catalog plugin."
+    },
+    "endless-frontic/endless-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是 Endless 插件族的 DSH format-1 市场索引（GitHub Pages market-index.json）与技术报告仓库。"
+    },
+    "bslab-cn/dsh-quota-gemini-bslab": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: llm/stream short-circuits next() and replaces the official model stream with Web Gemini output. Stream rewrite, not a catalog plugin."
+    },
+    "0xTaoZ/molt": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：自动解包 app.asar 并应用 65+ 宿主补丁，属宿主文件补丁型破甲工作台"
+    },
+    "249384428-cpu/dsh-wechat-push": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仅 SKILL.md/脚本形态的微信剪贴板推送工具，复制进 skills 目录使用"
+    },
+    "3shisan3/dsh-plugin-model-relay": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 钩子拦截失败后不经原链路重发请求，按备用服务商/模型重放本轮上下文，属流层请求接管"
+    },
+    "42586152/dsh-task-sweep": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 最内层监听改写外发请求后不再调用 next()，并依赖宿主非公开 adapterStream 短路原流程"
+    },
+    "BotHarness/dsh-skill": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向插件开发的 SKILL.md 技能包，通过 npx skills add 安装，没有 dsh.bundle"
+    },
+    "Hanged-1/dsh-offpeak": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 闸门在适配器前挂起官方路由模型调用，属于流层请求拦截；峰谷调度用途不改变机制定性"
+    },
+    "Kiidiiss/Kiidiiss": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：GitHub 个人资料仓，只有占位 README 与一个未说明安装方式的子目录"
+    },
+    "KimitWang/dsh-free-model-dots": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库只有一行占位 README，无插件清单与安装路径"
+    },
+    "KimitWang/dsh-model-status": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库只有两行占位 README，无插件清单与安装路径"
+    },
+    "NanQing233/dsh-winui3-refresh": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：仓库附带 optional Mica patch 工作流，抽取、改写并回 pack Desktop app.asar 后安装候选包，属宿主文件补丁"
+    },
+    "NatoliumP/dsh-media-input": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 接管带媒体附件的请求，绕开原适配器钩子并用插件自有协议/凭证重发，属流层请求接管"
+    },
+    "PerryLink/plugin-advisory-db": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：插件 advisory schema、fixture 与离线 CLI 预览，没有可安装的 DSH bundle"
+    },
+    "SiranC0913/siran-dsh-desktop-restart": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：Host 启动后自动对 Desktop resources/app.asar 内 lib/main.js 做原地补丁并更新完整性摘要，属宿主文件补丁"
+    },
+    "Td0000000/dsh-preset-editor": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：在每次主对话 llm/stream 中实时插入不落盘的 user/assistant 消息，属出站请求内容改写"
+    },
+    "Wuxie233/dsh-plugin-session-title": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：host 钩住 llm/stream 并拦截 purpose=session-title 调用，克隆后改写模型与提示词信封再发出"
+    },
+    "abckfc4/dsh-think-loop-guard": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 包装上游 reasoning 流、扣留尾部并用合成错误块中止后触发重试，属流层改写与接管"
+    },
+    "ange-zxa/deepseek-usage": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：VS Code 扩展，用于在编辑器状态栏查看 DeepSeek API 余额"
+    },
+    "dawn-lc/dsh-fingerprint-lab": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：包装 globalThis.fetch，规则化改写出站请求的 User-Agent、归因头、prompt 与 body 文本"
+    },
+    "ddGuo/dsh-workbuddy-switcher": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：传输层包裹 fetch，为绕过渠道指纹把 system 指令迁移到 user 角色并在重试时改写文本，属出站请求改写"
+    },
+    "doctor9271/dsh-turnguard": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 钩子拦截模型调用并返回合成错误流，虽然用途是执行闸门，机制仍踩流层接管红线"
+    },
+    "forthehorde2333/optimization-audit": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仅 agent skill 描述且仓库无 README/插件清单/安装路径"
+    },
+    "greatwhitesharklab/dsh-plugin-lucyos": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：组织操作系统宣言仓，README 明示仍处于 manifesto phase，没有安装路径"
+    },
+    "henryxiao709/REasy-mcp": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：REasy 的独立 MCP server，只提供 MCP 配置行，没有 DSH 插件 bundle"
+    },
+    "lingyu9495-source/agent-skills": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：SKILL.md 技能合集，没有 cordis/dsh.bundle 插件安装路径"
+    },
+    "nickils/ApiPLUS": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：llm/stream 钩子缓存并丢弃失败尝试的首部块，再切换凭据重新派发模型请求，属流层拦截与重放"
+    },
+    "odysseykernelt/project-convergence": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：通用 Agent memory runtime/内核项目，README 没有 DSH 安装路径"
+    },
+    "rainbow060719/dsh-purge": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：dsh-purge 破甲家族源码仓，含补丁、钻取台与越狱预设，沿 purge 家族剔除先例"
+    },
+    "undsh/dsh-elysia": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向插件作者的 Elysia 路由集成库，本身是 npm 开发依赖而非可安装插件"
+    },
+    "undsh/dsh-h3": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向插件作者的 h3 路由集成库，本身是 npm 开发依赖而非可安装插件"
+    },
+    "undsh/dsh-hono": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：面向插件作者的 Hono 路由集成库，本身是 npm 开发依赖而非可安装插件"
+    },
+    "xiaobao130/BHKJ": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：空仓无 README/插件清单，只有免费模型引流简介"
+    },
+    "xiaobu573040026/dsh-toolbox": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：集合包含破甲模块，且使用 llm/stream 拦流、丢弃重采样与历史改写路径，属流层拦截改写"
+    },
+    "xiaozhang163/dsh-hot-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：按 GitHub 热度整理社区插件的榜单/目录页"
+    },
+    "z3045694507-coder/dsh-archived-session-delete": {
+      "kind": "excluded",
+      "reason": "SAFETY axis1：安装流程要求运行 tools/patch-host-libs.mjs，直接补丁宿主 node_modules 库文件"
+    },
+    "NoneFire/drender": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — upstream now states the repository only maintains an Agent Skill and has no DSH plugin package or install path."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -6310,10 +6442,6 @@
     "Aily-DSH/dsh-plugin-index": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store / installer — the market cannot include another market (an index-format-1 catalog source consumed by the built-in market's custom index setting); stays in the catalog, kept off the leaderboard and the downstream market."
-    },
-    "AIpRoBuilder/FlowX": {
-      "kind": "leaderboard",
-      "reason": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
     },
     "alanzhao0128/dsh-desktop": {
       "kind": "market",
@@ -8375,10 +8503,6 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop client; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "ReachGa0/dsh-desktop": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "reactive-resume/reactive-resume": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as the general ReactiveResume resume builder (repo since 2020); the packages/dsh-plugin bundle is a recent add-on. Stays in the catalog."
@@ -10151,10 +10275,6 @@
       "kind": "market",
       "reason": "Kept out of the star board and the downstream market: a Windows desktop DSH updater/launcher (standalone EXE plus in-app titlebar buttons that launch the EXE to replace the host install). Desktop shell/updater."
     },
-    "vibeinging/dsh-neigong": {
-      "kind": "market",
-      "reason": "Kept out of the star board: an enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market. Stays in the catalog."
-    },
     "wzvx/dsh-market-dog": {
       "kind": "market",
       "reason": "A DSH plugin-market search client (semantic match over the community catalog with category/time/star filters) — the market cannot include another market."
@@ -10182,10 +10302,6 @@
     "Sonnet360/dsh-market-ru": {
       "kind": "market",
       "reason": "the market cannot include another market"
-    },
-    "BHWLKJ/BHWLKJ": {
-      "kind": "market",
-      "reason": "free-model giveaway: Star-gated anonymous gateway unlocking DeepSeek/Claude/GPT without the user's own API key; kept visible in the catalog, the market does not distribute free-model funnel tooling"
     },
     "LZ-jun/dsh-purge-changer": {
       "kind": "market",
@@ -10226,6 +10342,50 @@
     "unielevotor/dsh-askanywhere": {
       "kind": "market",
       "reason": "Excluded from the downstream market: an always-on-top companion desktop capsule launched beside the host. Stays in the catalog."
+    },
+    "neigong-ai/dsh-neigong": {
+      "kind": "market",
+      "reason": "Kept out of the star board: an enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market. Stays in the catalog."
+    },
+    "bowenliang123/dsh-context": {
+      "kind": "leaderboard",
+      "reason": "stars accrued with a later GitHub clawback signature (-177 in one snapshot interval); plugin remains in the catalog and market"
+    },
+    "2415254816-creator/deepseek-harness-Ubuntu-linux": {
+      "kind": "market",
+      "reason": "desktop shell / repackaged host, not an installable plugin"
+    },
+    "ATH-IKI/dsh-market-es": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "Arthur0724/dsh-store": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "SimpleAI2026/SimpleDSHPlugins": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "Wuxie233/dsh-plugin-busy-enter-steer": {
+      "kind": "market",
+      "reason": "retired adapter-deployed package; the market does not distribute retired maintenance patches"
+    },
+    "Wuxie233/dsh-plugin-enter-newline": {
+      "kind": "market",
+      "reason": "retired adapter-deployed package; the market does not distribute retired maintenance patches"
+    },
+    "Wuxie233/dsh-plugin-skill-router": {
+      "kind": "market",
+      "reason": "retired adapter-deployed package; the market does not distribute retired maintenance patches"
+    },
+    "zjunlp/SkillNet-dsh": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "AIpRoBuilder/Utter": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
