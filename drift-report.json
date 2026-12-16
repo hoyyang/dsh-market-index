@@ -1,34 +1,69 @@
 {
-  "generated_at": "2026-12-16T14:30:08.655Z",
-  "count": 4,
+  "generated_at": "2026-12-16T22:41:25.302Z",
+  "count": 9,
   "items": [
     {
-      "full_name": "Onenightcarnival/deepseek-harness-desktop",
-      "previous": "coding",
+      "full_name": "pscly/dsh-sub2api",
+      "previous": "notify",
       "current": "resource",
-      "desc_now": "Third-party desktop launcher for DeepSeek Harness, built with Tauri 2. Features client installation and updates, curated plugins, proxy configuration, and legacy data migration.  基于 Tauri 2 的 DeepSeek Harness 第三方桌面启动器，支持官方客户端安装与更新、精选插件、网络代理及旧版数据迁移。",
-      "desc_prev": "DeepSeek Harness（dsh）的 桌面安装包：Windows exe 和 macOS dmg。本仓库只包含打包用的 Electron 壳和 CI 配置，不包含上游源码——构建时直接安装 npm 发布版 @deepseek-ai/dsh。"
+      "desc_now": "Sub2API gateway for DeepSeek Harness (DSH) · 连接 SVP AI 或自建 sub2api，同步模型、核对分组实扣、跟踪充值进度。同步目录和诊断不发起模型推理。",
+      "desc_prev": "Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted."
     },
     {
-      "full_name": "ParsonByte/dsh-damping",
+      "full_name": "pscly/dsh-api",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "dsh-apis · 在 DeepSeek Harness (DSH) 接入 New API 中转站。可选 SVP AI 或自建站，管理模型、分组价格、用量明细与充值。同步目录和诊断不发起模型推理。",
+      "desc_prev": "DSH 接入 New API 中转站：站点账号密码登录即自动建令牌、同步模型与价格，额度/用量/充值/诊断集中在一个面板（面向 New API v1.0.0+）"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-plc-decode",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 CoDeSys `.project`、台达 `.dvp` 的设备批注与等长记录、`.dpa` 已有控件地址，也给规范、参考实现、专用工具与改后体检，并能只读验证本机 LeadSys Studio 能否打开工程。",
+      "desc_prev": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 .project 也给规范、参考实现与改后体检，并能用本机编辑器写正文、验能不能打开。"
+    },
+    {
+      "full_name": "WaterDJiang/wtt-dsh-plugin",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 的 WTT 插件合集。用 WTT Bot 和小瓦对话，按需展开创作画布、股票分析、题库与记忆知识库。可制作可编辑课件、追溯原文并按版本出题。",
+      "desc_prev": "DeepSeek Harness 的开源创作画布。把 PPT、图片、视频和项目文件放进可编辑的工作流，由 WTT 项目助手跨画布协作。"
+    },
+    {
+      "full_name": "Chsw-CC/dsh-lazy-tools",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "On-demand tool loading and local output compression for DeepSeek Harness: keep core tools native, discover the long tail through one toolbox, and compress long command output with recall. DSH 0.2 / 0.3.",
+      "desc_prev": "On-demand tool loading for DeepSeek Harness: the core set stays native, the long tail sits behind one toolbox entry, so about 36k tokens of tool schemas stop riding along with every request."
+    },
+    {
+      "full_name": "Rheasilvia/dsh-swarmbeat",
+      "previous": "agent",
+      "current": "conversation",
+      "desc_now": "Run /swarmit to split work across agents in DeepSeek Harness on a shared board · DSH 多智能体协作插件，输入 /swarmit 在共享消息板上分工，用 @mention 唤醒成员并回放交接关系图",
+      "desc_prev": "Coordinate multiple agents in DeepSeek Harness with /beat · DSH 多智能体协作插件，支持共享看板、定向唤醒与交接回放"
+    },
+    {
+      "full_name": "wcf0712/dsh-update-confirm",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "A safer update experience for DeepSeek Harness Desktop: show the target version on the update badge and require confirmation before downloading. 非官方 DSH Desktop 插件。",
+      "desc_prev": "面向 DSH Desktop 的轻量更新提示插件：显示目标版本，下载前二次确认；支持中文“新版本”和英文“Update”界面。非官方插件。"
+    },
+    {
+      "full_name": "2199830642/openVideo",
       "previous": "other",
       "current": "web-ui",
-      "desc_now": "DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning controls, agent teamwork, prompt optimization, automatic context compaction, custom backgrounds, and local usage/context/team dashboards.",
-      "desc_prev": "A blue-violet stardust reasoning slider and model selector plugin for DeepSeek Harness."
+      "desc_now": "Standalone AI video workbench CLI + DeepSeek Harness sidebar plugin: download videos with yt-dlp, transcribe with Whisper, analyze subtitles, keyframes and style, and generate AI deep readings via OpenAI/ChatGPT, Doubao, DeepSeek, or custom APIs.",
+      "desc_prev": "Video workbench plugin for DeepSeek Harness (DSH): download videos with yt-dlp, transcribe with Whisper, and analyze style, subtitles and keyframes."
     },
     {
-      "full_name": "monta-6969/dsh-engineering-suite",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "面向 DSH 0.3.0 的精简工程自动化执行底座：SOLIDWORKS 2026 零件建模与装配两个执行预设（单通道稳态 + 170k T3 压缩策略）与共享工作流引擎；保留 FreeCAD / EPLAN 源码并默认停用。",
-      "desc_prev": "工程自动化统一插件包：复合子个体调度与双白板、FreeCAD 实时草稿板、SOLIDWORKS 建模/装配/3D 预览、EPLAN 电气绘图，以及统一工程账本工作流引擎。"
-    },
-    {
-      "full_name": "danniod/dsh-model-cascader",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "A cascading model selector for the DSH composer's model menu.",
-      "desc_prev": null
+      "full_name": "Shuifa0422/dsh-todo-guard",
+      "previous": "conversation",
+      "current": "notify",
+      "desc_now": "让 agent 的待办清单实时反映真实进度（抗压缩规则 + 陈旧提醒 + 收尾校验），并在对话右侧独立浮动卡片中显示。",
+      "desc_prev": "Keeps an agent's DSH todo list truthful in real time: compaction-surviving rule, stale-list reminders, and turn-stop reconciliation."
     }
   ]
 }
