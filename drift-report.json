@@ -1,83 +1,90 @@
 {
-  "generated_at": "2026-12-15T06:40:27.291Z",
-  "count": 11,
+  "generated_at": "2026-12-16T06:17:21.524Z",
+  "count": 12,
   "items": [
     {
-      "full_name": "better-er/dsh-live-token-stats",
+      "full_name": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare 在 DSH 桌面端和 Web 主对话里比较 2–6 版回答、文件或网页。支持 11 种界面语言，可盲选或公开对比，采用前审阅改动。Compare 2–6 answers, files or live pages in DeepSeek Harness Desktop and Web. Choose blind or openly, then review changes before applying them.",
+      "desc_prev": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH."
+    },
+    {
+      "full_name": "Bytedesk/bytedesk",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "Open Souce IM + Knowledgebase + Customer Service  + AI Agent，alternative to Slack + Zendesk + Sierra",
+      "desc_prev": "Open Souce customer service Agent，alternative to sierra"
+    },
+    {
+      "full_name": "AnonyJcy/dsh-j-space",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "J-Space Cognition Suite SV1 原生智能体预设，适配 DeepSeek Harness 0.3.0-rc.2。保留上游技能与持久化控制器，支持 DSH 内置智能体团队、共享任务板和按需加载的文档工具。",
+      "desc_prev": "J-Space Cognition Suite SV1 原生智能体预设，适配 DeepSeek Harness 0.2.2。保留上游技能与持久控制器，使用 DSH 内置团队与运行时上下文。"
+    },
+    {
+      "full_name": "huasheng-labs/dsh-huasheng",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "在 DeepSeek Harness 里做视频。插件自带 hs，右侧看方案、报价和成片 · Huasheng for DeepSeek Harness",
+      "desc_prev": "在 DeepSeek Harness 里用花生做视频：和 agent 一起定选题、写稿，侧边面板看规划、报价和成片 · Huasheng video creation in DeepSeek Harness"
+    },
+    {
+      "full_name": "loyalchiiina/dsh-todo-float-ball",
+      "previous": "web-ui",
+      "current": "vision",
+      "desc_now": "DSH todo progress companion: draggable ball + native right-sidebar Todo tab, live progress/history, pinned sessions, 130 skins, update check. Fixes search-tool deadlocks with a 3-denial escape valve. 适配 DSH 0.3.0-rc.2。DSH 待办悬浮球；本插件不含截图功能或截图快捷键。",
+      "desc_prev": "Floating todo progress ball for DSH: live done/total + active task, status colours, draggable, Shadow-DOM isolated, dual-channel sync, history archive (cleanup/restore/copy), pinned sessions, layout switch, discipline injection + first-call gate, 128 shared skins, web + desktop. 常驻 todo 进度悬浮球：实时进度/状态色/历史归档/固定会话/布局切换/纪律注入+首调用硬门/128 皮肤统一，双端可用。"
+    },
+    {
+      "full_name": "NamesMT/dsh-home-hosted",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness (dsh) plugin for home-hosted: your agents create, start and repair this machine's servers, and a fresh session from any agent finds the same ones running.",
+      "desc_prev": "DeepSeek Harness (dsh) plugin: start your dsh web server automatically at boot, and manage home-hosted's panel and servers from inside dsh."
+    },
+    {
+      "full_name": "xua123/dsh-server-monitor",
+      "previous": "memory",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness server monitor with SSH resource metrics, workspace-bound terminals/files, Docker controls, and container folder/terminal access.",
+      "desc_prev": "Server resource monitor for DeepSeek Harness: CPU, memory, disk, GPU/NPU/DCU, processes and Docker."
+    },
+    {
+      "full_name": "mjyoke1111/dsh-workbuddy-pro",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "「DSH·实时 Token 统计·溺水检测」：基于 DeepSeek 官方 BPE 分词表，在 composer 下方实时渲染 token 状态带，显示流式 TPS、输出 token 与首字延迟，并对比上次 step 的估算与实际偏差；纯插件自包含，不改 DSH 源码",
-      "desc_prev": "「DSH·实时 token 统计」：基于 DeepSeek 官方 BPE 分词表，在输入框下方实时渲染 token 状态带，显示流式 TPS、输出 token 与首字延迟。"
+      "desc_now": "Smart multi-account WorkBuddy/CodeBuddy provider for DeepSeek Harness with credit-expiry routing, lock-hardened cooldowns, Rust N-API v3 engine (5.03x SSE, 2.75x scoring), and 382 dual-mode tests.",
+      "desc_prev": "Smart multi-account WorkBuddy and CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, DSH-Go): credit-expiry routing, scoped cooldowns, telemetry, and mobile console."
     },
     {
-      "full_name": "JERRY-hub26/dsh-claude-pet",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Assign a different Claude form to each reasoning effort level - raise the effort and she grows up. Three forms (chibi, youth, adult), each with a full pose set: blink, magnifier, quill. Stays on your desktop after the window is minimised; the right-click menu holds chatter and a balance check. Graphical, touch-friendly settings.",
-      "desc_prev": "Three Claude forms (chibi, youth, adult) for the DSH web UI — each with its own blink, magnifier and quill poses, a reasoning level that can pick the form, and a desktop window that survives minimising."
-    },
-    {
-      "full_name": "better-er/dsh-peak-block",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "「DSH·禁止梁文峰」：拦截官方 DeepSeek API 请求：北京时间工作日高峰时段 09:00-12:00、14:00-18:00，中国法定节假日全天谷价不拦截，自动拦截发往官方 provider `deepseek-official` 与 `deepseek-account` 的模型请求，可切换到第三方中转或预留的本机转 API 端口，未配置则阻止并把未发出的消息放回输入框；非高峰不拦、正常走官方，避开高峰双倍计价。标准可安装 dsh 插件，host 与浏览器双半身，设置经 cordis 配置文件注入。",
-      "desc_prev": "「DSH·禁止梁文峰」：北京时间工作日高峰时段拦截发往官方 DeepSeek 的模型请求，避开高峰双倍计价，法定节假日全天谷价不拦。"
-    },
-    {
-      "full_name": "minggemofashi/dsh-pdf-workbench",
-      "previous": "document",
-      "current": "memory",
-      "desc_now": "在 DeepSeek Harness（DSH）里精读 PDF 数学与专业教材：边读边问，把章节整理成带原文、例证、情景与自测的复习笔记；答疑和习题解答也能收进笔记。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "pengtang1024/dsh-smart-provider",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "DSH 智能元提供商：在已配置模型与账号间动态路由，支持故障转移、账号池、成本统计与三层健康管理；仅暴露 smart 虚拟模型。",
-      "desc_prev": "DSH 智能模型路由：在已配置的供应商路由间按序故障转移，提供多账号池、账号择优、三层健康自管理与离线成本统计。虚拟目录只暴露一个 smart 模型。"
-    },
-    {
-      "full_name": "qt9494/dsh-seeyon-workbench",
-      "previous": "other",
-      "current": "agent",
-      "desc_now": null,
-      "desc_prev": null
-    },
-    {
-      "full_name": "feiyuwsg/dsh-shiguang-handover",
+      "full_name": "muhib-karim/dsh-auto-resume",
       "previous": "tool",
-      "current": "other",
-      "desc_now": "给 AI 一副不会忘的骨架：交接、清单与白名单、体检、情绪账、人格锚。DeepSeek Harness 插件（0.2.0-rc.1 ~ 0.3.x），不联网，只读写工作区里的纯文本。",
-      "desc_prev": "给 AI 一副不会忘的骨架：交接三行、清单与白名单、一次体检。DeepSeek Harness plugin with three tools: init / handover / check."
+      "current": "coding",
+      "desc_now": "Host-level DSH plugin auto-resuming interrupted chats and re-arming /goal runs in 8 languages; rust/resume-fast N-API v3 (4.96x locale scan).",
+      "desc_prev": "Automatically resume interrupted DSH conversations and re-arm active /goal runs after engine restarts across Desktop, Web, CLI, and DSH-Go (8 languages)."
     },
     {
-      "full_name": "laraveladmin-cn/dsh-stay-awake",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "DeepSeek Harness plugin: keeps the machine awake only while unattended work runs, plays completion/failure/question cues, retries failed turns after the network returns, and itemizes per-turn/session model cost from daily-updated public prices in 18 display currencies. 19 UI languages.",
-      "desc_prev": "DeepSeek Harness plugin that keeps your machine awake only while unattended work is still running — agent turns, background jobs, manual compaction — then releases automatically and plays a completion sound. macOS, Windows, Linux. Zero runtime dependencies, MIT."
-    },
-    {
-      "full_name": "rezing65/dsh-tempo",
+      "full_name": "Laniakea5C/dsh-comfyui-canvas-control",
       "previous": "tool",
-      "current": "conversation",
-      "desc_now": "支持灵活设定任务交付时限，并用谨慎的Prompt工程兼顾输出质量；另提供多档位WebFetch与子任务委派模式选择",
-      "desc_prev": "一款用于自定义控制DSH模型任务执行时长并平衡任务效果，以及实现搜索与子Agent调用控制的Deepseek Harness插件"
+      "current": "resource",
+      "desc_now": "需分开安装：DSH 装插件，ComfyUI 的 custom_nodes 目录装节点 ZIP。Two installs for DSH: the plugin and the ComfyUI node. Edit and run the live canvas in split view, or use the node alone for local HTTP MCP.",
+      "desc_prev": "Give an agent your real ComfyUI canvas — the graph on screen, not the /prompt API. It wires, renames, tidies, batch-runs and hands the results back while you keep working in the same graph. 41 DSH tools · 36-tool MCP server · bundled agent skill."
     },
     {
-      "full_name": "liuziddd/dsh-clean-sessions",
-      "previous": "web-ui",
+      "full_name": "higreter/dsh-weekly-goal",
+      "previous": "other",
       "current": "conversation",
-      "desc_now": "DeepSeek Harness 会话归档与彻底删除插件：设置页管理归档会话，删除时一并清理子代理、回溯快照、附件与已读记录。",
-      "desc_prev": "DSH 0.3.x compatibility fork of dsh-clean-sessions 1.5.3 (session archive & purge plugin for DeepSeek Harness)"
+      "desc_now": "记录工作与学习，整理对话和图片，按模板生成周报、月报，复盘目标进展。",
+      "desc_prev": "Workspace journal, weekly and monthly reports, and AI-assisted goal reviews for DeepSeek Harness."
     },
     {
-      "full_name": "mixyoung/fundev",
-      "previous": "coding",
-      "current": "vision",
-      "desc_now": "驾驭 AI 开发，让结果如你所愿｜AI 开发驾驭工具 · AI Coding Harness｜Steer AI development. Build what you envisioned.",
-      "desc_prev": "AI Coding Harness · 驾驭 AI 开发，让结果如你所愿。 | A nine-stage engineering workflow with human approvals and quality checks for DeepSeek Harness, Claude Code, Codex and more."
+      "full_name": "qunzhi007/dsh-task-pilot",
+      "previous": "notify",
+      "current": "model",
+      "desc_now": "无人值守自动化完成项目的 DSH 插件：自动审批代答、危险脚本审查、方向纠偏、进度分析、上下文过大自动换新会话、按方案建计划、回收站防误删、双项目协同。 / Unattended DSH plugin: auto approval-answer, dangerous-script review, direction correction, progress analysis, context-overflow session rotation, plan-from-solution, trash safety, dual-project collaboration. GPL-3.0-or-later.",
+      "desc_prev": "监控项目进度文档并把下一条固定指令派发到专属会话的 DSH 插件，支持逐项目纠偏、审批网关与飞书通知。 / DSH plugin that watches project progress docs and dispatches the next fixed instruction into each project's own session, with per-project correction, an approval gateway, and Feishu notifications. GPL-3.0-or-later."
     }
   ]
 }
