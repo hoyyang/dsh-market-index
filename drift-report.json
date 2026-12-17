@@ -1,69 +1,27 @@
 {
-  "generated_at": "2026-12-16T22:41:25.302Z",
-  "count": 9,
+  "generated_at": "2026-12-17T02:56:06.784Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "pscly/dsh-sub2api",
-      "previous": "notify",
-      "current": "resource",
-      "desc_now": "Sub2API gateway for DeepSeek Harness (DSH) · 连接 SVP AI 或自建 sub2api，同步模型、核对分组实扣、跟踪充值进度。同步目录和诊断不发起模型推理。",
-      "desc_prev": "Sub2API gateway for DeepSeek Harness (DSH): email sign-in, automatic key and model sync, balance and recharge in one panel. Hosted or self-hosted."
-    },
-    {
-      "full_name": "pscly/dsh-api",
-      "previous": "web-ui",
-      "current": "resource",
-      "desc_now": "dsh-apis · 在 DeepSeek Harness (DSH) 接入 New API 中转站。可选 SVP AI 或自建站，管理模型、分组价格、用量明细与充值。同步目录和诊断不发起模型推理。",
-      "desc_prev": "DSH 接入 New API 中转站：站点账号密码登录即自动建令牌、同步模型与价格，额度/用量/充值/诊断集中在一个面板（面向 New API v1.0.0+）"
-    },
-    {
-      "full_name": "taoziliyouchong/dsh-plc-decode",
+      "full_name": "lemonmmice/dsh-agent-toolchain",
       "previous": "coding",
+      "current": "memory",
+      "desc_now": "Local-first memory for coding agents and Windows desktop tools for DeepSeek Harness & MCP. Save verified fixes with evidence, search across sessions, and debug WPF apps. Standalone dsh-memory plugin available.",
+      "desc_prev": "Evidence tools for coding agents on Windows desktop (WPF) apps: 68 DSH/MCP tools (25 read-only) to build, drive the UI, capture, mock and replay API traffic and diagnose perf/hangs in a live client, plus an optional Harness² improvement loop."
+    },
+    {
+      "full_name": "observer130/dsh-multihost",
+      "previous": "resource",
       "current": "tool",
-      "desc_now": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 CoDeSys `.project`、台达 `.dvp` 的设备批注与等长记录、`.dpa` 已有控件地址，也给规范、参考实现、专用工具与改后体检，并能只读验证本机 LeadSys Studio 能否打开工程。",
-      "desc_prev": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 .project 也给规范、参考实现与改后体检，并能用本机编辑器写正文、验能不能打开。"
+      "desc_now": "把本机与多台远端 DeepSeek Harness 的工作区、会话集中到官方侧栏，统一浏览、点开即用。",
+      "desc_prev": "一个侧栏聚合本机与多台远端 dsh 的工作区；只做前端聚合，不启动也不管理远端后端。"
     },
     {
-      "full_name": "WaterDJiang/wtt-dsh-plugin",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness 的 WTT 插件合集。用 WTT Bot 和小瓦对话，按需展开创作画布、股票分析、题库与记忆知识库。可制作可编辑课件、追溯原文并按版本出题。",
-      "desc_prev": "DeepSeek Harness 的开源创作画布。把 PPT、图片、视频和项目文件放进可编辑的工作流，由 WTT 项目助手跨画布协作。"
-    },
-    {
-      "full_name": "Chsw-CC/dsh-lazy-tools",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "On-demand tool loading and local output compression for DeepSeek Harness: keep core tools native, discover the long tail through one toolbox, and compress long command output with recall. DSH 0.2 / 0.3.",
-      "desc_prev": "On-demand tool loading for DeepSeek Harness: the core set stays native, the long tail sits behind one toolbox entry, so about 36k tokens of tool schemas stop riding along with every request."
-    },
-    {
-      "full_name": "Rheasilvia/dsh-swarmbeat",
-      "previous": "agent",
-      "current": "conversation",
-      "desc_now": "Run /swarmit to split work across agents in DeepSeek Harness on a shared board · DSH 多智能体协作插件，输入 /swarmit 在共享消息板上分工，用 @mention 唤醒成员并回放交接关系图",
-      "desc_prev": "Coordinate multiple agents in DeepSeek Harness with /beat · DSH 多智能体协作插件，支持共享看板、定向唤醒与交接回放"
-    },
-    {
-      "full_name": "wcf0712/dsh-update-confirm",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "A safer update experience for DeepSeek Harness Desktop: show the target version on the update badge and require confirmation before downloading. 非官方 DSH Desktop 插件。",
-      "desc_prev": "面向 DSH Desktop 的轻量更新提示插件：显示目标版本，下载前二次确认；支持中文“新版本”和英文“Update”界面。非官方插件。"
-    },
-    {
-      "full_name": "2199830642/openVideo",
+      "full_name": "PotatoTed/dsh-login-qr",
       "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Standalone AI video workbench CLI + DeepSeek Harness sidebar plugin: download videos with yt-dlp, transcribe with Whisper, analyze subtitles, keyframes and style, and generate AI deep readings via OpenAI/ChatGPT, Doubao, DeepSeek, or custom APIs.",
-      "desc_prev": "Video workbench plugin for DeepSeek Harness (DSH): download videos with yt-dlp, transcribe with Whisper, and analyze style, subtitles and keyframes."
-    },
-    {
-      "full_name": "Shuifa0422/dsh-todo-guard",
-      "previous": "conversation",
-      "current": "notify",
-      "desc_now": "让 agent 的待办清单实时反映真实进度（抗压缩规则 + 陈旧提醒 + 收尾校验），并在对话右侧独立浮动卡片中显示。",
-      "desc_prev": "Keeps an agent's DSH todo list truthful in real time: compaction-surviving rule, stale-list reminders, and turn-stop reconciliation."
+      "current": "tool",
+      "desc_now": "Deprecated: superseded by the built-in Remote Connection in DSH 0.3.0-rc.2+ (Settings -> Remote Connection)",
+      "desc_prev": null
     }
   ]
 }
