@@ -1,27 +1,69 @@
 {
-  "generated_at": "2026-12-17T02:56:06.784Z",
-  "count": 3,
+  "generated_at": "2026-12-17T09:45:57.928Z",
+  "count": 9,
   "items": [
     {
-      "full_name": "lemonmmice/dsh-agent-toolchain",
-      "previous": "coding",
-      "current": "memory",
-      "desc_now": "Local-first memory for coding agents and Windows desktop tools for DeepSeek Harness & MCP. Save verified fixes with evidence, search across sessions, and debug WPF apps. Standalone dsh-memory plugin available.",
-      "desc_prev": "Evidence tools for coding agents on Windows desktop (WPF) apps: 68 DSH/MCP tools (25 read-only) to build, drive the UI, capture, mock and replay API traffic and diagnose perf/hangs in a live client, plus an optional Harness² improvement loop."
+      "full_name": "winlin926/dsh-carry",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness remote control plugin - scan from your phone on any network to go straight into the official native Web UI, with dual-device keep-awake and no app required. DeepSeek Harness 远程控制插件，手机扫码，任何网络下直连官方原生 Web 界面，自带双端防休眠，免装 App。",
+      "desc_prev": "DeepSeek Harness 手机远程控制插件：扫码续聊、审批工具、预览 HTML 与文件。 | Remote control plugin for DeepSeek Harness (DSH): resume sessions, approve tools, and preview workspace files from any phone browser.欢迎star~谢谢你"
     },
     {
-      "full_name": "observer130/dsh-multihost",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "把本机与多台远端 DeepSeek Harness 的工作区、会话集中到官方侧栏，统一浏览、点开即用。",
-      "desc_prev": "一个侧栏聚合本机与多台远端 dsh 的工作区；只做前端聚合，不启动也不管理远端后端。"
+      "full_name": "modelgo/dsh-modelgo-provider",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "desc_prev": "ModelGo model provider for DeepSeek Harness (dsh): ModelGo models in the model picker."
     },
     {
-      "full_name": "PotatoTed/dsh-login-qr",
+      "full_name": "Chsw-CC/dsh-lazy-tools",
+      "previous": "memory",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness 的按需工具加载与本地输出压缩：核心工具保持原生，长尾工具统一收纳至一个工具箱，配套可视化面板用于管理插件、预设与工作区规则，提供使用建议，为界面 / 图像 / 上下文类工具提供运行时防护，并支持输出回溯。DSH 0.2 / 0.3。",
+      "desc_prev": "On-demand tool loading and local output compression for DeepSeek Harness: core tools stay native, the long tail lives in one toolbox, with a visual panel for plugin, preset and workspace rules, usage advice, runtime protection for UI/image/context tools, and output recall. DSH 0.2 / 0.3."
+    },
+    {
+      "full_name": "whansoer/dsh-review-loop",
+      "previous": "conversation",
+      "current": "coding",
+      "desc_now": "Second-opinion reviewer model for DeepSeek Harness (DSH) agents: on-demand review, periodic and end-of-turn review, advisor-written task plans.",
+      "desc_prev": "Automatic advisor review loop for DeepSeek Harness (DSH): on-demand review, periodic and end-of-turn review, and advisor-written task plans."
+    },
+    {
+      "full_name": "awaYFawa/dsh-plugins-folders",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "在 DSH 插件页用文件夹给已安装插件分类（分组/组开关/批量撤销/搜索/拖动排序/卸载重装/一键重启 Harness）· Folders for the DSH Plugins page: grouping, group toggles, batch with undo, search, drag reorder, reinstall, one-click Harness restart.",
+      "desc_prev": "在 DSH 插件页用文件夹给已安装插件分类（分组/组开关/批量撤销/搜索/拖动排序/卸载重装/一键重启 Harness）· Folders for the DSH Plugins page: grouping, group toggles, batch with undo, search, drag reorder, reinstall, one-click Harness restart."
+    },
+    {
+      "full_name": "ziyingzhishang/dsh-super-mode",
       "previous": "other",
       "current": "tool",
-      "desc_now": "Deprecated: superseded by the built-in Remote Connection in DSH 0.3.0-rc.2+ (Settings -> Remote Connection)",
+      "desc_now": "A self-disciplined ledger and advisory checks for long, single-user tasks in DeepSeek Harness. ",
       "desc_prev": null
+    },
+    {
+      "full_name": "jonah791/dsh-comfyui",
+      "previous": "tool",
+      "current": "vision",
+      "desc_now": "ComfyUI 与 AMB 的进程外辅助插件：服务体检、启停，以及把工作台里的请求转达到会话。",
+      "desc_prev": "ComfyUI 操控插件：封装 comfyui-skill CLI 为 DSH 工具面（状态/工作流/提交/执行/任务/队列/模型/显存），支撑主人 Anima 生图体系"
+    },
+    {
+      "full_name": "jonah791/dsh-evolution-core",
+      "previous": "memory",
+      "current": "resource",
+      "desc_now": "进化核心：聚合各进化器官的实时状态，诊断五环完整性与断点并给出下一步建议；只读，不代替决策。",
+      "desc_prev": "进化核心插件（心脏）：聚合全量进化器官（self-test/emotion/reflection/life-core/evolve/memory/checkpoint/skill-forge）实时状态 → 五环完整性诊断（猜想→采证→fin"
+    },
+    {
+      "full_name": "L-aaaaaaa/dsh-token-cost-usage",
+      "previous": "notify",
+      "current": "web-ui",
+      "desc_now": "Per-call usage and cost panel for DSH: token/session chart, peak/off-peak cost, cache-miss attribution, manual attribution, request diff, scopes, budgets and exports.",
+      "desc_prev": "Per-call token usage and cost panel for DeepSeek Harness: stacked token bars, a separate cost chart with peak/off-peak pricing, session/today/project scopes, budget alerts, CSV and PNG export."
     }
   ]
 }

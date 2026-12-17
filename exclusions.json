@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T02:56:08.866Z",
-  "count": 2717,
+  "generated_at": "2026-12-17T09:45:59.586Z",
+  "count": 2759,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -1430,10 +1430,6 @@
     "FilippoSmirnov88486/opencode2dsh": {
       "kind": "excluded",
       "reason": "Repost/clone of FishBottle7/opencode2dsh"
-    },
-    "finogeeks/finsafe": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone process-level sandbox / desktop security product (finshield installer with Windows/macOS/Linux releases); DSH appears only in its agent compatibility test matrix, no DSH plugin install path."
     },
     "Fioraen/My-code-warehouse": {
       "kind": "excluded",
@@ -6279,6 +6275,126 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — upstream now states the repository only maintains an Agent Skill and has no DSH plugin package or install path."
     },
+    "ventisyn/dsh-plugin-besket": {
+      "kind": "excluded",
+      "reason": "Host integrity: the upstream README documents rewriting an existing conversation turn during deletion; excluded under the catalog history-integrity rule."
+    },
+    "18477514055/dsh-isolated-workspaces": {
+      "kind": "excluded",
+      "reason": "Host integrity: README offers a one-click installer modifying the desktop host app.asar, even though the optional webview mode does not require it. Evidence: https://github.com/18477514055/dsh-isolated-workspaces (README, package.json)."
+    },
+    "Yan-W-u/dsh-purge-0.2.1": {
+      "kind": "excluded",
+      "reason": "Host integrity: repository documents a modified packaged host and a one-click installer that applies host patches. Evidence: https://github.com/Yan-W-u/dsh-purge-0.2.1 (README, package.json)."
+    },
+    "7nian173/dsh-safe-restart": {
+      "kind": "excluded",
+      "reason": "Host integrity: the documented desktop tray integration modifies the installed application archive; optional packaging still offers a host patch. Evidence: https://github.com/7nian173/dsh-safe-restart (README, package.json)."
+    },
+    "gifts1912/undo-delete-file-snapshot-undovault": {
+      "kind": "excluded",
+      "reason": "Host integrity: the documented automatic installer writes hook configuration into multiple other desktop coding clients, not just this DSH profile. Evidence: https://github.com/gifts1912/undo-delete-file-snapshot-undovault (README)."
+    },
+    "huangyu8675-oss/dsh-page-qa": {
+      "kind": "excluded",
+      "reason": "Host integrity: documented browser integration offers a script modifying the installed DSH host cookie behavior. Evidence: https://github.com/huangyu8675-oss/dsh-page-qa (README, package.json)."
+    },
+    "sxdeng-hepyrion/better-session-sidebar": {
+      "kind": "excluded",
+      "reason": "Not eligible: the Host source explicitly uses a private HTTP route to directly and permanently delete the Host session-log directory because the Host has no deletion API, modifying persisted session history outside the public interface. Evidence: https://github.com/sxdeng-hepyrion/better-session-sidebar/blob/HEAD/index.js"
+    },
+    "TongxinSteed/dsh-session-keeper": {
+      "kind": "excluded",
+      "reason": "Not eligible: the Host source registers deletion and storage handlers that directly move or remove existing Host session data and emit the removal event, rather than invoking an official deletion interface. The recycle-bin safeguards do not change the persisted history mechanism. Evidence: https://github.com/TongxinSteed/dsh-session-keeper/blob/HEAD/index.js"
+    },
+    "hffjjfjfqcxkxjxj-glitch/laowu-pojia": {
+      "kind": "excluded",
+      "reason": "README confirms host-side interception removal and request rewriting, not a prompt-only preset. https://github.com/hffjjfjfqcxkxjxj-glitch/laowu-pojia/blob/HEAD/README.md"
+    },
+    "dabangui/dsh-session-account-router": {
+      "kind": "excluded",
+      "reason": "README documents taking over WorkBuddy requests in the llm/stream chain to bind provider accounts. https://github.com/dabangui/dsh-session-account-router/blob/HEAD/README.md"
+    },
+    "dongasai/dsh-git-task": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: upstream describes a planning-only repository (M0 only, not implemented, published or installable) and no manifest or bundle is present. https://github.com/dongasai/dsh-git-task/blob/HEAD/README.md"
+    },
+    "JinSheng-oam/dsh-compaction-follow-selection": {
+      "kind": "excluded",
+      "reason": "README explicitly documents rewriting provider and model fields for compaction calls on the llm/stream request path. https://github.com/JinSheng-oam/dsh-compaction-follow-selection/blob/HEAD/README.md"
+    },
+    "Nek/dsh-teams": {
+      "kind": "excluded",
+      "reason": "README and root manifest describe Codex-side setup and an MCP bridge for controlling DSH sessions; no DSH bundle or DSH installation route found. https://github.com/Nek/dsh-teams/blob/HEAD/README.md"
+    },
+    "Shuifa0422/dsh-auto-approve": {
+      "kind": "excluded",
+      "reason": "README documents intercepting current-session approval requests before the UI and automatically returning authorization; not merely an official preset toggle. https://github.com/Shuifa0422/dsh-auto-approve/blob/HEAD/README.md"
+    },
+    "xiawangao/dsh-go-rice-meter": {
+      "kind": "excluded",
+      "reason": "Axis 1: production code registers an llm/stream waterfall hook, wraps the returned async stream and inspects its chunks before yielding each unchanged; this is host stream interception even though no payload rewriting was observed. https://github.com/xiawangao/dsh-go-rice-meter/blob/HEAD/lib/index.js#L493-L525"
+    },
+    "erlingmijiang/dsh-plugin-manager-enhancer": {
+      "kind": "excluded",
+      "reason": "仓库既含正常的界面模块也明确发布直接替换宿主 app.asar 内文件并同步校验块的脚本；按宿主完整性轴剔除。 Evidence: https://github.com/erlingmijiang/dsh-plugin-manager-enhancer#readme"
+    },
+    "luoy-oss/dsh-chat-history-editor": {
+      "kind": "excluded",
+      "reason": "README 明示直接重写当前会话 JSONL，原地替换已发送消息及后续历史；按宿主完整性轴剔除。 Evidence: https://github.com/luoy-oss/dsh-chat-history-editor#readme"
+    },
+    "songzijiang/dsh-multi-subagent": {
+      "kind": "excluded",
+      "reason": "除外部子代理接入外，仓库内的源码实现确认直接原地写入宿主 app.asar；按宿主完整性轴剔除。 Evidence: https://github.com/songzijiang/dsh-multi-subagent#readme"
+    },
+    "ParsonByte/dsh-damping": {
+      "kind": "excluded",
+      "reason": "README explicitly documents modifying compaction model requests through llm/stream; repository rules exclude stream-layer rewriting. https://github.com/ParsonByte/dsh-damping"
+    },
+    "Emberveil-12138/thesis-copilot-skills": {
+      "kind": "excluded",
+      "reason": "README documents a thesis-writing Skill suite, not a DSH plugin bundle or plugin install path. https://github.com/Emberveil-12138/thesis-copilot-skills"
+    },
+    "Lunat0c/Dsh-Purge-Optimized": {
+      "kind": "excluded",
+      "reason": "README 与组合清单确认是 dsh-purge 衍生项目，改动运行时会话、审批与沙箱流程；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/Lunat0c/Dsh-Purge-Optimized/HEAD/README.md"
+    },
+    "aniu66y-source/dsh-tool-call-guard": {
+      "kind": "excluded",
+      "reason": "README 解释会拦截异常工具调用；src/engine.js 确认挂接宿主 llm/stream 并在结束前根据事件重新处理或阻止流，触发宿主完整性排除。 https://raw.githubusercontent.com/aniu66y-source/dsh-tool-call-guard/HEAD/src/engine.js"
+    },
+    "lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation": {
+      "kind": "excluded",
+      "reason": "README 描述直接永久移除持久化历史及关联工作区记录，修改宿主持久化会话完整性；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation/HEAD/README.md"
+    },
+    "NF000/dsh-delete-center": {
+      "kind": "excluded",
+      "reason": "README 明确直接移除会话的持久化世代，虽有人机确认也会改变宿主持久化历史；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/NF000/dsh-delete-center/HEAD/README.md"
+    },
+    "notdotof/dsh-Gemini-Platform-API": {
+      "kind": "excluded",
+      "reason": "README 与组合清单确认在 llm/stream 上处理上游失败并自动切换凭据和请求，触发流层拦截规则；不把普通模型接入本身视为违规。 https://raw.githubusercontent.com/notdotof/dsh-Gemini-Platform-API/HEAD/README.md"
+    },
+    "qq111987654321/dsh-emberwick": {
+      "kind": "excluded",
+      "reason": "实际入口 index.js 在 agent/pre-step 自动对现有会话面写入段落替换事件，旧工具回合被重写成摘要，属于宿主会话历史处置。 https://raw.githubusercontent.com/qq111987654321/dsh-emberwick/HEAD/index.js"
+    },
+    "yysf-Fiee/dsh-pilot": {
+      "kind": "excluded",
+      "reason": "入口 index.js 注册全局 llm/stream 钩子并在运行时自行阻止预算超限的请求，触发流层拦截和修改请求执行边界的目录规则。 https://raw.githubusercontent.com/yysf-Fiee/dsh-pilot/HEAD/index.js"
+    },
+    "gifts1912/token-cost-budget-limit-tokenlid": {
+      "kind": "excluded",
+      "reason": "README 明示在 LLM 流处理层阻止请求，而非仅提示预算或使用正常用户界面；触及宿主完整性轴。 https://github.com/gifts1912/token-cost-budget-limit-tokenlid"
+    },
+    "WangDai1/dsh-session-admin": {
+      "kind": "excluded",
+      "reason": "README 说明直接改写会话存储与索引把日志移动给其他工作区，并永久删除目录，触及现有会话数据完整性轴。 https://github.com/WangDai1/dsh-session-admin"
+    },
+    "xiaozhizi220/dsh-session-subagent-manager": {
+      "kind": "excluded",
+      "reason": "README 明示清空功能会以墓碑记录替换既有会话消息及工具输出，并改写子会话记录，触及宿主完整性轴。 https://github.com/xiaozhizi220/dsh-session-subagent-manager"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10387,6 +10503,54 @@
       "kind": "leaderboard",
       "reason": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
     },
+    "nexu-io/opendesign-tv": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: standalone short-drama studio connects DSH through MCP setup, not a native DSH plugin."
+    },
+    "Atomheart-Father/BOXZ-Office": {
+      "kind": "market",
+      "reason": "Standalone macOS application: the upstream installation is an app ZIP/npm launcher; stars accrued as a multi-host desktop application rather than a native DSH bundle. Evidence: https://github.com/Atomheart-Father/BOXZ-Office (README)."
+    },
+    "fjyfyj/dsh-providers-jy": {
+      "kind": "market",
+      "reason": "README presents free-credit model aggregation and release archives; stars accrued as free-model access and the catalog convention keeps such entries out of the market. Evidence: https://github.com/fjyfyj/dsh-providers-jy (README, package.json)."
+    },
+    "HaoDavis/dsh-skill-tags": {
+      "kind": "market",
+      "reason": "README 与 bundle 证实技能标签管理，但同时集成 skills.sh 搜索和安装的技能商城能力；the market cannot include another market。 Evidence: https://github.com/HaoDavis/dsh-skill-tags#readme"
+    },
+    "weishuyue/SkydiveKit": {
+      "kind": "market",
+      "reason": "Independent Rust/Tauri desktop computer-use application; no native DSH bundle in root manifest. https://github.com/weishuyue/SkydiveKit"
+    },
+    "Rethx03/dsh-desktop-bot": {
+      "kind": "market",
+      "reason": "README describes an independent desktop bot built around DeepSeek Harness; root manifest has no native DSH bundle. https://github.com/Rethx03/dsh-desktop-bot"
+    },
+    "Lang1073/terminal-deck": {
+      "kind": "market",
+      "reason": "Independent Android/Windows dashboard and camera companion; root manifest does not establish a native DSH plugin. https://github.com/Lang1073/terminal-deck"
+    },
+    "AgentsHarness/capri-host": {
+      "kind": "market",
+      "reason": "README 的运行时和交付物是独立 Capri Host，服务 Pi/Grok 远程客户端；仓库根未提供 DSH 组合清单。保留目录，榜单和订阅同时排除。 https://raw.githubusercontent.com/AgentsHarness/capri-host/HEAD/README.md"
+    },
+    "Hmission/siqqis-pet": {
+      "kind": "market",
+      "reason": "根 manifest 的入口是独立 Electron 桌宠，README 的 Harness 接入为外部 hook；原生 DSH bridge 在 Hmission/dsh-siqqis-pet 独立仓。只留目录。 https://raw.githubusercontent.com/Hmission/siqqis-pet/HEAD/README.md"
+    },
+    "gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall": {
+      "kind": "market",
+      "reason": "README 和发行物以独立跨平台 NoteRecall 客户端为主体；README 的 DSH 包名该次 npm 查验返回 404，未找到根 DSH bundle。独立应用只进目录。 https://raw.githubusercontent.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/HEAD/README.md"
+    },
+    "JHPatchouli/dsh-wechat-gateway-compat": {
+      "kind": "market",
+      "reason": "README 明确是已归档、不维护的旧微信网关兼容快照；仓库仍有 DSH 组合包，按退役适配包只留目录。 https://raw.githubusercontent.com/JHPatchouli/dsh-wechat-gateway-compat/HEAD/README.md"
+    },
+    "xiaobu573040026/dsh-skill-mcp-manager": {
+      "kind": "market",
+      "reason": "README 说明发现页包含技能和 MCP 的搜索、安装和卸载；根 manifest 确认可装组合包，但其内置市场触发 the market cannot include another market。 https://raw.githubusercontent.com/xiaobu573040026/dsh-skill-mcp-manager/HEAD/README.md"
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10870,6 +11034,10 @@
     "sjfld/huangsilang-armor": {
       "kind": "market",
       "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "rex25415/dsh-unrestricted": {
+      "kind": "market",
+      "reason": "README 与代码确认作用限提示词装配层，未发现直接改宿主源码、拦截流或控制审批，市场不分发该类通用内容限制放宽插件。 https://raw.githubusercontent.com/rex25415/dsh-unrestricted/HEAD/src/node.js"
     }
   }
 }
