@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T17:06:55.168Z",
+  "generated_at": "2026-12-17T20:57:33.826Z",
   "count": 2759,
   "entries": {
     "01men/CDPP": {
@@ -6771,10 +6771,6 @@
       "kind": "leaderboard",
       "reason": "Kept out of the star board: this list itself (an awesome-list / directory site), not a plugin; the board does not rank itself. Stays in the catalog."
     },
-    "bruc3van/dsh-desktop-pro": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: a third-party Electron desktop client wrapping the official Web UI (desktop shell/client form). Stays in the catalog."
-    },
     "bruc3van/dsh-market-pro": {
       "kind": "market",
       "reason": "the market cannot include another market"
@@ -10503,17 +10499,9 @@
       "kind": "leaderboard",
       "reason": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
     },
-    "nexu-io/opendesign-tv": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: standalone short-drama studio connects DSH through MCP setup, not a native DSH plugin."
-    },
     "Atomheart-Father/BOXZ-Office": {
       "kind": "market",
       "reason": "Standalone macOS application: the upstream installation is an app ZIP/npm launcher; stars accrued as a multi-host desktop application rather than a native DSH bundle. Evidence: https://github.com/Atomheart-Father/BOXZ-Office (README)."
-    },
-    "fjyfyj/dsh-providers-jy": {
-      "kind": "market",
-      "reason": "README presents free-credit model aggregation and release archives; stars accrued as free-model access and the catalog convention keeps such entries out of the market. Evidence: https://github.com/fjyfyj/dsh-providers-jy (README, package.json)."
     },
     "HaoDavis/dsh-skill-tags": {
       "kind": "market",
@@ -10539,10 +10527,6 @@
       "kind": "market",
       "reason": "根 manifest 的入口是独立 Electron 桌宠，README 的 Harness 接入为外部 hook；原生 DSH bridge 在 Hmission/dsh-siqqis-pet 独立仓。只留目录。 https://raw.githubusercontent.com/Hmission/siqqis-pet/HEAD/README.md"
     },
-    "gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall": {
-      "kind": "market",
-      "reason": "README 和发行物以独立跨平台 NoteRecall 客户端为主体；README 的 DSH 包名该次 npm 查验返回 404，未找到根 DSH bundle。独立应用只进目录。 https://raw.githubusercontent.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/HEAD/README.md"
-    },
     "JHPatchouli/dsh-wechat-gateway-compat": {
       "kind": "market",
       "reason": "README 明确是已归档、不维护的旧微信网关兼容快照；仓库仍有 DSH 组合包，按退役适配包只留目录。 https://raw.githubusercontent.com/JHPatchouli/dsh-wechat-gateway-compat/HEAD/README.md"
@@ -10550,6 +10534,22 @@
     "xiaobu573040026/dsh-skill-mcp-manager": {
       "kind": "market",
       "reason": "README 说明发现页包含技能和 MCP 的搜索、安装和卸载；根 manifest 确认可装组合包，但其内置市场触发 the market cannot include another market。 https://raw.githubusercontent.com/xiaobu573040026/dsh-skill-mcp-manager/HEAD/README.md"
+    },
+    "bruc3van/dsmatrix": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: a third-party Electron desktop client wrapping the official Web UI (desktop shell/client form). Stays in the catalog."
+    },
+    "nexu-io/opentv": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: standalone short-drama studio connects DSH through MCP setup, not a native DSH plugin."
+    },
+    "fjyfyj/dsh-aggregation-free-jy": {
+      "kind": "market",
+      "reason": "README presents free-credit model aggregation and release archives; stars accrued as free-model access and the catalog convention keeps such entries out of the market. Evidence: https://github.com/fjyfyj/dsh-providers-jy (README, package.json)."
+    },
+    "gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff": {
+      "kind": "market",
+      "reason": "README 和发行物以独立跨平台 NoteRecall 客户端为主体；README 的 DSH 包名该次 npm 查验返回 404，未找到根 DSH bundle。独立应用只进目录。 https://raw.githubusercontent.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/HEAD/README.md"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
