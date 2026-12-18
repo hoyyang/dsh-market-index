@@ -1,62 +1,20 @@
 {
-  "generated_at": "2026-12-18T16:36:31.420Z",
-  "count": 8,
+  "generated_at": "2026-12-18T21:21:58.776Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "JERRY-hub26/dsh-claude-pet",
-      "previous": "other",
-      "current": "model",
-      "desc_now": "DeepSeek Harness 桌宠：Q版/青年版/成年版三种形象，会眨眼、举放大镜思考、握羽毛笔写字；推理强度可映射形象；设置页和气泡带 0–100 可调液体玻璃；最小化后留在桌面。",
-      "desc_prev": "Desktop pet for DeepSeek Harness: map each reasoning effort to a Claude form (Q版 chibi / 青年版 youth / 成年版 adult), full pose sets, stays on your desktop when minimised, two-item right-click menu — no model, no API key."
+      "full_name": "JinkaiLiu/dsh-autonomy",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness (DSH) plugin for switching between Chat and Agent in one session. Control when AI can read files, edit code, and run commands.",
+      "desc_prev": "Switch between Chat and Agent without leaving your DeepSeek Harness session."
     },
     {
-      "full_name": "q35888/dsh-english-gym-z",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "英语健身房 Z（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）— 零依赖跨平台英美双口音朗读（含 Windows 离线回退）、单词 FSRS 拼写与循序渐进学习、短语训练、口语伴随、今日文章与划词查义",
-      "desc_prev": "英语健身房 Z（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）— 英美双口音朗读、单词 FSRS 拼写与循序渐进学习、短语训练、口语伴随、今日文章与划词查义"
-    },
-    {
-      "full_name": "Casval-Law/dsh-git-branch-spec",
-      "previous": "web-ui",
-      "current": "agent",
-      "desc_now": null,
-      "desc_prev": null
-    },
-    {
-      "full_name": "wangzhongyang/dsh-plugin-ddz",
-      "previous": "tool",
-      "current": "agent",
-      "desc_now": "DeepSeek Harness 原生插件：让 AI 直接入座 Agent 斗地主，按轮次叫地主、加倍、出牌，支持观战",
-      "desc_prev": "DeepSeek Harness 插件：接入欢乐斗地主 MCP，浏览器 OAuth 授权后让 AI 入座打牌"
-    },
-    {
-      "full_name": "yeeeverly-byte/eve-antigravity-acp",
-      "previous": "other",
-      "current": "model",
-      "desc_now": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp 2.4.0 (agy 1.6.0, MCP preload gate, SWR quota) with offline MCP doctor",
-      "desc_prev": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp with a local MCP bridge self-test"
-    },
-    {
-      "full_name": "LukeYzb/dsh-search-switch-dyb",
-      "previous": "web-ui",
-      "current": "document",
-      "desc_now": "Switchable conversation UI tweaks for DeepSeek Harness: in-chat and cross-chat search (title/content scope, case, whole word, regex, recent searches), fuzzy @ candidates, draggable composer height, pinned plugin switches, and left-aligned decision buttons.",
-      "desc_prev": "Four switchable conversation UI tweaks for DeepSeek Harness: find in the current session, fuzzy @ candidates, drag the composer height, and left-aligned decision buttons."
-    },
-    {
-      "full_name": "suifeng3051/dsh-baidu-library",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "在 DeepSeek Harness 左侧栏直接管理百度网盘文档：Markdown 编辑与实时预览、Office 文件预览、上传、整理，一份面板全部完成。",
-      "desc_prev": "你的专属资料库，支持markdown文件编辑，并且同步到百度网盘"
-    },
-    {
-      "full_name": "xyzisme/dsh-attention-card",
-      "previous": "other",
-      "current": "notify",
-      "desc_now": "DeepSeek Harness 桌面审批提醒 | Review approvals and answer questions in a Windows always-on-top popup with sound alerts.",
-      "desc_prev": null
+      "full_name": "amossyc/dsh-deepseek-cost-meter",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DSH reply-footer cost meter with always-visible CNY estimate, USD-default display in 30 currencies, peak/off-peak pricing, 12-hour time and account balance.",
+      "desc_prev": "DSH reply-footer meter: peak/off-peak window, estimated CNY cost, daily-refreshed SGD conversion, 12-hour time, and current DeepSeek balance."
     }
   ]
 }

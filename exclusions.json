@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T17:05:19.771Z",
+  "generated_at": "2026-12-18T21:22:00.394Z",
   "count": 2787,
   "entries": {
     "01men/CDPP": {
@@ -6355,10 +6355,6 @@
       "kind": "excluded",
       "reason": "README 解释会拦截异常工具调用；src/engine.js 确认挂接宿主 llm/stream 并在结束前根据事件重新处理或阻止流，触发宿主完整性排除。 https://raw.githubusercontent.com/aniu66y-source/dsh-tool-call-guard/HEAD/src/engine.js"
     },
-    "lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation": {
-      "kind": "excluded",
-      "reason": "README 描述直接永久移除持久化历史及关联工作区记录，修改宿主持久化会话完整性；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation/HEAD/README.md"
-    },
     "NF000/dsh-delete-center": {
       "kind": "excluded",
       "reason": "README 明确直接移除会话的持久化世代，虽有人机确认也会改变宿主持久化历史；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/NF000/dsh-delete-center/HEAD/README.md"
@@ -6474,6 +6470,10 @@
     "zzl0244/dsh-model-fallback-mini": {
       "kind": "excluded",
       "reason": "Host-integrity axis 1: hooks llm/stream and rewrites the model stream to switch fallback routes inside the same turn."
+    },
+    "lengkuxiaomao/dsh-delete-record": {
+      "kind": "excluded",
+      "reason": "README 描述直接永久移除持久化历史及关联工作区记录，修改宿主持久化会话完整性；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation/HEAD/README.md"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
