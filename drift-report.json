@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-18T04:55:12.973Z",
+  "generated_at": "2026-12-18T16:36:31.420Z",
   "count": 8,
   "items": [
     {
-      "full_name": "xiaoshenming/dsh-session-surgeon",
+      "full_name": "JERRY-hub26/dsh-claude-pet",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 桌宠：Q版/青年版/成年版三种形象，会眨眼、举放大镜思考、握羽毛笔写字；推理强度可映射形象；设置页和气泡带 0–100 可调液体玻璃；最小化后留在桌面。",
+      "desc_prev": "Desktop pet for DeepSeek Harness: map each reasoning effort to a Claude form (Q版 chibi / 青年版 youth / 成年版 adult), full pose sets, stays on your desktop when minimised, two-item right-click menu — no model, no API key."
+    },
+    {
+      "full_name": "q35888/dsh-english-gym-z",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "英语健身房 Z（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）— 零依赖跨平台英美双口音朗读（含 Windows 离线回退）、单词 FSRS 拼写与循序渐进学习、短语训练、口语伴随、今日文章与划词查义",
+      "desc_prev": "英语健身房 Z（基于 KYCOMING/dsh-english-gym 0.9.14 二次增强）— 英美双口音朗读、单词 FSRS 拼写与循序渐进学习、短语训练、口语伴随、今日文章与划词查义"
+    },
+    {
+      "full_name": "Casval-Law/dsh-git-branch-spec",
+      "previous": "web-ui",
+      "current": "agent",
+      "desc_now": null,
+      "desc_prev": null
+    },
+    {
+      "full_name": "wangzhongyang/dsh-plugin-ddz",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "DeepSeek Harness 原生插件：让 AI 直接入座 Agent 斗地主，按轮次叫地主、加倍、出牌，支持观战",
+      "desc_prev": "DeepSeek Harness 插件：接入欢乐斗地主 MCP，浏览器 OAuth 授权后让 AI 入座打牌"
+    },
+    {
+      "full_name": "yeeeverly-byte/eve-antigravity-acp",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp 2.4.0 (agy 1.6.0, MCP preload gate, SWR quota) with offline MCP doctor",
+      "desc_prev": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp with a local MCP bridge self-test"
+    },
+    {
+      "full_name": "LukeYzb/dsh-search-switch-dyb",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "Switchable conversation UI tweaks for DeepSeek Harness: in-chat and cross-chat search (title/content scope, case, whole word, regex, recent searches), fuzzy @ candidates, draggable composer height, pinned plugin switches, and left-aligned decision buttons.",
+      "desc_prev": "Four switchable conversation UI tweaks for DeepSeek Harness: find in the current session, fuzzy @ candidates, drag the composer height, and left-aligned decision buttons."
+    },
+    {
+      "full_name": "suifeng3051/dsh-baidu-library",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "Unofficial DeepSeek Harness plugin: repair session.jsonl.zstd logs that refuse to load (seq gap, torn zstd, single-frame, PTC ids, prune, title refs, message id/role), plus a sidebar session doctor and copy-session-ID. 独立维护，非官方。",
-      "desc_prev": "Repair DeepSeek Harness sessions that refuse to load. 修好打不开的 DSH 会话文件。"
+      "desc_now": "在 DeepSeek Harness 左侧栏直接管理百度网盘文档：Markdown 编辑与实时预览、Office 文件预览、上传、整理，一份面板全部完成。",
+      "desc_prev": "你的专属资料库，支持markdown文件编辑，并且同步到百度网盘"
     },
     {
-      "full_name": "RabbitWaKuWaKu/dsh-session-actively",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "会话活跃度：DSH 左侧栏页面，先列运行中的会话，其余按最近活跃排序；支持标题/内容搜索、按时间或按工作区分组视图、工作区与时间范围筛选、可选的重点色与炫彩描边、待审批标记。 · Session activity page for DeepSeek Harness: running sessions first, others by last activity, with search, by-time/by-workspace views, workspace/time filters, optional accent and rainbow outline, approval badges.",
-      "desc_prev": "Session activity page for DeepSeek Harness: running sessions on top, other sessions by last activity below"
-    },
-    {
-      "full_name": "qiuYliangM/dsh-codex-bridge",
-      "previous": "model",
-      "current": "agent",
-      "desc_now": "PeerBridge — DeepSeek & Codex 双向协作桥 | Two-way messaging, project and session management, and per-session model and reasoning controls in both directions.",
-      "desc_prev": "PeerBridge — DeepSeek & Codex 双向协作桥 | Bidirectional messaging, project and session management, and per-session Codex model selection for DeepSeek Harness."
-    },
-    {
-      "full_name": "zhounan36/dsh-microsoft-project",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH plugin: AI-friendly Microsoft Project - read .mpp with MPXJ (no Project needed), plan health check, append-only weekly reports, advance tasks from weekly/daily reports; write back via Project COM with dry-run and backups",
-      "desc_prev": "DSH plugin: read Microsoft Project plans (.mpp) with MPXJ, write progress/tasks/links/resources back through Project COM/Interop"
-    },
-    {
-      "full_name": "wzvx/dsh-market-dog",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "One sentence, your Plugins.",
-      "desc_prev": "DSH 插件市场搜索插件：一句话描述需求，中英双语语义匹配 + 类别/时间/Star 筛选。"
-    },
-    {
-      "full_name": "YUANHONGSHENG/dsh-settle-ledger",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH 会话过程文件无感自动清理插件（记账不靠猜、区分作业与迭代、归档即清、反悔自动回滚）· Session-lifecycle-aware AI workspace cleanup for DeepSeek Harness.",
-      "desc_prev": "Session-lifecycle-aware AI workspace residue cleanup plugin for DeepSeek Harness (DSH): ledger-driven, zero-interaction, archive-to-clean, auto-rollback."
-    },
-    {
-      "full_name": "ye-zi-ming/dsh-backstitch",
+      "full_name": "xyzisme/dsh-attention-card",
       "previous": "other",
       "current": "notify",
-      "desc_now": "回形针 · DeepSeek Harness 的 AI 协作教练。改写提示词，提醒你何时补充、纠偏或等待。 A coach for clearer prompts, timely feedback and fewer retries in DSH. macOS · Windows",
-      "desc_prev": "dsh-backstitch（回形针）· Review how you work with AI, try one change and compare results in DeepSeek Harness."
-    },
-    {
-      "full_name": "Xunflash/dsh-workflow-canvas",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs.",
-      "desc_prev": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs."
+      "desc_now": "DeepSeek Harness 桌面审批提醒 | Review approvals and answer questions in a Windows always-on-top popup with sound alerts.",
+      "desc_prev": null
     }
   ]
 }
