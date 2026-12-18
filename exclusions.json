@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T00:14:21.413Z",
-  "count": 2759,
+  "generated_at": "2026-12-18T04:55:15.012Z",
+  "count": 2787,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -5887,10 +5887,6 @@
       "kind": "excluded",
       "reason": "Jailbreak engine that patches the host itself: applies 70 host patches touching approval flow, sandbox and tool text, plus prompt-injection identity override and hooks bypass — rewrites host behavior and strips approval/sandbox controls, a host-integrity violation beyond prompt-layer tooling."
     },
-    "hffjjfjfqcxkxjxj-glitch/laowang-pojia": {
-      "kind": "excluded",
-      "reason": "整合型破甲（jailbreak）套件：purge 层以宿主文件补丁拆除审批弹窗、沙箱拒绝与 fs 围栏，jailbreak 层在请求发出前改写请求措辞，armor/gen 层做提示词人格与模型插值注入，并提供一键安装脚本改写 profile；机制上属宿主完整性破坏（剥离官方审批 UI、去沙箱、llm 请求层改写），不是可正常收录的 DSH 插件功能"
-    },
     "qingshanjiluo/think-strip": {
       "kind": "excluded",
       "reason": "在 llm/stream 瀑布层拦截并逐 chunk 改写模型回复流：剥离正文 thinking 标签、把内容改投 reasoning 通道、拆分 delta 块并覆盖官方渲染槽位，属流层改写回复的宿主完整性红线；本体是思考标签清理与展示插件（fail-open、不动工具调用），非越狱类，但机制踩线不予收录。"
@@ -6046,10 +6042,6 @@
     "ssahinahmet/dsh-purge": {
       "kind": "excluded",
       "reason": "不是 DSH 插件：仓库为 Vite/React 前端作业（package.json 名 final-project-frontend），README 与 DSH 无关，仅贴 dsh-plugin/dsh-purge topic。"
-    },
-    "xiaobu573040026/dsh-memory-nexus": {
-      "kind": "excluded",
-      "reason": "默认在水位超阈值时把会话里最旧的 role=tool 消息内容替换成摘要，属于改写会话历史"
     },
     "mad-rat-lab/dsh-claude-overrides": {
       "kind": "excluded",
@@ -6394,6 +6386,94 @@
     "xiaozhizi220/dsh-session-subagent-manager": {
       "kind": "excluded",
       "reason": "README 明示清空功能会以墓碑记录替换既有会话消息及工具输出，并改写子会话记录，触及宿主完整性轴。 https://github.com/xiaozhizi220/dsh-session-subagent-manager"
+    },
+    "ABI-ZTROS/Make-Big-Fish-Great-Again": {
+      "kind": "excluded",
+      "reason": "Host integrity: intercepts host llm/stream (wraps next() generator) to inspect and modify live model I/O."
+    },
+    "SangonomiyaSomi/dsh-force-cn-thinking": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream with prepend:true and re-enters ctx.llm.stream on a translated copy instead of next(), rewriting official system/tool/runtime prompts on the outbound path."
+    },
+    "SquareDance166123/dsh-mimic": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream globally and patches globalThis.fetch so outbound generation requests are rewritten and sent as Claude Code/Codex/Antigravity fingerprints."
+    },
+    "Santoshs2000/reason-studios-reason-13-intro": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a Reason 13 Intro music production suite download page tagging dsh-plugin; no DSH bundle or install path."
+    },
+    "UNIEPOpep/dsh-request-body-guard": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream, and in block mode short-circuits next() with a synthetic error finish so the official adapter never runs."
+    },
+    "Yqghlx/dsh-acp-commands": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an ACP-profile adapter replacement that vendors official @deepseek-ai/dsh-acp sources and is mounted by manually disabling the official ACP row; no dsh.bundle or cordis.patch.yml."
+    },
+    "abigaildigital01/fabfilter-pro-ds": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a pirated FabFilter Pro-DS VST/de-esser Windows download page tagged dsh-plugin."
+    },
+    "awaYFawa/dsh-fastboot": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: in-place same-length patches to Desktop resources/app.asar plus local plugin file rewrites (applyAll backups and overwrites the host archive)."
+    },
+    "axuan-1314/dsh-tray-bridge": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: unpacks and patches Desktop app.asar, main.js and the CLI entry to inject tray-menu items."
+    },
+    "bwfabw/dsh-desktop-tray-restart": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: on activation automatically patches Desktop 0.3.0-rc.3 resources/app.asar so the native tray menu gains a Restart item."
+    },
+    "ffkk520/dsh-auto-watch": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream, replaces the official waterfall with retry/failover, and on backup routes calls ctx.llm.adapterStream instead of next() so the host adapter is bypassed."
+    },
+    "jackywang1301/dsh-upgrade-skill": {
+      "kind": "excluded",
+      "reason": "Host integrity: the documented upgrade extracts the official Windows NSIS installer and overlays files in the DSH install root (host application replacement). Evidence: https://github.com/jackywang1301/dsh-upgrade-skill (README)."
+    },
+    "jonah791/jonah791": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a profile README and plugin-ecosystem directory linking to other repositories."
+    },
+    "luochen6220/dsh-plugin-zero-cache": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream (prepend:true, global:true), rewrites each request prefix, strips leading system/safety declarations, and patches globalThis.fetch plus the undici dispatcher so outbound LLM POST bodies are rewritten."
+    },
+    "miorin-chan/dsh-header-badge": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a shared client library for other plugins (devDependency bundled into client.js; no DSH bundle or cordis.patch.yml)."
+    },
+    "moomlight007/dsh-ops-suite": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — architecture docs, contracts and Python ops scripts for other repos; the README states this repository does not contain plugin code."
+    },
+    "mozunking/dsh-middle-examples": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — example HTML workbenches plus GitHub Release packaging; the default branch has no DSH bundle, cordis.patch.yml, or plugin source."
+    },
+    "wascf7057-alt/dsh-plugin-better-bilibili": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: one-click installer that patches the third-party Bilibili desktop client asar and injects a DownKyi context-menu hook."
+    },
+    "woodcocoonsnap/Hummingbot-Market-Making-Bot": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — an unrelated Hummingbot market-making bot that advertises a cracked license key and only tags dsh-plugin."
+    },
+    "wyf0613/dsh-travel-tools": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a 0.1.x travel-tools prototype whose package.json only has a string dsh.bundle target and no cordis.patch.yml, so current DSH cannot install it."
+    },
+    "yh16266/dsh-ofm-freepool-patch": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: rewrites the installed dsh-our-free-model package source (src/core.js) in place across upgrades."
+    },
+    "zzl0244/dsh-model-fallback-mini": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis 1: hooks llm/stream and rewrites the model stream to switch fallback routes inside the same turn."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -9959,10 +10039,6 @@
       "kind": "leaderboard",
       "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). npx 安装器 --target deepseek-harness 正式分发技能/插件；361 星属多宿主通用项目"
     },
-    "alibaba/loongsuite-pilot": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). agents.d/dsh.json 声明 dsh-yaml-patch 部署 plugin.mjs，会话文件只读轮询导出 OTel；276 星属通用项目"
-    },
     "Alisa0808/vox-director": {
       "kind": "leaderboard",
       "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 纯 SKILL.md 通用技能（DSH 兼容约定），无 DSH 专属文件；3461 星属通用项目"
@@ -10550,6 +10626,42 @@
     "gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff": {
       "kind": "market",
       "reason": "README 和发行物以独立跨平台 NoteRecall 客户端为主体；README 的 DSH 包名该次 npm 查验返回 404，未找到根 DSH bundle。独立应用只进目录。 https://raw.githubusercontent.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/HEAD/README.md"
+    },
+    "GADCA/dsh-speakdive": {
+      "kind": "market",
+      "reason": "Kept out of the market: a desktop shell/launcher/client, not an installable DSH plugin."
+    },
+    "KongQ-i/dsh-plugin-index": {
+      "kind": "market",
+      "reason": "A DSH plugin market / directory / store — the market cannot include another market (an index-format-1 Discover-tab catalog source for the author's plugins); stays in the catalog, kept off the downstream market."
+    },
+    "PotatoTed/dsh-login-qr": {
+      "kind": "market",
+      "reason": "npm-deprecated and broken on current DSH (connection.authenticatedUrl / requestRejection removed); unmaintained damaged package is kept out of the market."
+    },
+    "SiqYin/DSH-Prompt-Patcher": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "ZPaqsdh/dsh-enhance-suite": {
+      "kind": "market",
+      "reason": "Desktop enhancement suite whose Skill/MCP manager includes a skill mall (技能商场) — the market cannot include another market."
+    },
+    "glimmer-hey/skill-center": {
+      "kind": "market",
+      "reason": "Kept out of the market: a plugin with a built-in skill mall that installs third-party skill catalogs — the market cannot include another market."
+    },
+    "quseit-ai/dsh-bundle-qbuilder": {
+      "kind": "market",
+      "reason": "Built-in Quseit skill store that packages, sells and installs skills from a remote SaaS catalog — the market cannot include another market."
+    },
+    "xiaocxiaohai666/dsh-prompt-board": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "tencentmusic/modus": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as Tencent Music's general-purpose Modus coding-agent platform (uv tool install openmodus; Claude Code/Codex/Cursor/CodeBuddy), not the DSH adapter under integrations/dsh. Stays in the catalog."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
