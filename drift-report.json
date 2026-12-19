@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T17:04:38.198Z",
+  "generated_at": "2026-12-19T20:25:39.058Z",
   "count": 2,
   "items": [
     {
-      "full_name": "2768651338/dsh-effort-slider",
-      "previous": "model",
-      "current": "vision",
-      "desc_now": "可配置的 DSH 推理强度控制插件 / Configurable DeepSeek Harness reasoning-effort control with Fire, Matrix, Ripple, Native styles, wire-dialect provisioning, and third-party model support.",
-      "desc_prev": "仿 Claude Code 推理等级滑块 支持第三方模型 DSH 插件"
+      "full_name": "Ann5t/dsh-bili-recap",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 的 B 站插件。将视频整理成可搜索的图文笔记，支持时间戳回看、画面引用与追问、离线阅读。",
+      "desc_prev": "DSH plugin: Bilibili link -> subtitles / DeepSeek ASR -> demand-driven frames -> timestamped Markdown and single-file HTML recap."
     },
     {
-      "full_name": "kenaut/dsh-easybf",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "为 DeepSeek Harness Web 界面提供 iOS 26 液态玻璃风格主题",
-      "desc_prev": null
+      "full_name": "MacilyDots/dsh-wangchao",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness 跨会话观察与治理插件（御书房）：独立 Windows WPF 窗口、继承管道通信、授权投影与 Fail-Closed",
+      "desc_prev": "把散落在几十个 AI 对话里的上下文、项目和决定收拢到一个工作台。每条结论都能追到出处，计划采纳和执行授权分开，默认只读、默认不花钱。DeepSeek Harness 插件，界面叫「御书房」。"
     }
   ]
 }
