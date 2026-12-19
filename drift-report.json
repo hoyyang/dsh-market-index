@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:21:58.776Z",
-  "count": 2,
+  "generated_at": "2026-12-19T00:22:59.734Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "JinkaiLiu/dsh-autonomy",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness (DSH) plugin for switching between Chat and Agent in one session. Control when AI can read files, edit code, and run commands.",
-      "desc_prev": "Switch between Chat and Agent without leaving your DeepSeek Harness session."
-    },
-    {
-      "full_name": "amossyc/dsh-deepseek-cost-meter",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "DSH reply-footer cost meter with always-visible CNY estimate, USD-default display in 30 currencies, peak/off-peak pricing, 12-hour time and account balance.",
-      "desc_prev": "DSH reply-footer meter: peak/off-peak window, estimated CNY cost, daily-refreshed SGD conversion, 12-hour time, and current DeepSeek balance."
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+      "desc_prev": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap."
     }
   ]
 }
