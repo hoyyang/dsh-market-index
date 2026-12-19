@@ -1,62 +1,20 @@
 {
-  "generated_at": "2026-12-19T16:09:01.521Z",
-  "count": 8,
+  "generated_at": "2026-12-19T17:04:38.198Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "full_name": "2768651338/dsh-effort-slider",
       "previous": "model",
-      "current": "memory",
-      "desc_now": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-      "desc_prev": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop."
+      "current": "vision",
+      "desc_now": "可配置的 DSH 推理强度控制插件 / Configurable DeepSeek Harness reasoning-effort control with Fire, Matrix, Ripple, Native styles, wire-dialect provisioning, and third-party model support.",
+      "desc_prev": "仿 Claude Code 推理等级滑块 支持第三方模型 DSH 插件"
     },
     {
-      "full_name": "better-er/dsh-pause",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "「DSH·暂停」：agent 完成一轮工具交互、正要发出下一次模型请求之前暂停，保持 composer 输入框可用，人类以回车/发送放行并可携带补充文字；此暂停不打断任何在途 API 调用，模型上下文始终完整、无感知。纯插件自包含，不改 DSH 源码。",
-      "desc_prev": "「DSH·暂停」：agent 完成一轮工具交互、正要发出下一次模型请求之前暂停，保持输入框可用，人类按回车放行并可携带补充文字；不打断任何在途 API 调用。"
-    },
-    {
-      "full_name": "xiaobaijiadepugongyingpai-coder/dsh-crew-x",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "Fan out read/write coding, parallel audits & multi-turn debugging from Claude Code/Codex/Antigravity/Grok to DSH.",
-      "desc_prev": "Production-grade DeepSeek Harness (DSH) worker orchestrator: persistent sessions, stall & approval resilience guards, 5 orthogonal primitives, zero-polling watcher, per-task permissions, Windows worktree isolation, and indexed report offload"
-    },
-    {
-      "full_name": "ZZR-rui-997/dsh-project-dept",
+      "full_name": "kenaut/dsh-easybf",
       "previous": "other",
-      "current": "agent",
-      "desc_now": "A project-dept skill plus the bundle that registers it: opening gate, three-layer acceptance with an independent blind reviewer, baseline self-audit, delivery ledger.",
-      "desc_prev": "A project-dept skill plus the bundle that registers it: opening gate, three-layer acceptance with an independent blind reviewer, baseline self-audit, delivery ledger."
-    },
-    {
-      "full_name": "better-er/dsh-remote-file-system",
-      "previous": "tool",
       "current": "web-ui",
-      "desc_now": "「DSH·远程文件系统」：提供模型可见的远程文件工具 read_remote、write_remote、edit_remote，经 ssh 读写远程主机文件；并在 Web 右侧栏以 remote tab 预览远程文本，补上内置查看器只认本地文件的缺口。write_remote 只允许新建，绝无覆写分支；文件后端 RemoteFileSystem 不继承 FileSystem，仅借用 @deepseek-ai/dsh-fs 的类型词表与 FsError。标准可安装的 dsh host 与 client 插件。",
-      "desc_prev": "「DSH·远程文件系统」：给模型提供 read_remote、write_remote、edit_remote 三个工具，经 ssh 读写远程主机文件；write_remote 只允许新建。"
-    },
-    {
-      "full_name": "idealclover/dsh-session-title-studio",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "会话标题工坊 · 支持 DeepSeek Harness 0.3 / 0.2。批量整理旧对话，话题变化时自动更新标题，默认保留手动命名。Retitle chats in bulk and refresh titles as topics change. Custom prompts, emoji and a separate title model.",
+      "desc_now": "为 DeepSeek Harness Web 界面提供 iOS 26 液态玻璃风格主题",
       "desc_prev": null
-    },
-    {
-      "full_name": "iridyne/replica",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "Outbound fact gate for coding agents (dropped metrics, broken URLs, private terms, placeholders) with optional personal voice calibration. Zero-dependency Python stdlib.",
-      "desc_prev": "Zero-dependency personal voice library compiler, BYOK LLM voice runner (OpenAI/DeepSeek/Anthropic/Ollama), and deterministic anti-AI-slop outbound gate."
-    },
-    {
-      "full_name": "wujiwuxing/dsh-plugin-font-studio",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "Typography studio for DeepSeek Harness Web UI (Settings → Font Studio): body/code/terminal font families and sizes, five text-colour roles for light and dark, and Monet-style colours sampled from the current wallpaper. 作者：无纪",
-      "desc_prev": "DSH (DeepSeek Harness) Web GUI plugin: Font Studio"
     }
   ]
 }
