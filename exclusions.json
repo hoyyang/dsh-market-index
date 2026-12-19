@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T00:23:01.413Z",
-  "count": 2787,
+  "generated_at": "2026-12-19T05:50:39.342Z",
+  "count": 2835,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6475,6 +6475,182 @@
       "kind": "excluded",
       "reason": "README 描述直接永久移除持久化历史及关联工作区记录，修改宿主持久化会话完整性；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation/HEAD/README.md"
     },
+    "sanqian-dev/dsh-codex-workflow": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone Agent Skill for Codex planning and review; the DSH plugin has been retired."
+    },
+    "lili-luo/dsh-plugin-bundle": {
+      "kind": "excluded",
+      "reason": "The Antigravity ACP plugin enables automatic patching of third-party agy binaries for older CLI versions using the included context-unlock patcher."
+    },
+    "LMQ00/superagent-lite": {
+      "kind": "excluded",
+      "reason": "Patches installed DSH subagent and chat runtime source files during plugin startup."
+    },
+    "iswfa/dsh-session-account-router": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream and replaces the request stream with a session-bound account stream."
+    },
+    "happyJ2024/deepseek-plugin-desensitization": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream, rewrites outgoing model request messages, and redispatches the modified request."
+    },
+    "kyonjova/dsh-guards": {
+      "kind": "excluded",
+      "reason": "Intercepts and truncates model streams and changes follow-up request content through llm/stream hooks."
+    },
+    "ftjvts89t4-sys/dsh-vesper-skills": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone library of agent skills and reference data."
+    },
+    "haoxuan662/dsh-session-migrate": {
+      "kind": "excluded",
+      "reason": "Rewrites DSH session logs and workspace registry to move sessions between workspaces."
+    },
+    "AI4Alpha/ai2e": {
+      "kind": "excluded",
+      "reason": "Rewrites outgoing model request text through an llm/stream hook and redispatches modified requests."
+    },
+    "cheklov-spec/hybrid-vault": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream and can block model requests when checking credential contents."
+    },
+    "joker-ryan/deepseek-harness-watchdogtimeout": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream and replaces timed-out streams with a synthetic error response."
+    },
+    "Lewis973/dsh-ux-boost": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream and can replace model output and tool calls with generated alternatives."
+    },
+    "ftjvts89t4-sys/dsh-vesper": {
+      "kind": "excluded",
+      "reason": "Changes host approval policy in memory to override the never-approve rejection path."
+    },
+    "metal-huang/dsh-plugin-toolchain": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone development and testing toolchain for plugin authors."
+    },
+    "PerryLink/testatum": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone supply-chain inspection CLI."
+    },
+    "PerryLink/harness-reliability-bench": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a workflow reliability benchmark and scorer."
+    },
+    "PerryLink/dsh-arb": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an agent reliability benchmark and scorer."
+    },
+    "PerryLink/dsh-advisory-feed": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a plugin advisory feed and query CLI."
+    },
+    "PerryLink/dsh-ir": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an incident response and evidence collection toolkit."
+    },
+    "PerryLink/dsh-market": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a static index of DSH plugins."
+    },
+    "PerryLink/dsh-hcb-runtime-matrix": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a runtime compatibility matrix and test data."
+    },
+    "PerryLink/harness-audit-evidence": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an audit evidence schema and command-line compiler."
+    },
+    "PerryLink/harness-safety-bench": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a permission and sandbox behavior benchmark."
+    },
+    "PerryLink/dsh-enterprise-reference": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an enterprise reference architecture and checklist."
+    },
+    "PerryLink/dsh-research-bench": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a collection of research evaluation datasets."
+    },
+    "PerryLink/dsh-standards": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: plugin standards and conformance checking tools."
+    },
+    "PerryLink/dsh-plugin-devtools": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a collection of plugin development CLIs."
+    },
+    "PerryLink/plugin-evidence-exchange": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a repository of verifiable plugin evidence records."
+    },
+    "PerryLink/dsh-test-kit": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone plugin test CLI."
+    },
+    "PerryLink/dsh-next-suite": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a collection of agent ecosystem command-line tools."
+    },
+    "PerryLink/dsh-ee-audit-evidence": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an audit evidence schema and command-line exporter."
+    },
+    "PerryLink/dsh-ecosystem-archive": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an archive of plugin ecosystem statistics and timelines."
+    },
+    "PerryLink/dsh-check-action": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a GitHub Action for plugin conformance checks."
+    },
+    "PerryLink/dsh-customs-mcp": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone customs ledger MCP server."
+    },
+    "PerryLink/dsh-rep-mcp": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone research records MCP server."
+    },
+    "PerryLink/dsh-psb": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a permission and safety benchmark and scorer."
+    },
+    "SangonomiyaSomi/dsh-cot-cn-constraint": {
+      "kind": "excluded",
+      "reason": "Rewrites the host app.asar and installed plugin files to replace prompt text."
+    },
+    "Nergous/dsh-redact-plugin": {
+      "kind": "excluded",
+      "reason": "Intercepts llm/stream and dispatches a rewritten request to mask sensitive content."
+    },
+    "PerryLink/dsh-plugins": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: an index of separately distributed DSH plugins."
+    },
+    "xjx2003/dsh-conversation-workbench": {
+      "kind": "excluded",
+      "reason": "Rewrites stored session JSONL and compressed conversation history when moving conversations between workspaces."
+    },
+    "PerryLink/dsh-hcb": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: compatibility matrix data, validation and gate CLI for plugin authors."
+    },
+    "PerryLink/PerryLink.github.io": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a static index of a plugin family."
+    },
+    "posttab/posttab-mcp": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a social-media publishing MCP server and browser extension."
+    },
+    "Rayhuang648/dsh-computer-fast": {
+      "kind": "excluded",
+      "reason": "Not an installable DSH plugin: the repository currently contains only a short README."
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -6886,10 +7062,6 @@
     "changan0617/dsh-plugin-market": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "Chen-YiY/dsh-app": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "cheng249hx/dsh-one-click-launcher": {
       "kind": "market",
@@ -10662,6 +10834,26 @@
     "tencentmusic/modus": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as Tencent Music's general-purpose Modus coding-agent platform (uv tool install openmodus; Claude Code/Codex/Cursor/CodeBuddy), not the DSH adapter under integrations/dsh. Stays in the catalog."
+    },
+    "lfengfeng87-source/dsh-plugin-library": {
+      "kind": "market",
+      "reason": "The market cannot include another market: plugin library aggregates external indexes and provides search and installation commands."
+    },
+    "late-in-autumn/dsh-portable": {
+      "kind": "market",
+      "reason": "A portable DSH host distribution and installer that generates launchers for configured profiles."
+    },
+    "cctbcai2025-cloud/dsh-upgrade-sentinel": {
+      "kind": "market",
+      "reason": "Automatically installs the market-excluded free-model package by default during compatibility maintenance."
+    },
+    "PerryLink/famling": {
+      "kind": "market",
+      "reason": "Standalone desktop pet application; the DSH plugin is distributed separately."
+    },
+    "Singingmen/dsh-sidenote-paste": {
+      "kind": "market",
+      "reason": "Deprecated and no longer maintained; the upstream README directs users to the official replacement."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
