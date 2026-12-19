@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T05:50:39.342Z",
+  "generated_at": "2026-12-19T16:09:03.231Z",
   "count": 2835,
   "entries": {
     "01men/CDPP": {
@@ -4318,10 +4318,6 @@
     "superdesigndev/superdesign-skill": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a design skill for Claude Code/Cursor and 70+ other agents."
-    },
-    "superdesigndev/treg": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a generic agent-tool registry/proxy ('OpenRouter for tools')."
     },
     "SuperJJ007/papermachine": {
       "kind": "excluded",
@@ -10834,6 +10830,10 @@
     "tencentmusic/modus": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as Tencent Music's general-purpose Modus coding-agent platform (uv tool install openmodus; Claude Code/Codex/Cursor/CodeBuddy), not the DSH adapter under integrations/dsh. Stays in the catalog."
+    },
+    "superdesigndev/treg": {
+      "kind": "leaderboard",
+      "reason": "Stars reflect the general-purpose Treg tool registry and proxy. Its installable treg-dsh bundle stays in the catalog and market."
     },
     "lfengfeng87-source/dsh-plugin-library": {
       "kind": "market",
