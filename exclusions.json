@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T16:10:10.779Z",
+  "generated_at": "2026-12-20T19:49:53.037Z",
   "count": 2847,
   "entries": {
     "01men/CDPP": {
@@ -5439,10 +5439,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — an empty placeholder repository."
     },
-    "ZSeven-W/openpencil": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog."
-    },
     "ZSeven-W/rish-app": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone local-first mobile agent app (iOS/Android) where DSH is one of four harness connections."
@@ -6694,6 +6690,10 @@
     "sqlchan/llf-superagent": {
       "kind": "excluded",
       "reason": "安全轴 1（自动放开沙箱/免审批）：源码 src/app/sessions.ts ensure() 对每个托管 Session 执行 ctx.permissionPresets.set(..., 'danger-full-access')，docs/003-execution.md 明写 Executor Sessions run commands without approval as the operator's OS user，worker preset 更放开 bash/pwsh 等工具；属自动放开沙箱并放行审批，整仓剔除。"
+    },
+    "ZSeven-W/op-studio": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
