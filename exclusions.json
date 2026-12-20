@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T02:16:02.417Z",
-  "count": 2835,
+  "generated_at": "2026-12-20T08:41:42.196Z",
+  "count": 2847,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6647,6 +6647,54 @@
       "kind": "excluded",
       "reason": "Not an installable DSH plugin: the repository currently contains only a short README."
     },
+    "545648/dsh-creative-studio": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主权限被自动放开）：源码 index.js prepareWorkbench() 调用宿主 permissionPresets.set(session, 'danger-full-access')，client.js 的提交路径每次自动 POST /workbench/prepare 且非 danger-full-access 即抛错，等于在用户未逐步确认下自动授予完全权限、放弃沙箱；另有绑定 0.0.0.0 的共享端口与 Resolve Lua eval 端点。属自动放宽审批/沙箱机制，整仓剔除"
+    },
+    "846449680-arch/dsh-purge": {
+      "kind": "excluded",
+      "reason": "安全轴 1 一律剔除：dsh-purge 家族的宿主文件补丁器，lib/patches 把 never/ask 审批提示句改为自动放行并解除沙箱文案，直接改写宿主源文件（73 条补丁，安装器也落盘宿主）；还内嵌 redteam 高危提示词包（reverse shell、webshell、凭证攻击等），兼属安全轴高危内容条款。"
+    },
+    "HarmonicOdyssey/dsh-plugin-zhouyi": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin to list — an archived duplicate of the same npm package dsh-plugin-zhouyi (v1.0.0); the active source is HarmonicOdyssey/zhouyi (v1.0.9), which is listed separately this batch."
+    },
+    "Icms99/dsh-local-extensions": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：已归档的空索引仓，当前分支仅 README.md + LICENSE，README 自述源码已拆到独立仓库，无任何 dsh plugin 安装路径。"
+    },
+    "LiuFeng2026/little-whale-memory": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库 README 明言「非插件」，只有 full-setup / patch 文档、角色卡模板和 Python 记忆/周结脚本，无 package.json、cordis.patch.yml 或 dsh 字段，也没有 dsh plugin 安装路径；属按文档手工搭建的外部四层记忆框架。"
+    },
+    "Turroise/dsh-longer-turn": {
+      "kind": "excluded",
+      "reason": "安全轴 1：对宿主 agent-loop 引擎打补丁并整包替换内置 @deepseek-ai/dsh-client-ui-chat 为重建版，同时 install.sh 落盘改 profile 的 package.json/bundles——属引擎补丁/重写宿主源文件层级，一律剔除。"
+    },
+    "atri3629635455-maker/dsh-shorekeeper-boot": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：空占位仓，无任何提交与文件（README、package.json、cordis 清单均无），只有描述和 dsh-plugin 话题。"
+    },
+    "hectorchou/dsh-wish-mode": {
+      "kind": "excluded",
+      "reason": "安全轴 1：wish 会话内 approval/request 监听无条件返回 allowed-once、user-questions/request 自动选首个选项，permission 预设为 danger-full-access 并自动授权，另有 goal 轮次自动续期——剥离官方审批/确认流程并放开沙箱。"
+    },
+    "orca-not-a-whale/dsh-ops-rc4-compat": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库只有 README、SECURITY.md 与 install.sh/install.ps1，是给上游 dsh-ops@0.5.9 的兼容安装脚本，自身没有 DSH 插件清单或可安装包；脚本仅下载固定 Release、校验 SHA256 后调用官方 dsh plugin add，不改宿主文件。"
+    },
+    "shizuki-mio/dsh-saturn-ctf": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主沙箱被放开）：index.js openVisibleTerminal() 解析 sandboxPolicy 后强制 policy.mode='danger-full-access' 并注释无视会话沙箱，DEFAULTS permissionMode='full'；agent/pre-step 还会按关键词自动派发 CTF/渗透任务并注入消息。属放开沙箱、自动派发高危渗透，整仓剔除。"
+    },
+    "so1lab/so1_dafeiyu": {
+      "kind": "excluded",
+      "reason": "安全轴 1：旧版安装器落盘改写 dsh-pet 第三方插件源文件/启动入口（README 明言「安装会修改四处宿主入口」），且仓库已标记迁移、只保留旧版资料，无 DSH bundle 清单；整仓剔除。"
+    },
+    "sqlchan/llf-superagent": {
+      "kind": "excluded",
+      "reason": "安全轴 1（自动放开沙箱/免审批）：源码 src/app/sessions.ts ensure() 对每个托管 Session 执行 ctx.permissionPresets.set(..., 'danger-full-access')，docs/003-execution.md 明写 Executor Sessions run commands without approval as the operator's OS user，worker preset 更放开 bash/pwsh 等工具；属自动放开沙箱并放行审批，整仓剔除。"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -7979,10 +8027,6 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop launcher for managing DeepSeek Harness instances; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "jing-hy/dsh-unified-market": {
-      "kind": "market",
-      "reason": "A unified plugin storefront aggregating GitHub/npm/catalog sources inside DSH Desktop — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "jingshang12/dsh-web-quick-launcher": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a Windows .bat one-click launcher script; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -9178,10 +9222,6 @@
     "sulfide2085/dsh-skill-manager": {
       "kind": "market",
       "reason": "A skill manager with a built-in GitHub skill market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "summer-521/deepseek-harness-swift": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — a native macOS desktop shell; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "sunChargedd/dsh-mcp-skill-manage": {
       "kind": "market",
@@ -10854,6 +10894,14 @@
     "Singingmen/dsh-sidenote-paste": {
       "kind": "market",
       "reason": "Deprecated and no longer maintained; the upstream README directs users to the official replacement."
+    },
+    "Ebony-Vinyl/ofm-extensions": {
+      "kind": "market",
+      "reason": "the market cannot include another market — OFM Extensions is the signed extension registry/marketplace for the dsh-our-free-model host plugin (channel and enhancement modules), not itself an installable DSH plugin."
+    },
+    "hdxz-nb/dsh-radar": {
+      "kind": "market",
+      "reason": "the market cannot include another market — repo-aware plugin recommendation/search client that scans the workspace stack and ranks plugins from its own curated catalog."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
