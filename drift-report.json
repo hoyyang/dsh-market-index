@@ -1,34 +1,69 @@
 {
-  "generated_at": "2026-12-21T08:54:57.748Z",
-  "count": 4,
+  "generated_at": "2026-12-21T19:06:07.202Z",
+  "count": 9,
   "items": [
     {
-      "full_name": "xin96536129-art/dsh-media-video-downloader-pro",
-      "previous": "conversation",
-      "current": "resource",
-      "desc_now": "视频下载器pro：在 DSH 里选画质下载 B站、抖音和小红书视频，挑选图集原图和封面，或把 B站课程存成 MP3。看教程时，还能让 AI 对照带时间戳的画面，一步步讲清操作。 / Video Downloader Pro: Download Bilibili, Douyin and Xiaohongshu videos at your chosen quality, pick individual photos and covers, or save a Bilibili lecture as an MP3. Ask AI in DSH to walk you through a tutorial using timestamped frames.",
-      "desc_prev": "视频下载器pro / Video Downloader Pro · DeepSeek Harness (DSH) 视频下载与 AI 视频理解插件。支持 B站视频下载、抖音和小红书视频解析、图集下载、音频提取、画质选择、封面保存和按时间段抽帧。Download videos, galleries and audio from Bilibili, Douyin, Xiaohongshu and other sites via yt-dlp. Explore timestamped frames in chat."
+      "full_name": "FukangZ/bilibili-subtitles",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "让 AI Agent 帮你搜索 B 站视频、浏览自建收藏夹、零开销下载已有字幕，并按需润色为带章节与原片跳转链接的简体中文 Markdown 全文（外语自动翻译）。支持 Pi、dsh 与通用 CLI + Skill。",
+      "desc_prev": "基于已有中文字幕，将哔哩哔哩（B 站）长视频整理成可通读的 Markdown 全文。支持 Pi、DeepSeek Harness 、CLI 和 Agent Skill。"
     },
     {
-      "full_name": "caticat/dsh-desk-pet",
+      "full_name": "ByteArbor/dsh-whale-isle-wallpaper",
       "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness 伙伴插件 · Animated companions with individual chats, personas, custom artwork and notifications.",
-      "desc_prev": "An original slime desktop pet for DeepSeek Harness that mirrors the selected Session's context usage and never blocks the UI."
+      "current": "coding",
+      "desc_now": "鲸屿壁纸：DeepSeek Harness 动态壁纸、界面样式与壁纸工作台插件。Wallpaper library, interface atelier & studio for DeepSeek Harness.",
+      "desc_prev": null
     },
     {
-      "full_name": "huanweide/dsh-prompt-forge",
-      "previous": "vision",
-      "current": "conversation",
-      "desc_now": "DSH 提示词锻炉 v0.4.2：忠于原话，真正术语化，增强不膨胀。术语与增强两档都参考 xAI 土豆姐（poteto）的 reframe skill；取消固定字数硬上限，按原话长度动态防膨胀——57 字符原话实测增强最长 167 字符，556 字符长原话正常保留全部要点，不拒绝不截断。",
-      "desc_prev": "提示词锻炉 v0.3.0：DSH 插件，两档都直接优化提示词，均参考 xAI 土豆姐（poteto）的 skills。术语档用 reframe 方法输出简洁准确的优化稿；狂想档在术语基础上追求同条件提速 10 倍、零未处理错误等大胆构想，并用红线、不变量、验证把构想钉成可执行强提示词。"
-    },
-    {
-      "full_name": "Starfie1d1272/career-compass",
-      "previous": "agent",
+      "full_name": "toolsetlink/dsh-hive-link",
+      "previous": "other",
       "current": "web-ui",
-      "desc_now": "Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).",
-      "desc_prev": "DSH Desktop plugin for career exploration, campus recruitment tracking, evidence-linked resume preview, and interview preparation."
+      "desc_now": "Hive Link · 蜂群 — DeepSeek Harness 多智能体（multi-agent）会话的 3D 蜂园：任务进度、工具调用、上下文与回放，覆盖会话页、右侧栏和蜂群总览。Install dsh-hive-link from npm.",
+      "desc_prev": "Hive Link · Watch DeepSeek Harness agents work in a 3D bee garden and replay recorded sessions. Install dsh-hive-link from npm."
+    },
+    {
+      "full_name": "BioAIEvolu/dsh-orca-hub",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "DS Bot ⇄ Orca multi-agent orchestration hub — DeepSeek Harness (DSH) plugin exposing Orca runs, tasks, workers, worktrees, terminals, browser & desktop automation via one dsh_orca_hub tool / DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化",
+      "desc_prev": "DS Bot hub plugin for Orca: coordinate Orca runs, tasks, workers and multi-agent work through DS Bot tools."
+    },
+    {
+      "full_name": "mpppp1169-svg/dsh-ai-voice-preset",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH plugin: inject prepared multi-step transcripts as real history — multi-segment reasoning, structured tool replay records, images and code blocks.",
+      "desc_prev": "DSH plugin: insert a prepared user/assistant transcript into the open session as real history; generate a draft from a character card."
+    },
+    {
+      "full_name": "bslab-cn/dsh-quota-gemini-bslab",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "Antigravity, Claude Code, Codex & Free Gemini Quota Hub for DSH & DSH Go (BSLab Suite): dual-ring 5h/weekly quota with time-pace baseline, manual reasoning-effort selector, LAN file transfer, free 600K Gemini Desktop/Web engine, /dsh-host ops & /md reader.",
+      "desc_prev": "Antigravity, Claude Code, Codex & Free Gemini Quota Hub for DeepSeek Harness (DSH) & DSH Go: dual-ring 5h/weekly quota & reset timer, smart reasoning-effort router, free 600K Gemini Desktop/Web engine, /dsh-host ops & /md reader."
+    },
+    {
+      "full_name": "btsd321/dsh-remote-explorer",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "远程开发启动器：把 dsh 装到远程主机并在本机浏览器中使用，凭据不离开本机",
+      "desc_prev": "Remote development launcher: install dsh on a remote host and use it from your local browser. LLM credentials never leave your machine."
+    },
+    {
+      "full_name": "schicker108/dsh-session-tree",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete",
+      "desc_prev": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with permanent delete"
+    },
+    {
+      "full_name": "CX7799SR/dsh-plugin-freemind",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 插件：把摘要、翻译、润色、改格式、出初稿这类机械活外包给 FreeMind 的免费模型链，主模型只做验收。注册 4 个工具，0 积分。",
+      "desc_prev": "FreeMind zero-cost delegate plugin for DeepSeek Harness: offload mechanical LLM tasks to a free-model fallback chain."
     }
   ]
 }
