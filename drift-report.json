@@ -1,13 +1,34 @@
 {
-  "generated_at": "2026-12-21T01:58:02.362Z",
-  "count": 1,
+  "generated_at": "2026-12-21T08:54:57.748Z",
+  "count": 4,
   "items": [
     {
+      "full_name": "xin96536129-art/dsh-media-video-downloader-pro",
+      "previous": "conversation",
+      "current": "resource",
+      "desc_now": "视频下载器pro：在 DSH 里选画质下载 B站、抖音和小红书视频，挑选图集原图和封面，或把 B站课程存成 MP3。看教程时，还能让 AI 对照带时间戳的画面，一步步讲清操作。 / Video Downloader Pro: Download Bilibili, Douyin and Xiaohongshu videos at your chosen quality, pick individual photos and covers, or save a Bilibili lecture as an MP3. Ask AI in DSH to walk you through a tutorial using timestamped frames.",
+      "desc_prev": "视频下载器pro / Video Downloader Pro · DeepSeek Harness (DSH) 视频下载与 AI 视频理解插件。支持 B站视频下载、抖音和小红书视频解析、图集下载、音频提取、画质选择、封面保存和按时间段抽帧。Download videos, galleries and audio from Bilibili, Douyin, Xiaohongshu and other sites via yt-dlp. Explore timestamped frames in chat."
+    },
+    {
+      "full_name": "caticat/dsh-desk-pet",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness 伙伴插件 · Animated companions with individual chats, personas, custom artwork and notifications.",
+      "desc_prev": "An original slime desktop pet for DeepSeek Harness that mirrors the selected Session's context usage and never blocks the UI."
+    },
+    {
       "full_name": "huanweide/dsh-prompt-forge",
-      "previous": "tool",
-      "current": "vision",
-      "desc_now": "提示词锻炉 v0.3.0：DSH 插件，两档都直接优化提示词，均参考 xAI 土豆姐（poteto）的 skills。术语档用 reframe 方法输出简洁准确的优化稿；狂想档在术语基础上追求同条件提速 10 倍、零未处理错误等大胆构想，并用红线、不变量、验证把构想钉成可执行强提示词。",
-      "desc_prev": "提示词锻炉 v0.2.0：DSH 插件只有术语 / 狂想两档；同一句原提示词三档真实对比图表、输出原文、tokens、耗时与系统提示词全部公开。"
+      "previous": "vision",
+      "current": "conversation",
+      "desc_now": "DSH 提示词锻炉 v0.4.2：忠于原话，真正术语化，增强不膨胀。术语与增强两档都参考 xAI 土豆姐（poteto）的 reframe skill；取消固定字数硬上限，按原话长度动态防膨胀——57 字符原话实测增强最长 167 字符，556 字符长原话正常保留全部要点，不拒绝不截断。",
+      "desc_prev": "提示词锻炉 v0.3.0：DSH 插件，两档都直接优化提示词，均参考 xAI 土豆姐（poteto）的 skills。术语档用 reframe 方法输出简洁准确的优化稿；狂想档在术语基础上追求同条件提速 10 倍、零未处理错误等大胆构想，并用红线、不变量、验证把构想钉成可执行强提示词。"
+    },
+    {
+      "full_name": "Starfie1d1272/career-compass",
+      "previous": "agent",
+      "current": "web-ui",
+      "desc_now": "Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).",
+      "desc_prev": "DSH Desktop plugin for career exploration, campus recruitment tracking, evidence-linked resume preview, and interview preparation."
     }
   ]
 }
