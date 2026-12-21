@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T19:49:51.009Z",
+  "generated_at": "2026-12-21T01:58:02.362Z",
   "count": 1,
   "items": [
     {
-      "full_name": "lanechenhku/dsh-claude-project-ui",
-      "previous": "web-ui",
-      "current": "memory",
-      "desc_now": "Claude Projects 做到的它都有，做不到的它也补上了：主对话协调多个子讨论串工作、一屏项目看板、按讨论串的 token 账单、回报自动变任务、闲置讨论串自动收尾、一个项目多个文件夹、项目文件中心、项目级自动记忆、会话归入移出、中英双语等。给 DeepSeek Harness 的项目界面，一个包装好，比A社原生的更好用。 Claude Projects for DeepSeek Harness — and more: the main chat coordinates multiple threads; board, per-thread tokens, reports become tasks, auto-resolve, files, memory. One package.",
-      "desc_prev": "Claude Projects 做到的它都有，做不到的它也补上了：一屏项目看板、按讨论串的 token 账单、回报自动变任务、闲置讨论串自动收尾、一个项目多个文件夹、中英双语。给 DeepSeek Harness 的项目界面，一个包装好，比A社原生的更好用。 Better-than-Claude-Projects UI for DeepSeek Harness: project board, per-thread token usage, auto-resolve, multi-folder projects. One install."
+      "full_name": "huanweide/dsh-prompt-forge",
+      "previous": "tool",
+      "current": "vision",
+      "desc_now": "提示词锻炉 v0.3.0：DSH 插件，两档都直接优化提示词，均参考 xAI 土豆姐（poteto）的 skills。术语档用 reframe 方法输出简洁准确的优化稿；狂想档在术语基础上追求同条件提速 10 倍、零未处理错误等大胆构想，并用红线、不变量、验证把构想钉成可执行强提示词。",
+      "desc_prev": "提示词锻炉 v0.2.0：DSH 插件只有术语 / 狂想两档；同一句原提示词三档真实对比图表、输出原文、tokens、耗时与系统提示词全部公开。"
     }
   ]
 }

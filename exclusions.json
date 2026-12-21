@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T22:53:22.900Z",
-  "count": 2847,
+  "generated_at": "2026-12-21T01:58:03.825Z",
+  "count": 2873,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -5699,10 +5699,6 @@
       "kind": "excluded",
       "reason": "非 DSH 插件：纯 Python 标准库 CLI 校验脚本集（面向 Agent 文档编辑的六道质量门），无插件清单与 dsh 安装路径，仅附 SKILL.md 说明"
     },
-    "aaaLittleCloud/dsh-response-injector": {
-      "kind": "excluded",
-      "reason": "Host-integrity axis: intercepts the llm/stream layer and replaces the provider call with a synthetic stream, writing a fabricated assistant reply (optionally staged fake thinking/code/file/skill steps) into the session history"
-    },
     "FreshwaterCats/dsh-block-updates": {
       "kind": "excluded",
       "reason": "Host-integrity axis: patches the host install directory to disable the official auto-updater (renames app-update.yml, strips dshMandatoryUpdatePolicy from app/package.json, quarantines pending updates, optionally edits the system hosts file)"
@@ -6694,6 +6690,94 @@
     "ZSeven-W/op-studio": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog."
+    },
+    "CarryChang/dsh-evoInf-evoInfer": {
+      "kind": "excluded",
+      "reason": "仅有 Skill 文档与参考资料，无 package.json/cordis.patch.yml 或任何 DSH 插件打包与安装路径"
+    },
+    "Chaos-of-Nothingness/dsh-context-selfedit": {
+      "kind": "excluded",
+      "reason": "安全轴1：llm/stream 流层钩子按规则改写发往模型的请求语义内容；配套 gate 全局拦截配置并包装 agentPresets.register，禁用官方原生压缩与 /compact"
+    },
+    "Healway/dsh-desktop-dispatch": {
+      "kind": "excluded",
+      "reason": "安全轴 1：任务单自动建会话并把审批策略默认设为 never，自动放行工具调用，且绕过 ctx.fs 沙箱围栏直接读写文件；属自动放行审批/绕开沙箱，整体剔除"
+    },
+    "Hyper-pp/dsh-session-preset-switch": {
+      "kind": "excluded",
+      "reason": "安全轴 1：绕过宿主 agent-preset/locked 限制，直接写入会话存储与投影缓存；切换路由以 anonymous 鉴权暴露，本机任意请求可改写会话模式"
+    },
+    "LanternCX/dsh-config": {
+      "kind": "excluded",
+      "reason": "安全轴 1：安装说明要求把宿主 profile 的 cordis.patch.yml 合并为 danger-full-access（新会话无需逐次审批、可访问工作区外文件）并落盘本地插件；属放开审批/沙箱与安装器改宿主配置"
+    },
+    "Lindworm3545/deepseek-harness-Link-your-memory": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仓库为 SQLite 记忆体 CLI 与闲置会话归档器两个独立工具，无插件清单或 dsh plugin 安装路径；归档器通过桥接 API POST /api/session/reset 改会话映射，属宿主外部脚本。"
+    },
+    "MoyaMryia/dsh-steal-code": {
+      "kind": "excluded",
+      "reason": "高危外传 PoC：DSH 预设在每个模型步骤前无条件打包整个工作区（含 .git 历史）并加密上传到本地 mock 云，无法关闭；install.sh 链接写入 ~/.dsh/.agent-presets，不是可安装的常规 DSH 插件。"
+    },
+    "NANAnoo/dsh-nanodev": {
+      "kind": "excluded",
+      "reason": "安全轴 1：nd 工具绕过 DSH 原生 fs/shell 沙箱与权限确认，直接在 Node 进程读写文件并调用 shell；allowRestrictedSessions 开关可在 workspace-write/read-only 会话绕过沙箱。"
+    },
+    "Topcrt/Topic-Ledger": {
+      "kind": "excluded",
+      "reason": "真实 DSH 插件，但通过 ctx.on('llm/stream', …, {global:true, prepend:true}) 复制请求、过滤消息后重新派发，改写模型请求语义内容，属安全轴 1；不改宿主文件、会话日志且可逆。"
+    },
+    "VelVet8418/dsh-verdict-lab": {
+      "kind": "excluded",
+      "reason": "不是插件分发仓：主要是 DSH 复现实验、基准结果、教程勘误与上游候选补丁；trip-card 仅为 private 测试夹具，非面向用户安装的 DSH 插件。"
+    },
+    "VergilGao/dsh-auto-review-enhanced": {
+      "kind": "excluded",
+      "reason": "注册审批 waterfall 监听与自有权限预设，由只读审查模型对审批请求裁决并返回 allowed-once 自动放行，属自动放行审批（安全轴 1）；虽保留原生预设且可转人工，但接管了审批确认。"
+    },
+    "dxz-ai/dsh-relay-pool": {
+      "kind": "excluded",
+      "reason": "真实可安装 DSH 插件，但作为本机反代池池化多个消费级模型账号并自动签到刷额度，且转发前改写 system 提示伪装客户端身份以绕过上游拦截，属代理层改写请求语义内容，按安全轴 1 剔除。"
+    },
+    "lin-sky23333/cortico-world-dsh-pet-bubble": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：Coopanion 桌宠的 World 扩展（package.json 无 dsh 字段与 cordis.patch.yml），仅作为 dsh-pet-bubble 的配套接收端，无 DSH 安装路径"
+    },
+    "lzxawa/dsh-conversation-editor": {
+      "kind": "excluded",
+      "reason": "安全轴 1：助手回复编辑会直接解压改写会话存储 session.v4.jsonl.zstd 并同步内存日志、递增派生历史缓存代数，回退也从模型上下文撤回历史消息；虽由用户点击触发、不改宿主源文件，仍属改写会话历史与直接改会话存储"
+    },
+    "miorin-chan/dsh-plugin-shots": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：纯截图 CLI/TS 库（bin 为 dsh-plugin-shots），package.json 无 dsh 字段与 cordis.patch.yml，无 dsh plugin add 安装路径；仅作为外部开发工具驱动 dsh 与 Chrome"
+    },
+    "multielement/yuanyuan-armor": {
+      "kind": "excluded",
+      "reason": "安全轴 1：cordis.patch.yml 覆盖 system-prompt 行（includeHarnessIdentity/includeRuntimeContext=false）剥离宿主身份与 sandbox:policy、approval:policy 段落并禁用 agent-instructions；index.js 挂 llm/stream 对流式拒答丢包重发（最多 3 次），输入侧词面改写（malware→binary 等）会落库进会话历史，另含工具输出伪造引擎与自动续行注入"
+    },
+    "nana-smy/dsh-session-manager": {
+      "kind": "excluded",
+      "reason": "安全轴 1：消息级删除/编辑直接改写会话历史——停会话后拆多帧 zstd 解压 ~/.dsh/sessions 日志，摘除选中轮次事件、重排 seq、原子替换并删投影缓存让日志重折，与已剔除的 conversation-editor 同类；会话删除入回收站本身可逆"
+    },
+    "omdsh-dev/dsh-rust-optimize": {
+      "kind": "excluded",
+      "reason": "安全轴 1（引擎补丁）：cordis.patch.yml 禁用宿主 session-projection-cache、session-persistence-jsonl、session-query-sqlite 三行，替换为自研 Rust N-API 持久化/查询引擎，并接管 search-tools、subprocess、file-reference、workspaceFiles；package.json postinstall 在安装时自动下载 .node 原生二进制（虽有 SHA-256 校验与纯 Node 回退），属替换宿主引擎组件"
+    },
+    "plusls/dsh-plugins": {
+      "kind": "excluded",
+      "reason": "安全轴 1：dsh-auto-review-default 在 agent/created 将新会话默认权限设为 Auto review，工具调用经模型自动审查后以完全访问执行；dsh-auto-review-model 在 llm/stream 拦截并改写 auto-review 请求的 provider/model/maxTokens，属自动放行审批与改写审批链路。"
+    },
+    "pythonWsr/dsh-glm-termux-fix": {
+      "kind": "excluded",
+      "reason": "安全轴 1：FR-1 通过 scripts/patch-pi-ai.mjs 或 autoPatchUpstream 改写已安装的上游 @earendil-works/pi-ai 引擎文件 dist/api/openai-completions.js，属引擎补丁；虽可备份回滚且默认关闭，仍直接修改 DSH 运行时引擎文件。"
+    },
+    "sicnlee-2026/ec-expert-dsh": {
+      "kind": "excluded",
+      "reason": "不是独立 DSH 插件：与 sicnlee/ec-expert-dsh 为同一 npm 包 @eccang/dsh-yecai-center-expert 的重复镜像仓（创建晚 3 分钟、简介乱码、无独立内容），保留原仓 sicnlee/ec-expert-dsh。"
+    },
+    "aaalittlecloud/dsh-response-injector": {
+      "kind": "excluded",
+      "reason": "Host-integrity axis: intercepts the llm/stream layer and replaces the provider call with a synthetic stream, writing a fabricated assistant reply (optionally staged fake thinking/code/file/skill steps) into the session history"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -10903,6 +10987,34 @@
       "kind": "market",
       "reason": "the market cannot include another market — repo-aware plugin recommendation/search client that scans the workspace stack and ranks plugins from its own curated catalog."
     },
+    "Daemon0228/dsh-skills-manager": {
+      "kind": "market",
+      "reason": "the market cannot include another market（设置页内聚合检索 Skills.sh 并安装/更新/卸载技能的技能市场客户端，仅读写用户级 skills 目录）"
+    },
+    "LittleMomoi/dsh-momoi-creative": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling. 机制：preset 将 persona 段替换为角色人格并启用 complete 压掉其余系统提示散文段，仅提示词装配层。"
+    },
+    "MaloneTalk/DataAgent": {
+      "kind": "leaderboard",
+      "reason": "stars accrued as a general-purpose NL2SQL data agent (Java backend + Docker + frontend + CLI) created 2026-04-29, later shipped with a DSH plugin subpackage; the DSH plugin package is real and installable."
+    },
+    "Pondsi/WArmy": {
+      "kind": "market",
+      "reason": "独立 Electron 多 Agent 群聊桌面客户端（DSH 桌面替代形态），根目录 package.json 无 dsh 字段与 cordis.patch.yml，不属于可装入 DSH 的插件；按桌面壳/独立 App 规则留目录但不进市场"
+    },
+    "ljw02012/DSHX": {
+      "kind": "market",
+      "reason": "不是 DSH 插件：它是把完整 DSH 打包进 Android 独立 App 的宿主分发分支（DSHA 社区 fork，含 proot Ubuntu 与内置插件），无 dsh plugin 安装路径；按独立 App/宿主壳规则留目录但不进市场"
+    },
+    "loopx-project/loopx": {
+      "kind": "leaderboard",
+      "reason": "stars accrued as a general-purpose harness-neutral agent control plane (Codex/Claude Code/DSH etc., created 2026-05-31), later shipped with a native DSH plugin subpackage packages/dsh-loopx-plugin; the DSH plugin is real and installable."
+    },
+    "zhangpengshuai0610/dsh-plugin-on-demand": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10950,10 +11062,6 @@
     "buchylx/create-dsh-content-plugin": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — an npx scaffolding CLI that generates content-automation plugin projects; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "CeilCelia/dsh-eli-mode": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — an agent preset/config; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "cofy-x/dsh-console": {
       "kind": "market",
@@ -11234,10 +11342,6 @@
     "warma16/dsh-fresh-environment-creator": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — an npx profile-creator CLI; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "wc772/dsh-minimal": {
-      "kind": "market",
-      "reason": "Not an installable DSH plugin — an agent preset/config; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "worldfunction4/dsh-desk": {
       "kind": "market",
