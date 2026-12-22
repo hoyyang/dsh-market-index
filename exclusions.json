@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T17:19:18.555Z",
+  "generated_at": "2026-12-22T21:40:19.632Z",
   "count": 2912,
   "entries": {
     "01men/CDPP": {
@@ -6571,10 +6571,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin: a repository of verifiable plugin evidence records."
     },
-    "PerryLink/dsh-test-kit": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin: a standalone plugin test CLI."
-    },
     "PerryLink/dsh-next-suite": {
       "kind": "excluded",
       "reason": "Not a DSH plugin: a collection of agent ecosystem command-line tools."
@@ -6922,6 +6918,10 @@
     "zcr1169/prompt-optimizer-dsh": {
       "kind": "excluded",
       "reason": "安全轴 1：挂 agent/pre-step 拦截用户消息，调独立模型改写后替换 decision.messages；改写后的 user/message 持久写入会话日志（原文仅在收件箱事件），默认开启且无预览确认，属改写请求语义内容与会话历史，故剔除。"
+    },
+    "PerryLink/dsh-test-harness": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin: a standalone plugin test CLI."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -10727,10 +10727,6 @@
       "kind": "leaderboard",
       "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 285 星通用 Stata-MCP，README 提供 uvx stata-mcp install -c dsh 的 Day-0 dsh 安装路径与专门指南"
     },
-    "shiker1996/wechat-editroom": {
-      "kind": "market",
-      "reason": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
-    },
     "shskyc/dsh-plugin-conversation-find": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: 真客户端插件（dsh plugin add 安装），但 repo 已 archived（2026-11-21）停更，仅留目录记录"
@@ -11170,6 +11166,10 @@
     "feiyuwsg/dsh-shiguang-catalog": {
       "kind": "market",
       "reason": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件"
+    },
+    "shiker1996/jianzi-editroom": {
+      "kind": "market",
+      "reason": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
