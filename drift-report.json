@@ -1,69 +1,13 @@
 {
-  "generated_at": "2026-12-21T19:06:07.202Z",
-  "count": 9,
+  "generated_at": "2026-12-22T01:17:41.808Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "FukangZ/bilibili-subtitles",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "让 AI Agent 帮你搜索 B 站视频、浏览自建收藏夹、零开销下载已有字幕，并按需润色为带章节与原片跳转链接的简体中文 Markdown 全文（外语自动翻译）。支持 Pi、dsh 与通用 CLI + Skill。",
-      "desc_prev": "基于已有中文字幕，将哔哩哔哩（B 站）长视频整理成可通读的 Markdown 全文。支持 Pi、DeepSeek Harness 、CLI 和 Agent Skill。"
-    },
-    {
-      "full_name": "ByteArbor/dsh-whale-isle-wallpaper",
-      "previous": "web-ui",
-      "current": "coding",
-      "desc_now": "鲸屿壁纸：DeepSeek Harness 动态壁纸、界面样式与壁纸工作台插件。Wallpaper library, interface atelier & studio for DeepSeek Harness.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "toolsetlink/dsh-hive-link",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Hive Link · 蜂群 — DeepSeek Harness 多智能体（multi-agent）会话的 3D 蜂园：任务进度、工具调用、上下文与回放，覆盖会话页、右侧栏和蜂群总览。Install dsh-hive-link from npm.",
-      "desc_prev": "Hive Link · Watch DeepSeek Harness agents work in a 3D bee garden and replay recorded sessions. Install dsh-hive-link from npm."
-    },
-    {
-      "full_name": "BioAIEvolu/dsh-orca-hub",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "DS Bot ⇄ Orca multi-agent orchestration hub — DeepSeek Harness (DSH) plugin exposing Orca runs, tasks, workers, worktrees, terminals, browser & desktop automation via one dsh_orca_hub tool / DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化",
-      "desc_prev": "DS Bot hub plugin for Orca: coordinate Orca runs, tasks, workers and multi-agent work through DS Bot tools."
-    },
-    {
-      "full_name": "mpppp1169-svg/dsh-ai-voice-preset",
-      "previous": "other",
+      "full_name": "efrem-labs/niro-releases",
+      "previous": "memory",
       "current": "tool",
-      "desc_now": "DSH plugin: inject prepared multi-step transcripts as real history — multi-segment reasoning, structured tool replay records, images and code blocks.",
-      "desc_prev": "DSH plugin: insert a prepared user/assistant transcript into the open session as real history; generate a draft from a character card."
-    },
-    {
-      "full_name": "bslab-cn/dsh-quota-gemini-bslab",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "Antigravity, Claude Code, Codex & Free Gemini Quota Hub for DSH & DSH Go (BSLab Suite): dual-ring 5h/weekly quota with time-pace baseline, manual reasoning-effort selector, LAN file transfer, free 600K Gemini Desktop/Web engine, /dsh-host ops & /md reader.",
-      "desc_prev": "Antigravity, Claude Code, Codex & Free Gemini Quota Hub for DeepSeek Harness (DSH) & DSH Go: dual-ring 5h/weekly quota & reset timer, smart reasoning-effort router, free 600K Gemini Desktop/Web engine, /dsh-host ops & /md reader."
-    },
-    {
-      "full_name": "btsd321/dsh-remote-explorer",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "远程开发启动器：把 dsh 装到远程主机并在本机浏览器中使用，凭据不离开本机",
-      "desc_prev": "Remote development launcher: install dsh on a remote host and use it from your local browser. LLM credentials never leave your machine."
-    },
-    {
-      "full_name": "schicker108/dsh-session-tree",
-      "previous": "web-ui",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete",
-      "desc_prev": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with permanent delete"
-    },
-    {
-      "full_name": "CX7799SR/dsh-plugin-freemind",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 插件：把摘要、翻译、润色、改格式、出初稿这类机械活外包给 FreeMind 的免费模型链，主模型只做验收。注册 4 个工具，0 积分。",
-      "desc_prev": "FreeMind zero-cost delegate plugin for DeepSeek Harness: offload mechanical LLM tasks to a free-model fallback chain."
+      "desc_now": "Meet nia, your personal AI assistant on iPhone. Pick up conversations and hand off tasks with NIRO Bridge for Mac (available), Windows and Linux (in testing).",
+      "desc_prev": "NIRO 0.4 — Your coding agents on iPhone. Universal Search, Project Memory and session continuation for Hermes, DeepSeek Harness, OpenCode, Qwen Code, Kimi Code and MiMo. Mac Bridge installers and docs."
     }
   ]
 }

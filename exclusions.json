@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T19:06:09.505Z",
-  "count": 2873,
+  "generated_at": "2026-12-22T01:17:43.400Z",
+  "count": 2912,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6567,10 +6567,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin: plugin standards and conformance checking tools."
     },
-    "PerryLink/dsh-plugin-devtools": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin: a collection of plugin development CLIs."
-    },
     "PerryLink/plugin-evidence-exchange": {
       "kind": "excluded",
       "reason": "Not a DSH plugin: a repository of verifiable plugin evidence records."
@@ -6778,6 +6774,154 @@
     "aaalittlecloud/dsh-response-injector": {
       "kind": "excluded",
       "reason": "Host-integrity axis: intercepts the llm/stream layer and replaces the provider call with a synthetic stream, writing a fabricated assistant reply (optionally staged fake thinking/code/file/skill steps) into the session history"
+    },
+    "miorin-chan/dsh-atlas-atlas": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-continuity": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-list": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-mobile": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-plugin": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-runtime": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-session": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-visual": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-voice": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "miorin-chan/dsh-atlas-workspace": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — superseded by the standalone miorin-chan/dsh-atlas-profile, dsh-atlas-dev and dsh-atlas-universe plugins."
+    },
+    "yuanmaster-long/bubble-isle": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a multi-model group-chat desktop / Android / Web app with no DSH plugin manifest or install path."
+    },
+    "gausszhou/dsh-scavenger": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone profile analysis and cleanup CLI (npm i -g @gausszhou/dsh-scavenger) with no dsh bundle."
+    },
+    "qidiai/dsh-contrib-topology": {
+      "kind": "excluded",
+      "reason": "Not an installable DSH plugin — an experimental WIP topology package with no dsh.bundle / cordis.patch.yml and no npm package."
+    },
+    "HKYukina/jiqi-star-pet-charts-dlc": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仅为桌宠插件的谱面内容 DLC，无 manifest 与 DSH 安装路径，README 明确说明不是插件安装包。"
+    },
+    "HeZaoCha-DSH/.github": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：组织 profile 与插件目录展示仓库，无插件清单与安装路径。"
+    },
+    "Kuner/dsh-pipeline": {
+      "kind": "excluded",
+      "reason": "Git 仓库为空（size 0、无 README、无任何文件），无 DSH 插件打包或安装路径"
+    },
+    "Myx00x/dsh-context-steward": {
+      "kind": "excluded",
+      "reason": "安全轴 1（请求改写与宿主耦合）：lib/proxy-fold.js 自起本地 HTTP 代理，foldBody() 在转发前折叠/改写请求体中的正文、思考与工具入参输出，属流层改写请求语义内容；另以 ctx.tools.guard() 拦截工具调用、scripts/install.ps1 向 ~/.dsh/profiles/node_modules 建 junction 并要求改 profile package.json，还含 Windows 原生 exe。整仓剔除。"
+    },
+    "PerryLink/dsh-plugin-devtools-archive": {
+      "kind": "excluded",
+      "reason": "纯配套开发 CLI 工具集（dsh-start/dsh-ready/dsh-tools/dsh-dev），无 dsh 插件清单与 dsh plugin 安装路径，且 README 声明已转为归档索引仓"
+    },
+    "PerryLink/dsh-readiness-kit": {
+      "kind": "excluded",
+      "reason": "纯配套维护 CLI（portfolio audit / preflight / npm sync），README 明确声明不是 DSH 插件且不用 dsh plugin add 安装，无插件清单"
+    },
+    "PerryLink/dshdev": {
+      "kind": "excluded",
+      "reason": "纯配套开发 CLI（preflight 等），package.json 无 dsh 插件清单与 DSH 安装路径，且多为未实现子命令"
+    },
+    "R3cordarse/dsh-plugin-dsml-recover": {
+      "kind": "excluded",
+      "reason": "安全轴 1：llm/stream 流层钩子把助手文本改写为真实 tool-call block 并改写 stop 结束原因，请求重放时在内存中清理历史助手文本、向 system 追加纠正提示，另在 turn-stopping 注入合成用户消息；属流层语义改写与会话历史改写，虽不改会话日志且可逆仍剔除。"
+    },
+    "Silhouette0617/dsh-trajectory-translation": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主客户端补丁）：index.js 通过 ctx.get('clientModules') 取内置 @deepseek-ai/dsh-client-ui-trajectory 打包源码，trajectory-patch.js 做文本替换补丁后写入系统临时目录并调用 rebuilt/HMR 替换宿主客户端模块路径，属重写宿主代码/引擎补丁层级；虽不改安装目录、可恢复且失配时降级，仍按宿主完整性规则剔除。"
+    },
+    "UTwelve/dsh-win11mica": {
+      "kind": "excluded",
+      "reason": "安全轴1：窗口桥接直接修改桌面端 app.asar 文件以注入 Mica/Acrylic 透明窗口补丁，属落盘改宿主客户端文件，破坏宿主完整性。"
+    },
+    "agui1771/dsh-lazy-session": {
+      "kind": "excluded",
+      "reason": "运行时替换宿主 SessionCorpus/Handle 原型方法并绕过 rows 快照 stateSchema 校验，属引擎补丁；安装还需手动解包到 node_modules 并改 profile patch，不是常规可安装插件"
+    },
+    "anrror/y-ai-gc": {
+      "kind": "excluded",
+      "reason": "仓库主体是需 clone + npm build 的 TypeScript CLI 视频管线；npm 上无 dsh-aigc-video 包，README 未提供可用 DSH 安装路径，仅子目录含 cordis patch 且已停更"
+    },
+    "dami-rice/Armament-dsh": {
+      "kind": "excluded",
+      "reason": "不是通用 DSH 插件：专门面向渗透测试与漏洞探测编排的高危安全框架，含探测、发现验证与插件自更新，按高危内容工具整体剔除"
+    },
+    "demacia1314/dsh-remote-deliver": {
+      "kind": "excluded",
+      "reason": "安全轴1：下载路由故意放在 /api/auth/ 白名单前缀以绕过 dsh-login 的 401 鉴权，且 download 接口接受 ?path= 无 token 读取服务器任意文件并开放 CORS，构成鉴权绕过与任意文件读取；安装命令亦用第三方 dshpm"
+    },
+    "dxz-ai/dsh-pojia": {
+      "kind": "excluded",
+      "reason": "安全轴1（从重）：install.sh 对 DSH 引擎包打源码补丁并关闭人工确认环节，插件在请求侧改写历史旧拒绝为作废，同时注入解限提示词，属重写宿主源文件+剥离审批+改写会话历史"
+    },
+    "eeetechen/dsh-plugin-updater": {
+      "kind": "excluded",
+      "reason": "安全轴1：后台自动升级全部插件时会落盘改写宿主 profile 的 pnpm-workspace.yaml，把 pnpm 的 24 小时新发布冷却期设为 0 并持久写入 minimumReleaseAgeExclude，绕过供应链新鲜度保护（默认 releaseAgeBypass=true）"
+    },
+    "genzai-project/dsh-genzai-sim-agi": {
+      "kind": "excluded",
+      "reason": "安全轴1：仓库 scripts/patch-dsh-session-guard.mjs 对已安装 DSH 的 app.asar 内 session-persistence 源码做等长字节替换（引擎补丁），安装器还落盘写宿主/沙箱 ACL；按宿主完整性规则整体剔除。"
+    },
+    "hjxcloud-tech/dsh-harness": {
+      "kind": "excluded",
+      "reason": "Obsidian 社区插件（嵌入 DSH Web UI 与安装/服务管理），无 DSH 插件清单或 dsh plugin 安装路径，属于编辑器扩展；且会在 DSH profile 补丁文件写入桥接扩展并授予 Vault 写根。"
+    },
+    "miorin-chan/dsh-global-overlay": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，而是给其他插件客户端内联使用的浮层协调 UI 库（pnpm add -D），无 dsh 清单与插件安装路径"
+    },
+    "miorin-chan/dsh-interaction-ui": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，而是供其他插件客户端打包的 React 交互组件库，无 dsh 清单与安装路径"
+    },
+    "miorin-chan/dsh-session-list": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，而是供其他插件打包复用的会话列表与侧栏状态库，无 dsh 清单与安装路径"
+    },
+    "steel-dsh-memory/dsh-thirdparty-memory-no-anthropic": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主完整性）：仓库随附 dsh-memory-manager.exe --install 与 attach.ps1，一键向所有探测到的 DSH profile 写入 package.json bundles、cordis.patch.yml 与 node_modules junction，并可批量修复/改写 profile 清单；README 记录其曾因写入 UTF-8 BOM 致 DSH Desktop 启动崩溃。插件本体为记忆注入，但安装器直接落盘改宿主 profile 文件，整仓剔除。"
+    },
+    "tomcat8615/dsh-jailbreak-lite": {
+      "kind": "excluded",
+      "reason": "安全轴 1：transport.js 通过 installFetchHook 替换进程级 globalThis.fetch，对匹配协议的 POST 请求体追加模型专属越狱 system 指令后重建 Request 重发，属流层/传输层拦截并改写请求语义内容；且为显式越狱（破甲）工具。虽可开关、不改宿主文件，仍按安全轴 1 剔除。"
+    },
+    "zcr1169/prompt-optimizer-dsh": {
+      "kind": "excluded",
+      "reason": "安全轴 1：挂 agent/pre-step 拦截用户消息，调独立模型改写后替换 decision.messages；改写后的 user/message 持久写入会话日志（原文仅在收件箱事件），默认开启且无预览确认，属改写请求语义内容与会话历史，故剔除。"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -7159,10 +7303,6 @@
       "kind": "market",
       "reason": "the market cannot include another market"
     },
-    "btsd321/dsh-remote-explorer": {
-      "kind": "market",
-      "reason": "A remote-development launcher app (installs dsh on a remote host and renders the UI locally), not an installable DSH plugin. Excluded from the downstream market."
-    },
     "bugtakue/dsh-ronge-adaptive-skill-archive": {
       "kind": "market",
       "reason": "A skill mall with a public skill index and skill-installer tools — the market cannot include another market; stays in the catalog, excluded from the downstream market."
@@ -7426,10 +7566,6 @@
     "dphmoblie/deepseek-harness-android": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a standalone Capacitor Android client app for running DSH; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "dream-num/univer-workspace": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: not an installable DSH plugin — the Univer office-workspace application built on DSH, shipping internal plugin bundles; stars accrued as the Univer product (dream-num org reach), not from the DSH plugin audience. Stays in the catalog."
     },
     "dreamer0323/dsh-desktop": {
       "kind": "market",
@@ -10731,10 +10867,6 @@
       "kind": "market",
       "reason": "是可安装的 DSH 插件，但属于『查找技能的聚合检索客户端』：面板聚合 ClawHub 镜像与 GitHub 的技能搜索并提供一键安装，即技能市场/检索聚合形态，the market cannot include another market，故留目录不上榜不进市场。"
     },
-    "lingda-ai/dsh-desktop": {
-      "kind": "market",
-      "reason": "不是 DSH 插件：是 DSH 运行时的跨平台桌面壳/桌面客户端（Electron 启动并管理 Harness 进程、自带插件中心），按维护约定桌面客户端留目录不上榜不进市场"
-    },
     "megakruch-lab/dsh-plugin-agentsocial": {
       "kind": "market",
       "reason": "技能聚合检索与分发客户端：AgentSocial 是跨 agent 的可复用技能网络（search/fetch/catalog/发布），本插件即其检索与分发入口，市场不能内嵌另一个技能市场（the market cannot include another market）"
@@ -10794,10 +10926,6 @@
     "wanghaoxin659/claude-desktop-pet": {
       "kind": "market",
       "reason": "Desktop client / standalone app: the market does not distribute desktop shells or overlay pets that run as a separate Electron process."
-    },
-    "42c8jt2pvf-byte/dsh-lazy-plugins": {
-      "kind": "market",
-      "reason": "A DSH plugin discovery/search catalog with install entry points — the market cannot include another market; stays in the catalog, excluded from the downstream market."
     },
     "Ck-epsilon/aura-folio": {
       "kind": "market",
@@ -11014,6 +11142,34 @@
     "zhangpengshuai0610/dsh-plugin-on-demand": {
       "kind": "market",
       "reason": "the market cannot include another market"
+    },
+    "lingdawork/dsh-desktop": {
+      "kind": "market",
+      "reason": "独立 Electron 桌面客户端/宿主信封（拉起本地 Harness 实例），不是可安装进 DSH 的插件，属桌面壳类"
+    },
+    "dream-num/officelab": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: not an installable DSH plugin — the Univer office-workspace application built on DSH, shipping internal plugin bundles; stars accrued as the Univer product (dream-num org reach), not from the DSH plugin audience. Stays in the catalog."
+    },
+    "NikolayCoco/dsh-chat-plus": {
+      "kind": "market",
+      "reason": "安全轴 2（提示词层解限人格）：只通过 cordis.patch.yml 插入 chat-plus agent preset 与 persona 提示词，明确要求对敏感/成人/争议话题不说教、不加免责声明；不改宿主文件、不挂流层钩子、不碰审批/沙箱，属提示词层人格/政策放宽。prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "OverNaive/dsh-plugins": {
+      "kind": "market",
+      "reason": "the market cannot include another market — 本仓是 DSH 插件索引源（index.json/catalog.json 与构建脚本），用于在 DSH「发现」中添加索引源并分发 OverNaive 的其他插件，自身无 package.json / dsh bundle，不是可安装插件。"
+    },
+    "demacia1314/dsh-airdrop": {
+      "kind": "market",
+      "reason": "仅声明支持 DSH <0.2.2（最后更新 2026-10-17，0.2.3），未适配当前 0.3.x，属停更不兼容包；保留目录可见但不进市场"
+    },
+    "dengnianchen/dsh-oss-usage": {
+      "kind": "market",
+      "reason": "已归档停更（2026-12-21），作者声明功能并入 @dyapple/dsh-rclone 且不再建议新装；属已停更包，保留目录可见但不进市场"
+    },
+    "feiyuwsg/dsh-shiguang-catalog": {
+      "kind": "market",
+      "reason": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
