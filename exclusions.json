@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T01:50:58.773Z",
-  "count": 2936,
+  "generated_at": "2026-12-23T08:51:31.218Z",
+  "count": 2938,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -11266,6 +11266,14 @@
     "miorin-chan/dsh-atlas-universe": {
       "kind": "market",
       "reason": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场"
+    },
+    "Tyan66666/billion-context-dsh": {
+      "kind": "market",
+      "reason": "已停更包：README 声明不再维护，后继为 ranxianglei/billion-context；历史版本仍可安装但不再提供支持。市场不分发已停更包，保留目录可见"
+    },
+    "ranxianglei/billion-context": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as a general-purpose multi-host context-compression product (9666★ / 777 forks; pi / OpenCode / Claude Code / Codex and 20+ hosts); the DSH plugin is one native install lane. Stays in the catalog and market."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
