@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T21:40:17.892Z",
+  "generated_at": "2026-12-23T01:50:57.031Z",
   "count": 2,
   "items": [
     {
-      "full_name": "KratosLee-6/dsh-plugin-jithub",
-      "previous": "resource",
-      "current": "web-ui",
-      "desc_now": "Jithub for DeepSeek Harness — an open-source app store for your DSH sidebar, with an OpenUI-inspired AI picking board.",
-      "desc_prev": "Jithub for DeepSeek Harness — browse GitHub like an app store inside DSH."
+      "full_name": "NoTimur/dsh-pdf-studio",
+      "previous": "document",
+      "current": "vision",
+      "desc_now": "Local-first PDF workspace for DeepSeek Harness: edit text, run local OCR (English/Russian), fill AcroForm fields, redact pages, annotate, sign, organize pages, and export — with seven pdf_studio_* agent tools and English/Russian/Simplified Chinese UI.",
+      "desc_prev": "Local-first PDF editor for DeepSeek Harness: edit existing text, annotate, sign, organize pages, and work beside chat — with English, Russian, and Simplified Chinese UI and five agent tools."
     },
     {
-      "full_name": "leeyuchen4073/dsh-lingyu-bot",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat / SnowLuma），支持安卓和 PC。",
-      "desc_prev": "DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat / SnowLuma）"
+      "full_name": "sldgtr/goal-tools",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Keep coding agents working toward a goal with time limits, bounded retries and MCP status checks.",
+      "desc_prev": "Cross-harness autonomous goal toolkit for OpenCode, Codex (MCP), Claude Code (Stop Hook), and DeepSeek Harness (DSH)"
     }
   ]
 }

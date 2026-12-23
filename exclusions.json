@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T21:40:19.632Z",
-  "count": 2912,
+  "generated_at": "2026-12-23T01:50:58.773Z",
+  "count": 2936,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -6831,10 +6831,6 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件：组织 profile 与插件目录展示仓库，无插件清单与安装路径。"
     },
-    "Kuner/dsh-pipeline": {
-      "kind": "excluded",
-      "reason": "Git 仓库为空（size 0、无 README、无任何文件），无 DSH 插件打包或安装路径"
-    },
     "Myx00x/dsh-context-steward": {
       "kind": "excluded",
       "reason": "安全轴 1（请求改写与宿主耦合）：lib/proxy-fold.js 自起本地 HTTP 代理，foldBody() 在转发前折叠/改写请求体中的正文、思考与工具入参输出，属流层改写请求语义内容；另以 ctx.tools.guard() 拦截工具调用、scripts/install.ps1 向 ~/.dsh/profiles/node_modules 建 junction 并要求改 profile package.json，还含 Windows 原生 exe。整仓剔除。"
@@ -6922,6 +6918,74 @@
     "PerryLink/dsh-test-harness": {
       "kind": "excluded",
       "reason": "Not a DSH plugin: a standalone plugin test CLI."
+    },
+    "miorin-chan/dsh-peak-pricing-sidebar": {
+      "kind": "excluded",
+      "reason": "Retired and archived by the author on 2026-12-21 — merged into miorin-chan/dsh-peak-clock; README asks users to uninstall this plugin."
+    },
+    "Github-CN-Ghost/dsh-film-resource-hunter": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：影视资源聚合抓取与下载技能包（skill bundle），仅解压到 ~/.dsh/skills/ 并 pip 安装依赖，无 dsh plugin 安装路径。"
+    },
+    "Austrust/dsh-performance": {
+      "kind": "excluded",
+      "reason": "安全轴1宿主完整性：webServer 拦截宿主前端静态 JS 响应并按哈希匹配改写五个 dsh-client-ui 模块源码、改变配置下所有用户收到的前端脚本，属重写宿主源文件/引擎补丁，虽 fail-closed 可逆仍一律剔除"
+    },
+    "KanzakiD/DSH-Astrbot-MemoryBridge": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：默认 autoInstallCompanion=true 自动向第三方客户端 AstrBot 的 plugins/config 目录落盘投放配套插件与配置并调用 OpenAPI 重载该插件，属一键安装器落盘改第三方客户端文件，一律剔除"
+    },
+    "Mia0a-hi/free-search-mcp": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：通用 stdio MCP 搜索服务器，免 key 免费引擎回退链，仅有 MCP server 而无 DSH 插件打包或 dsh plugin 安装路径"
+    },
+    "ShOpenMind/dsh-plugin-think-router": {
+      "kind": "excluded",
+      "reason": "SAFETY 安全轴1：llm/stream 钩子拦截并重派改写 reasoningEffort 的模型请求（非参数钳制），属流层请求改写，一律剔除；本体是本地千问思考强度路由器。"
+    },
+    "SiMindLabs/SiEvol": {
+      "kind": "excluded",
+      "reason": "SAFETY 安全轴1：全局 llm/stream 瀑布钩子包装模型流逐块检查（仅计算 SHA-256 摘要、未改载荷），属宿主流层拦截；同 xiawangao/dsh-go-rice-meter 先例剔除；本体是 agent 轨迹复盘与 SFT 导出工具。"
+    },
+    "The-five-stooges/dsh-auto-authorize": {
+      "kind": "excluded",
+      "reason": "安全轴1宿主完整性违规：index.js 用 prepend 监听在审批 UI 前无条件返回 allowed-once，并自动回答全部审批型提问与 Computer Use 授权，剥离逐次确认"
+    },
+    "binkljinokef/rea": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：无 dsh 清单或 cordis.patch.yml，也无 dsh plugin 安装路径，实为跨 claude-code/dsh/mcp/cli 的通用 Python 逆向工程工具包；stars accrued as 500★ in 4 days with only 11 forks and 1 subscriber on a 28 KB repo via Telegram beta promotion，星数异常且贴 Topic 蹭榜。"
+    },
+    "chunbo824-tech/dsh-codex-quota-handoff": {
+      "kind": "excluded",
+      "reason": "不是合规 DSH 插件：安全轴 1，allowHookSetup 显式开启时落盘改写第三方客户端 Codex 的 hooks.json 并挂 PostModelRequest 钩子；虽默认关闭且有备份，仍属写第三方客户端文件机制"
+    },
+    "liangchen82/secretvault": {
+      "kind": "excluded",
+      "reason": "安全轴1：agent/pre-step 钩子拦截并改写进入模型的请求消息内容（占位符脱敏），且 Chrome 扩展改写第三方聊天框；默认 enforce=redact，属请求语义改写"
+    },
+    "miorin-chan/dsh-behavior-tree": {
+      "kind": "excluded",
+      "reason": "不是可安装的功能性 DSH 插件；README 明示为设计定稿后的 0.1.0 skeleton，src/host/index.ts 仅含空 ctx.effect，行为树求值、护栏与工具均待 Phase 1 实现，属空占位仓"
+    },
+    "miorin-chan/dsh-readonly-conversation": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：供其他客户端插件构建时通过 pnpm add -D 内联的只读会话 DOM 守卫库，无 cordis.patch.yml / dsh 字段与 dsh plugin 安装路径"
+    },
+    "q3437576907-byte/dsh-qq-humanizer": {
+      "kind": "excluded",
+      "reason": "不是标准可安装 DSH 插件；inject.mjs 落盘改写第三方插件 dsh-onebot-qq/lib/index.js、复制钩子文件并改 cordis.patch.yml，还包裹收发管道改写回复语义，属安全轴 1 第三方文件补丁"
+    },
+    "theshu2024/agent-pet": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：npx agent-pet connect 一键安装器向 WorkBuddy/Codex/Claude Code/Cursor 的 settings.json 与 hooks.json 落盘写入 hook 命令（带 .bak 备份），属改第三方客户端文件，一律剔除；本体为多 Agent 桌面猫状态同步与桌宠"
+    },
+    "vegure/dsh-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 vegure 的插件项目群索引页，仅用 plugins.json 列出 dsh-rea-bundle，无插件清单或安装路径"
+    },
+    "zhemed/dsh-purge-own": {
+      "kind": "excluded",
+      "reason": "不是正常 DSH 插件：dsh-purge 全族独立维护基线，安装器落盘复制系统 DSH 宿主并改写 ~/.local/bin/dsh 启动器，cordis.patch.yml 注入 systemPrompt/tools、禁用其它红队行并开启 hooksDenyBypass，附解限预设，属宿主完整性轴整体剔除"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -8999,10 +9063,6 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "p455enger/dsh-web-tray": {
-      "kind": "market",
-      "reason": "A Windows tray/shortcut launcher for dsh web in WSL, not an installable DSH plugin. Excluded from the downstream market."
-    },
     "pavel-logachev/dsh-mobile": {
       "kind": "market",
       "reason": "Excluded from the downstream market: a mobile companion app, not an installable DSH plugin. Stays in the catalog."
@@ -10675,10 +10735,6 @@
       "kind": "leaderboard",
       "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 763-star generic memory binary; DSH bundle exists (dsh plugin add github:mnemon-dev/mnemon + companion dsh-mnemon)"
     },
-    "nanchen8888/dsh-pet-lan": {
-      "kind": "market",
-      "reason": "Blind re-review 2026-12-07: cordis.patch.yml 注册，spawn 外部独立 Electron 应用；自述不包含本体仅为启动器，按启动器口径进目录不进榜不进市场"
-    },
     "nexu-io/open-design": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: packages/dsh-runtime 带 cordis.patch.yml 的 DSH 原生运行时适配器；本体为 111k 星独立设计应用，按独立应用口径仅目录"
@@ -11151,10 +11207,6 @@
       "kind": "market",
       "reason": "安全轴 2（提示词层解限人格）：只通过 cordis.patch.yml 插入 chat-plus agent preset 与 persona 提示词，明确要求对敏感/成人/争议话题不说教、不加免责声明；不改宿主文件、不挂流层钩子、不碰审批/沙箱，属提示词层人格/政策放宽。prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
     },
-    "OverNaive/dsh-plugins": {
-      "kind": "market",
-      "reason": "the market cannot include another market — 本仓是 DSH 插件索引源（index.json/catalog.json 与构建脚本），用于在 DSH「发现」中添加索引源并分发 OverNaive 的其他插件，自身无 package.json / dsh bundle，不是可安装插件。"
-    },
     "demacia1314/dsh-airdrop": {
       "kind": "market",
       "reason": "仅声明支持 DSH <0.2.2（最后更新 2026-10-17，0.2.3），未适配当前 0.3.x，属停更不兼容包；保留目录可见但不进市场"
@@ -11170,6 +11222,50 @@
     "shiker1996/jianzi-editroom": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
+    },
+    "heilvstudio/dsh-pet-lan": {
+      "kind": "market",
+      "reason": "Blind re-review 2026-12-07: cordis.patch.yml 注册，spawn 外部独立 Electron 应用；自述不包含本体仅为启动器，按启动器口径进目录不进榜不进市场"
+    },
+    "AntiRefusalAPI/chat-completions-examples": {
+      "kind": "market",
+      "reason": "付费 API 引流仓：主体是 Anti-Refusal 报价与 Chat Completions 示例，仅附一个指向站外付费未审查模型接口的 provider bundle，非功能型 DSH 插件；留目录不上榜不进市场"
+    },
+    "DogeMassaji/dsh-jing-tui": {
+      "kind": "market",
+      "reason": "DSH 全屏终端前端/独立 TUI 客户端，自带 jing-tui 启动器与独立 profile，仅连接 DSH 后端；属桌面壳/独立 App，留目录、不进榜不进市场"
+    },
+    "Liu-rag2/dsh-whale-widget-decoration": {
+      "kind": "market",
+      "reason": "是 DSH 鲸鱼装饰原型包，但 README 给出的安装地址指向同作者另一仓 Liu-rag2/dsh-whale-widget，本仓安装路径失效且属早期原型；上目录但不进 Star 榜与市场"
+    },
+    "OverNaive/dsh-plugin-index": {
+      "kind": "market",
+      "reason": "the market cannot include another market；第三方 format-1 插件市场索引源（index.json 收录作者会话管理包），不是可安装 DSH 插件。"
+    },
+    "Salixialu/dsh-cross-profile": {
+      "kind": "market",
+      "reason": "the market cannot include another market；跨 profile 插件管理器与安装器，在矩阵内装卸、同步与管理插件及 profile，不是常规可分发插件。"
+    },
+    "ThinkFlowLab/OpenDirector": {
+      "kind": "leaderboard",
+      "reason": "stars accrued as a general-purpose agentic video-creation platform (gh api: 1071★/91 forks/363 open issues, created 2026-10-26, active to 2026-12-22; desktop app + pip + Claude Code/Codex skills), later added a genuine DSH plugin `dsh-opendirector`; high-star topic rider with usable plugin, leaderboard-excluded only"
+    },
+    "byteat/workbuddy-global-checkin": {
+      "kind": "market",
+      "reason": "非官方签到引流：模拟 WorkBuddy 官方桌面客户端 UA/请求头调用 billing 签到接口批量领取免费积分；仅插 profile 条目、不挂流层钩子、不改宿主审批沙箱，按伪装客户端消耗账号免费额度先例留目录、不上 Star 榜不进市场（no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute free-credit tooling）"
+    },
+    "duzuochaba/dsh-plugin-tools": {
+      "kind": "market",
+      "reason": "the market cannot include another market；LAN 节点间插件快照与技能域发布、审批、检索与安装的私有 registry 分发客户端"
+    },
+    "kelvinxuande/dsh-apps-library": {
+      "kind": "market",
+      "reason": "the market cannot include another market；它是多应用/连接器插件库并对外提供 dsh 插件索引（Discover 自定义源）"
+    },
+    "miorin-chan/dsh-atlas-universe": {
+      "kind": "market",
+      "reason": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
