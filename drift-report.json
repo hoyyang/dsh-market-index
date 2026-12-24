@@ -1,27 +1,62 @@
 {
-  "generated_at": "2026-12-24T08:49:48.790Z",
-  "count": 3,
+  "generated_at": "2026-12-24T17:30:28.398Z",
+  "count": 8,
   "items": [
     {
-      "full_name": "mzzsfy/dsh-plugin",
-      "previous": "coding",
-      "current": "other",
-      "desc_now": "deepseek harness 插件",
-      "desc_prev": "deepseek harness 插件维护仓库, 个人开发的所有dsh插件都在这"
-    },
-    {
-      "full_name": "lfslang/dsh-session-split",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "DSH Split View (DSH分屏插件): split the DSH conversation area into up to 6 columns × 6 rows (36) live session panes sharing one composer, with focus mode, per-pane session controls, history navigation, a close-pane button and per-title status colors.",
-      "desc_prev": "DSH Split View (DSH分屏插件): multi-session split view, shared composer, focus mode and task monitoring for DeepSeek Harness."
-    },
-    {
-      "full_name": "yywlp/dsh-plugin-better-experience",
-      "previous": "web-ui",
+      "full_name": "muyangplus/algohone",
+      "previous": "memory",
       "current": "coding",
-      "desc_now": "Better Experience (更好的体验) for DeepSeek Harness: chime, sidebar completed-conversation pinning and Windows taskbar badge for finished / failed / waiting conversations; per-feature switches; Ctrl+Click opens local file and folder links in Explorer; /btw side questions and temporary chat; per-session prompt editor beside the composer.",
-      "desc_prev": "Better Experience (更好的体验) for DeepSeek Harness: chime, sidebar attention tray and Windows taskbar badge for finished / failed / waiting conversations; Ctrl+Click opens local file and folder links in Explorer; /btw side questions and temporary chat."
+      "desc_now": "算砚 AlgoHone：算法竞赛出题工作台。和 AI agent 一起出题、验题、组卷，打包并发布到 Hydro、HOJ、DOMjudge 等 OJ。",
+      "desc_prev": "OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包，发布/管理 Hydro 与 HOJ OJ。Opt-in skill-first plugin for DeepSeek Harness."
+    },
+    {
+      "full_name": "feverZHONG/dsh-plugin-persona-workbench",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DSH persona workbench with grouped persona editing, guarded context injection, disposable audition, AI import, character cards, read-aloud, and a versioned read-only personaWorkbench bridge for sibling plugins. · v2.9.0 · Compatible with DSH 0.3.0-rc.5",
+      "desc_prev": "DSH persona workbench: right-hand draft audition chat, grouped editing, per-session switching, avatar cropping, guarded context injection, AI import/assist with model choice, character cards, DSH/Edge voices, local history and bilingual docs. Demo video: BV1aQU7z3EPs. · v2.8.3 · Compatible with DSH 0.3.0-rc.5"
+    },
+    {
+      "full_name": "9963KK/workbuddy-monitor",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "在 DeepSeek Harness 中查看所选 WorkBuddy 账号的官方剩余积分与套餐，支持固定账号和自动轮询。",
+      "desc_prev": "实时监控 WorkBuddy 积分用量与免费用户 24h 窗口额度：输入框徽标 + 设置面板，支持多账号轮询与免费/付费识别（DSH 插件）"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-decimal-ledger",
+      "previous": "web-ui",
+      "current": "model",
+      "desc_now": "Zero-token double-entry accounting & financial ledger auditor: flags direct balance overwrites lacking journal entries, unbalanced debit/credit postings, zero/negative transfers, cross-currency math without FX normalization, and UPDATE/DELETE on append-only ledgers, plus a BigInt journal generator.",
+      "desc_prev": "Zero-token double-entry accounting & financial ledger integrity auditor: flags direct wallet/account balance overwrites lacking journal entries, unbalanced single-sided debit/credit postings, transfers accepting zero/negative amounts, cross-currency arithmetic without FX normalization, and DELETE/UPDATE mutations on append-only ledger tab"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-circuit-doctor",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "Zero-token resilience auditor for circuit breakers, bulkheads & load shedding: flags unbounded 5xx retry loops, missing open-circuit short-circuiting, unthrottled fan-out without concurrency bulkheads, missing degraded fallbacks, and stampeding half-open probes, plus a Circuit Breaker generator.",
+      "desc_prev": "Zero-token resilience auditor for circuit breakers, bulkheads & load shedding: flags unbounded retry loops on 5xx responses, missing open-circuit short-circuiting on remote calls, unthrottled fan-out missing concurrency bulkheads, error paths lacking degraded fallbacks, and stampeding half-open probes, plus a zero-dep state-machine Circui"
+    },
+    {
+      "full_name": "linsijia1002/dsh-groups-create",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "在 DSH 侧栏按工作区分组管理会话，保留原生会话菜单和工作区拖动排序，支持对话左对齐与右侧栏自适应浮层。",
+      "desc_prev": "Named session groups and workspace drag ordering for the DeepSeek Harness sidebar."
+    },
+    {
+      "full_name": "white-elephant-li/dsh-github-lite",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "给 DeepSeek Harness（DSH）用的 GitHub 小工作台插件：装好并登录 GitHub CLI（gh），直接跟 Agent 说一声，就能查 PR、Issue、Actions，也能建 Issue、发评论、审 PR、合并 PR。左边的 GitHub 工作台和聊天右侧栏里，还能顺手看仓库、分支、提交、文件改动和失败的 Actions 日志。",
+      "desc_prev": "A lightweight GitHub workbench plugin for DeepSeek Harness (DSH): 10 GitHub tools (59 actions), dashboard and session sidebar, zero runtime dependencies."
+    },
+    {
+      "full_name": "Miint-Sunny/dsh-desks",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "Four desktop plugins for DeepSeek Harness: sessions, code review, usage and models, permissions. DSH 桌面端的会话台、评审台、用量台和权限台。",
+      "desc_prev": "Workbench plugin for the DeepSeek Harness desktop app"
     }
   ]
 }
