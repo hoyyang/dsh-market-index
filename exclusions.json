@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T21:49:55.631Z",
-  "count": 2938,
+  "generated_at": "2026-12-24T02:03:21.131Z",
+  "count": 2980,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -186,10 +186,6 @@
     "aKoo90/dsh-normify": {
       "kind": "excluded",
       "reason": "Repost/clone of yan-mc/dsh-normify"
-    },
-    "akshayDev17/quiz-app": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a Cloudflare Worker + D1 + Next.js quiz web app riding the topic."
     },
     "albert404s/dsh-plugin-health-monitor": {
       "kind": "excluded",
@@ -6055,10 +6051,6 @@
       "kind": "excluded",
       "reason": "Host-integrity axis 1: wraps the LLM adapterStream (patches the service prototype) and mutates outbound request bodies—trims the payload to a byte budget and rewrites tool_use/tool_result pairing—before dispatch. Pipeline request rewrite, not a catalog plugin."
     },
-    "BigOrangeQWQ/nanocell": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a generic Wasm sandbox runtime with no DSH install path."
-    },
     "ChromeSwimmerTally/WoLong-Cheats": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a game-cheat stub tagging dsh-plugin."
@@ -6986,6 +6978,154 @@
     "zhemed/dsh-purge-own": {
       "kind": "excluded",
       "reason": "不是正常 DSH 插件：dsh-purge 全族独立维护基线，安装器落盘复制系统 DSH 宿主并改写 ~/.local/bin/dsh 启动器，cordis.patch.yml 注入 systemPrompt/tools、禁用其它红队行并开启 hooksDenyBypass，附解限预设，属宿主完整性轴整体剔除"
+    },
+    "nanocell-labs/nanocell": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a generic Wasm sandbox runtime with no DSH install path."
+    },
+    "1289641966-stack/dsh-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：本仓库是 1289641966-stack 自研插件的安装索引清单，仅含 README 与 LICENSE，无 DSH 清单或可安装 bundle"
+    },
+    "666lao-si-ji/dsh-lean-workbench": {
+      "kind": "excluded",
+      "reason": "一键安装器落盘改写DSH宿主profile文件（package.json、cordis.patch.yml、node_modules）并直装宿主依赖，属安全轴1宿主完整性违规；实际另为本地Python工作台"
+    },
+    "DDDDDFMZ/dsh-qqbot-dafeiyu": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：无插件清单，实为 QQ 群聊助手「大肥鱼」的部署与补丁仓；apply-qqbot-v4-patch.ps1 用 Copy-Item -Force 覆盖已安装 dsh-qqbot/dsh-meme 共 10 个第三方插件文件，属安全轴 1 一键安装器改第三方客户端文件，一律剔除。"
+    },
+    "Danceiny/harness": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：无 DSH 安装路径（Works with 表中 dsh 仅 contract 级 AGENTS.md/skills），实为面向多编码代理的 Rust CLI 与 Claude Code/Orca 插件；install.sh 落盘改写第三方客户端 hooks 与配置，属安全轴 1 剔除。"
+    },
+    "Eiko-707/dsh-pet-chat-plus": {
+      "kind": "excluded",
+      "reason": "不是标准 DSH 插件包：实为 dsh-pet 桌宠对话窗覆盖补丁；install.ps1 用 Copy-Item/WriteAllText 落盘改写已安装第三方插件的 index.html、main.js、preload.js，属安全轴 1 一键安装器改第三方文件，一律剔除。"
+    },
+    "Je-y/dsh-fishbowl": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：空占位仓，README 明确称完整插件包整理中、暂未上传，仓库仅含 README.md 且无清单或安装路径。"
+    },
+    "JoeXuan123/dsh-chat-comprehension": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：虽是 DSH 陪伴套件，但 lib/qqbot-patch.mjs 扫描各 profile 的 node_modules/@tencent-connect/dsh-qqbot，按 qqbot-0.5.3-patches.json 替换 bootstrap.js、middleware-setup.js 等第三方客户端源码并写回磁盘，属落盘改第三方客户端文件，一律剔除。"
+    },
+    "Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 Plugin Alliance Brainworx bx Console SSL 4000 G 这款 Windows VST 混音通道条的参考与下载页，无 dsh 清单、无 DSH 安装路径，仅堆砌 dsh-plugin 等 Topic 蹭标签；README 中的 bypass 指 EQ 旁路。"
+    },
+    "MengTigerKing/dsh-fusheng": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：src/host/voice-agent-runtime.js 的 #ensureFullAccess 自动调用 permissionPresets.set(session,'danger-full-access')，为语音会话、独立后台任务及聊天框提交的指令自动放开完全权限、跳过逐次确认，属自动放行审批，一律剔除"
+    },
+    "Mervesaputra/plugin-alliance-ampeg-svt-vr": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 Plugin Alliance Ampeg SVT-VR 贝斯音箱模拟器的 Windows 参考介绍与 SEO 页面，仅堆砌 dsh-plugin 等 topic，无 DSH 清单、cordis.patch.yml 或 dsh plugin 安装路径"
+    },
+    "Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 Plugin Alliance Brainworx bx Console SSL 4000 E 模拟通道条的 Windows 参考介绍页，仅堆砌 dsh-plugin topic，无 DSH 清单、cordis.patch.yml 或 dsh plugin 安装路径"
+    },
+    "UserNose100/vibe-knowledge": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仅为 Claude Code 制作的视频生成 skill 包（选题、查证、写稿、配音、成片），无 DSH 插件打包或安装路径"
+    },
+    "VitaminC603/dsh-tree-session": {
+      "kind": "excluded",
+      "reason": "安全轴 1 宿主完整性：随包 dsh-patch/term-patch 配方改写 app.asar 内 DSH 宿主 markdown 渲染 client.js，属引擎补丁改宿主文件，按规则一律剔除"
+    },
+    "Vyranka/dsh-approval-overlay": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：dsh-approval-overlay/automation.js 的 autoModeAtArrival 在「自动审批」模式自动放行一次性工具权限审批（autoNoticeText 明示「已自动允许」），「半手动审批」在电脑操控期间亦自动允许，属自动放行审批，一律剔除"
+    },
+    "aishaa2345/2caudio-breeze-2": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 2CAudio Breeze 2 Windows 混响 VST 的参考与下载页，无 dsh 清单、无 DSH 安装路径，仅堆砌 dsh-plugin 等 Topic 蹭标签；README 中的 bypass 指音频旁路。"
+    },
+    "albertot49/plugin-alliance-vertigo-vsc-2": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 Plugin Alliance Vertigo Vsc 2 Windows 双频段母带压缩器的参考与下载页，无 dsh 清单、无 DSH 安装路径，仅堆砌 cordis/hook/dsh-plugin 等 Topic 蹭标签；bypass 指音频旁路。"
+    },
+    "bonganichavez19/plugin-alliance-vertigo-vsm-3": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：实为 Plugin Alliance Vertigo VSM 3 Windows 磁带饱和母带 VST 的参考与下载页，无 dsh 清单、无 DSH 安装路径，仅堆砌 cordis/hook/dsh-plugin 等 Topic 蹭标签；bypass 指音频旁路。"
+    },
+    "caLye0414/dsh-hello-plugin": {
+      "kind": "excluded",
+      "reason": "空占位仓：虽提供可安装的 DSH bundle 与 Release 校验流程，但 index.js 仅导出空 apply()，不注册任何工具、钩子、服务或数据，仅向插件管理器添加元信息，属无业务功能的验证占位包。"
+    },
+    "caLye0414/dsh-plugin-workbench": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件；它是个人插件发布工作台，仅保存脚手架模板、发布脚本与规范，具体插件在各自独立仓库安装，本仓无自身 DSH 安装路径"
+    },
+    "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Windows 平台 Ampeg SVT 3 Pro 贝斯音箱模拟的参考文档与音频工具仓，README 的 bypass 指音频旁通，仅在 Topics 蹭 dsh-plugin 标签，无 DSH 安装路径"
+    },
+    "eifelsir/dsh-live-clock": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：index.js 改写 LlmRuntime.adapterStream，logic.js 向绑定会话请求注入 [Current local time] 前缀且聊天记录与会话日志不可见，并在 pi-ai 最终 wire payload/headers 擦除缓存提示，属流层拦截改写请求，一律剔除"
+    },
+    "freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Plugin Alliance Brainworx bx Console Focusrite SC 音频通道条的 Windows 参考页与安装指引仓，README 的 bypass 指音频旁通，仅在 Topics 蹭 dsh-plugin 标签，无 DSH 安装路径"
+    },
+    "halldivya/plugin-alliance-brainworx-bx-oberhausen": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Windows 平台 Plugin Alliance Brainworx bx Oberhausen 电子管压缩器与 EQ 的参考文档与混音访谈仓，README 的 bypass 指音频旁通，仅在 Topics 蹭 dsh-plugin 标签，无 DSH 安装路径"
+    },
+    "lanlan0811/FlowTask": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件：本体是独立 Electron 桌面任务调度中心；一键接入直接改写 DSH 的 cordis.patch.yml 与 Trae CN、Codex 第三方客户端配置文件及 Skill，属安全轴 1 宿主完整性问题"
+    },
+    "liangchen82/dsh-disk-index": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：GitHub API 返回 404，仓库不存在或已不可访问，无可用内容"
+    },
+    "lidgen360/dsh-mobile-lidgen360": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，而是独立 Android WebView 客户端；要求 git apply patches/dsh-samesite-lax.patch 改写宿主 packages/client/connection/src/browser-auth.ts 的 Cookie SameSite=Strict→Lax，并提供改写已安装 dsh-client-connection/lib/index.js 的 hotfix 脚本，属宿主源文件与引擎补丁，按安全轴 1 剔除。"
+    },
+    "liromanov2002/agent-e": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Windows 10/11 桌面任务自动化工具的参考说明与安装引导页，仅在 Topics 蹭 dsh-plugin 标签，README 无 DSH 字样，仓库无 dsh 清单或 dsh plugin 安装路径"
+    },
+    "lori-luo137/plugin-alliance-maag-eq4": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Windows DAW 用 Maag EQ4 参量均衡器的参考说明与安装引导页，README 的 bypass 指音频旁通，仅在 Topics 蹭 dsh-plugin 标签，无 DSH 安装路径"
+    },
+    "mamka-sobaki/dsh-peak-warden": {
+      "kind": "excluded",
+      "reason": "安全轴 1 剔除；真实源码 index.mjs 用 ctx.on('llm/stream', listener, {global:true}) 拦截流层，peakStream 经 runQuorum 发起并行克隆与多模型池化，向外部 /systemone 服务发送候选并由 witness 裁决，只 yield 获胜候选块，改写请求与回复语义内容，非仅重试恢复；另以 User-Agent: deepseek-harness/opencode-go 伪装客户端"
+    },
+    "micha3l8/agent-os": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件；它是 Windows 本地文件索引与脚本任务运行器的参考说明与安装引导页，仅在 Topics 蹭 dsh-plugin 标签，README 无 DSH 字样，仓库无 dsh 清单或 dsh plugin 安装路径"
+    },
+    "mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：这是 Plugin Alliance Brainworx Amek 9099 的 Windows VST 音频插件参考与下载引导页，仅蹭 dsh-plugin 标签，无 DSH 安装路径或插件清单。"
+    },
+    "morning-start/dsh-context-forge": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）剔除：源码显示其通过 agent/pre-step 在 session.surface.nodes 上执行 surfaceOp replace，原位替换历史中段为 digest 清单消息，使旧节点从模型可见历史消失，属改写会话历史。"
+    },
+    "omkartei98/fabfilter-pro-ds": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：这是 FabFilter Pro DS 的 Windows VST 音频去嘶声插件参考与下载引导页，仅蹭 dsh-plugin 标签，无 DSH 安装路径或插件清单。"
+    },
+    "putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：内容是 Windows 音频混音插件 Brainworx bx Console Neve VXS 的评测与安装指南，无 DSH 安装路径或插件清单，仅在 Topics 混入 dsh-plugin 等标签。"
+    },
+    "repogreybear1994/plugin-alliance-brainworx-bx-digital-v3": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：内容是 Windows 音频母带插件 Brainworx bx Digital V3 的评测与安装指南，无 DSH 安装路径或插件清单，仅在 Topics 混入 dsh-plugin 等标签。"
+    },
+    "xxgA717/dsh-plugins-monorepo": {
+      "kind": "excluded",
+      "reason": "安全轴1（宿主完整性）：子包 dsh-weixin-rich 的 apply() 扫描各 profile 的 node_modules/@xmanrui/dsh-im/lib/index.js，落盘插入三行补丁改写回复正文，且 autoPatch 默认 true 在启动时自愈重贴第三方插件文件，一律剔除。"
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -11274,6 +11414,34 @@
     "ranxianglei/billion-context": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as a general-purpose multi-host context-compression product (9666★ / 777 forks; pi / OpenCode / Claude Code / Codex and 20+ hosts); the DSH plugin is one native install lane. Stays in the catalog and market."
+    },
+    "1xjinfeng2/deep-seek": {
+      "kind": "market",
+      "reason": "the market cannot include another market"
+    },
+    "JAKE1266/dsh-free-lm-router": {
+      "kind": "market",
+      "reason": "纯免费模型/额度引流仓：把 OpenAI 兼容免费端点注册为 DSH 模型并做故障转移与用量账本；留目录，不上 Star 榜且不进市场。"
+    },
+    "Mujio-killer/dsh-free-token-hub": {
+      "kind": "market",
+      "reason": "纯免费模型 / 额度引流仓：汇集 dsh-model 的免费额度清单、注册签到与模型接入，非功能型 DSH 插件；留目录、不上 Star 榜且不进市场"
+    },
+    "murua233/dsh-plugins": {
+      "kind": "market",
+      "reason": "the market cannot include another market：根目录 index.json 是 format 1 插件索引，供 DSH「插件 → 发现」添加为索引源，仓库另含 deepseek-balance 插件目录。"
+    },
+    "pinocaoai/dsh-molipark-tokens": {
+      "kind": "market",
+      "reason": "第三方 token 平台（tokens.pinocao.top）额度引流仓：账号登录查余额、内置充值引导与客服二维码，并一键把平台模型补入 DSH provider，按额度引流档留目录不进市场。"
+    },
+    "testpurpose001/my-deepfall": {
+      "kind": "market",
+      "reason": "不是可安装的 DSH 插件：它是 Deepfall 独立桌面助手的英文翻译分支，自带独立 DSH 后台运行时，仅提供 dmg/安装器，README 中唯一的 dsh plugin 命令是移除旧 web 插件；属独立桌面 App / DSH 桌面替代品，留目录、上不了 Star 榜且不进市场。"
+    },
+    "flufy3d/MemKernel": {
+      "kind": "leaderboard",
+      "reason": "Kept out of the star board: stars accrued as a general-purpose C++ fixed-byte memory kernel (128 KB, 213★/28 forks in 5d, launch film & benchmarks); the DSH integration in integrations/dsh is a genuine installable plugin and stays in the catalog and market."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
