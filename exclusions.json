@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T17:30:30.088Z",
+  "generated_at": "2026-12-24T21:26:58.906Z",
   "count": 2980,
   "entries": {
     "01men/CDPP": {
@@ -5331,10 +5331,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone double-click (.bat) updater script for the Our Free Model plugin."
     },
-    "zendev-lab/ulota": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone local coding-agent runtime."
-    },
     "zengfr/AutoCoding": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a Codex unattended-coding toolchain."
@@ -6247,10 +6243,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — upstream now states the repository only maintains an Agent Skill and has no DSH plugin package or install path."
     },
-    "ventisyn/dsh-plugin-besket": {
-      "kind": "excluded",
-      "reason": "Host integrity: the upstream README documents rewriting an existing conversation turn during deletion; excluded under the catalog history-integrity rule."
-    },
     "18477514055/dsh-isolated-workspaces": {
       "kind": "excluded",
       "reason": "Host integrity: README offers a one-click installer modifying the desktop host app.asar, even though the optional webview mode does not require it. Evidence: https://github.com/18477514055/dsh-isolated-workspaces (README, package.json)."
@@ -7126,6 +7118,14 @@
     "xxgA717/dsh-plugins-monorepo": {
       "kind": "excluded",
       "reason": "安全轴1（宿主完整性）：子包 dsh-weixin-rich 的 apply() 扫描各 profile 的 node_modules/@xmanrui/dsh-im/lib/index.js，落盘插入三行补丁改写回复正文，且 autoPatch 默认 true 在启动时自愈重贴第三方插件文件，一律剔除。"
+    },
+    "zendev-lab/bombyx": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone local coding-agent runtime."
+    },
+    "ventisyn/dsh-plugin-basket": {
+      "kind": "excluded",
+      "reason": "Host integrity: the upstream README documents rewriting an existing conversation turn during deletion; excluded under the catalog history-integrity rule."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -11335,10 +11335,6 @@
       "kind": "market",
       "reason": "the market cannot include another market"
     },
-    "lingdawork/dsh-desktop": {
-      "kind": "market",
-      "reason": "独立 Electron 桌面客户端/宿主信封（拉起本地 Harness 实例），不是可安装进 DSH 的插件，属桌面壳类"
-    },
     "dream-num/officelab": {
       "kind": "market",
       "reason": "Excluded from the downstream market: not an installable DSH plugin — the Univer office-workspace application built on DSH, shipping internal plugin bundles; stars accrued as the Univer product (dream-num org reach), not from the DSH plugin audience. Stays in the catalog."
@@ -11442,6 +11438,10 @@
     "flufy3d/MemKernel": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: stars accrued as a general-purpose C++ fixed-byte memory kernel (128 KB, 213★/28 forks in 5d, launch film & benchmarks); the DSH integration in integrations/dsh is a genuine installable plugin and stays in the catalog and market."
+    },
+    "lingdawork/lingdock": {
+      "kind": "market",
+      "reason": "独立 Electron 桌面客户端/宿主信封（拉起本地 Harness 实例），不是可安装进 DSH 的插件，属桌面壳类"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
