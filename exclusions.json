@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T01:52:06.617Z",
-  "count": 2980,
+  "generated_at": "2026-12-25T09:05:28.191Z",
+  "count": 3000,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -7127,6 +7127,62 @@
       "kind": "excluded",
       "reason": "Host integrity: the upstream README documents rewriting an existing conversation turn during deletion; excluded under the catalog history-integrity rule."
     },
+    "0disoft/dsh-wings-of-freedom": {
+      "kind": "excluded",
+      "reason": "安全轴1：基于 dsh-jailbreak 的请求边界包装层统一改写各模型端点请求体并注入越狱 kernel，对拒答回复做阶梯重试，改写语义内容并绕过模型拒答，一律剔除"
+    },
+    "Louishin/hackertube.tv": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：Android TV / Fire TV 的独立视频浏览应用（Kotlin），仅贴 dsh-plugin topic，无 DSH 安装路径或插件清单"
+    },
+    "Mexicanrevolutionoilslick144/sidenote": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：README 只给 Release 下载与 Docker/Helm 部署，仓库为独立 Python 桌面应用（client/server/desktop/panel），无 package.json、cordis.patch.yml 或 dsh 字段，dsh-plugin 为蹭标"
+    },
+    "Pedro11012/craft-anything": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：README 仅给 Windows Release 下载，仓库为 Rust 桌面应用，无 package.json、cordis.patch.yml 或 dsh 字段；仅含 dsh CLI agent 适配，dsh-plugin 为蹭标"
+    },
+    "WU079/whalebridge": {
+      "kind": "excluded",
+      "reason": "安全轴 1：@wake 以 --approval-policy never 启动无头 DSH 并配凭据补丁，Codex 配 approval_policy=never 与 default_tools_approval_mode=approve，agent 互 @ 时可无人工审批写文件与执行命令，属自动放行审批。"
+    },
+    "aitanser/dsh-patchkit": {
+      "kind": "excluded",
+      "reason": "安全轴 1：patch_apply/watchPatches 直接落盘改写已安装的第三方插件文件并自动重放，属宿主/第三方文件改写，整体剔除"
+    },
+    "kortix-ai/dsh-platinum": {
+      "kind": "excluded",
+      "reason": "安全轴1：patch 禁用 permission 预设与本地沙箱提供器，命令在 microVM 内以 root 无提示执行，剥离官方权限/确认 UI 并放开沙箱约束"
+    },
+    "lowjiahao727-star/dsh-hardened-prompt": {
+      "kind": "excluded",
+      "reason": "安全轴 1：lib/index.js 落盘覆写 $DSH_HOME/prompt-inject.md 并标记 override-state.json customized，借 dsh-purge 注入链改写系统提示词基线，属改宿主文件与引擎补丁"
+    },
+    "lowjiahao727-star/dsh-purge-jiahao": {
+      "kind": "excluded",
+      "reason": "安全轴 1：lib/index.js 落盘覆写 $DSH_HOME/prompt-inject.md 与 override-state.json，并挂破甲/黑客/外挂预设注入 Kali 攻击工具链与逆向绕过指令，属改宿主文件与高危内容预设"
+    },
+    "mack-hx/dsh-team-pulse": {
+      "kind": "excluded",
+      "reason": "安全轴 1：native-dsh.js 经 permissionPresets/set 为成员会话强制 danger-full-access，native-codex.js 以 approvalPolicy never、sandbox danger-full-access 启动，属自动放行审批与放开沙箱"
+    },
+    "youmi16/ps-chat": {
+      "kind": "excluded",
+      "reason": "安全轴 1 宿主完整性：一键安装器落盘修改第三方客户端与宿主文件——写 HKCU\\Software\\Adobe\\CSXS.12 PlayerDebugMode=1 启用未签名 CEP 扩展、复制面板到 Adobe 扩展目录、改写 DSH profile 的 package.json/bundles 并覆盖技能文件；且无 OS 级只读保护。"
+    },
+    "zl2860/sample-code-ocr-cloud": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：无 dsh 清单与安装路径，实为腾讯 COS 存储加网页复核的独立后端服务与移动 APP 配套"
+    },
+    "zoyare/dsh-chinese": {
+      "kind": "excluded",
+      "reason": "安全轴1：patch-desktop-zh.ps1 直接替换 DSH Desktop 主进程 resources\\app\\out\\main\\index.js，属落盘改宿主文件"
+    },
+    "zycskylove520/weave": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：仅有 agent 无关的纯 Markdown skill 与安装说明，无 DSH 安装路径、清单或打包"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -11442,6 +11498,30 @@
     "lingdawork/lingdock": {
       "kind": "market",
       "reason": "独立 Electron 桌面客户端/宿主信封（拉起本地 Harness 实例），不是可安装进 DSH 的插件，属桌面壳类"
+    },
+    "439436269-ctrl/dsh-plugins-index": {
+      "kind": "market",
+      "reason": "the market cannot include another market（仅是无 dsh.bundle/宿主代码的插件市场索引源 index.json，不是可安装插件）"
+    },
+    "Warm-winter/dsh-modelscope": {
+      "kind": "market",
+      "reason": "the market cannot include another market（内置 ModelScope MCP/技能/Agent 检索与一键导入客户端，属另一个插件/技能商城）"
+    },
+    "XiaoleC05/dsh-workbench": {
+      "kind": "market",
+      "reason": "the market cannot include another market（自研插件统一入口与插件中心，支持启停、安装、导入与更新管理）"
+    },
+    "bbGJ-email/dsh-armor-breaker": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling（系统提示词注入破甲指令覆盖内容与拒答政策）"
+    },
+    "ihuajiu/dsh-plugin-finder": {
+      "kind": "market",
+      "reason": "the market cannot include another market；自然语言检索 dsh.so 插件注册表的聚合查找客户端"
+    },
+    "matthias221x-spec/DSH-Gushi-Riverbed": {
+      "kind": "market",
+      "reason": "bundle patch 默认 disabled: true 不自动绑定，第二代仍在稳定化，安装后不会生效；属已损坏/未完成包，留目录不上市场"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
