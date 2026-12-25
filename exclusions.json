@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T17:39:08.941Z",
+  "generated_at": "2026-12-25T21:49:03.064Z",
   "count": 3000,
   "entries": {
     "01men/CDPP": {
@@ -4871,10 +4871,6 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — an Android native client app (fork of Hakunm/dsh-android-app) connecting via endpoint+token; no install path; follows dsh-Go precedent."
     },
-    "wet86y/voice-terminal": {
-      "kind": "excluded",
-      "reason": "Not a DSH plugin — a standalone Windows voice-agent desktop app (Tauri) that wraps DeepSeek Harness as its backend execution engine; the README states the project outgrew the plugin form and became an independent product, with no install path into DSH."
-    },
     "whaojie797-design/career-fit-cn": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a China job-market fit-scoring skill aimed at Claude Code/Codex/Cursor; no DSH install path."
@@ -7182,6 +7178,10 @@
     "zycskylove520/weave": {
       "kind": "excluded",
       "reason": "不是 DSH 插件：仅有 agent 无关的纯 Markdown skill 与安装说明，无 DSH 安装路径、清单或打包"
+    },
+    "wet86y/Asonai": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin — a standalone Windows voice-agent desktop app (Tauri) that wraps DeepSeek Harness as its backend execution engine; the README states the project outgrew the plugin form and became an independent product, with no install path into DSH."
     },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
@@ -11503,10 +11503,6 @@
       "kind": "market",
       "reason": "the market cannot include another market（仅是无 dsh.bundle/宿主代码的插件市场索引源 index.json，不是可安装插件）"
     },
-    "Warm-winter/dsh-modelscope": {
-      "kind": "market",
-      "reason": "the market cannot include another market（内置 ModelScope MCP/技能/Agent 检索与一键导入客户端，属另一个插件/技能商城）"
-    },
     "XiaoleC05/dsh-workbench": {
       "kind": "market",
       "reason": "the market cannot include another market（自研插件统一入口与插件中心，支持启停、安装、导入与更新管理）"
@@ -11522,6 +11518,10 @@
     "matthias221x-spec/DSH-Gushi-Riverbed": {
       "kind": "market",
       "reason": "bundle patch 默认 disabled: true 不自动绑定，第二代仍在稳定化，安装后不会生效；属已损坏/未完成包，留目录不上市场"
+    },
+    "Warm-winter/dsh-modelscope-hub": {
+      "kind": "market",
+      "reason": "the market cannot include another market（内置 ModelScope MCP/技能/Agent 检索与一键导入客户端，属另一个插件/技能商城）"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
