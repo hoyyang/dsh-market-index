@@ -1,41 +1,55 @@
 {
-  "generated_at": "2026-12-25T21:49:01.626Z",
-  "count": 5,
+  "generated_at": "2026-12-26T08:40:23.684Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "TheStreamCode/dsh-prompt-enhancer",
-      "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "Unofficial DeepSeek Harness plugin: rewrite the chat draft with the selected model and edit the system prompt",
-      "desc_prev": "Unofficial DeepSeek Harness plugin: enhance the chat draft with the selected model, edit or restore the system prompt, and pin a model from the Prompt Enhancer sidebar page."
+      "full_name": "mzhz666/dsh-plugin-lingxi",
+      "previous": "tool",
+      "current": "document",
+      "desc_now": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、每日自动签到与专家模式对话 +50；默认纯 HTTP 通道只要登录态不需要本机客户端。含每轮智点消耗显示与三条通道、多账号、模型测速、账号导出导入。⚠️ 使用前请读 README：复用 Cookie 调私有接口有被 WPS 风控封号的风险。",
+      "desc_prev": "把 WPS 灵犀接入 DeepSeek Harness：14 个真实模型、原生工具调用、每日自动签到"
+    },
+    {
+      "full_name": "syswonder/dsh-robonix-plugin",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Robonix plugin for DeepSeek Harness Desktop — MuJoCo + Filament GPU simulation, ready-to-use primitives/services, visual skill authoring, and live hardware debugging",
+      "desc_prev": "Develop Robonix robots in DeepSeek Harness with remote builds, deployment controls and live GPU simulation."
+    },
+    {
+      "full_name": "wjw1-Evan/dsh-provider-usage",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "DSH sidebar widget and standalone macOS panel for DeepSeek balance and OpenCode GO, Command Code, GLM, Kimi and MiniMax quotas.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "Feather1118/dsh-quick-awake",
+      "previous": "model",
+      "current": "web-ui",
+      "desc_now": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH) on Windows. Side-tab edge docking, short replies, answer modes, images, and last-turn token usage.",
+      "desc_prev": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH). Pick or create sessions, get short replies, drag it anywhere, and see last-turn token usage. Windows desktop."
     },
     {
       "full_name": "Pale-mist/dsh-carpool",
-      "previous": "memory",
-      "current": "model",
-      "desc_now": "DeepSeek Harness 插件「顺风车」：零感知能力心跳注入——你开口时，把久未提及的本地插件能力递一句给模型，防「忘了有」，省 token；附带 AI记（AI 给自己记备忘的受控通道）。运行时零模型调用。",
+      "previous": "model",
+      "current": "notify",
+      "desc_now": "顺风车 · 零感知能力心跳注入：让 AI 该想起来时想起来、该闭嘴时闭嘴。每对话独立提醒不串台、零后台零 token——区别于全量塞全局提示词的方案 | dsh-carpool: per-conversation capability heartbeat injection for DeepSeek Harness",
       "desc_prev": "DeepSeek Harness 插件「顺风车」：零感知能力心跳注入——你开口时，把久未提及的本地插件能力递一句给模型，防「忘了有」，省 token；附带 AI记（AI 给自己记备忘的受控通道）。运行时零模型调用。"
     },
     {
-      "full_name": "matthias221x-spec/DSH-Gushi-Riverbed",
-      "previous": "memory",
-      "current": "tool",
-      "desc_now": "Stops repeated context compaction from distorting long DeepSeek Harness (DSH) conversations: layered day-volumes (~8:1) bridged by an emotion-first overview, instead of summarizing a summary. 解决长对话反复压缩失真：日分册分层直压+总概衔接。",
-      "desc_prev": "Context rollover for DeepSeek Harness (DSH) instead of compaction: switch generations at ~680k tokens before information collapses, 200+50 two-tier window, hash-chain verified. 不用压缩防信息坍缩，长对话到约68万token换代。"
+      "full_name": "ScienceOE/dafeiyu-cinema",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "Solo-authored open-source DSH cinema plugin: eight video sites, five languages, Edge-first streaming. Personal project; external maintenance and pull requests are not accepted.",
+      "desc_prev": "Open-source DSH sidebar cinema plugin: eight video sites in your workspace, Edge-first streaming, adaptive 40/75 ms frame pacing, persistent encrypted sign-in."
     },
     {
-      "full_name": "Meliodas941-git/mhwilds-one-sentence-loadout",
-      "previous": "vision",
+      "full_name": "burnfallon-design/dsh-muse-sidechat",
+      "previous": "web-ui",
       "current": "tool",
-      "desc_now": "一句话配装：mhwilds-loadout-image-json Skill + WildsLoadoutsManager v4.9.2 Mod（MH Wilds 配装 JSON 生成与导入） / One-Sentence Loadout: Skill + WildsLoadoutsManager v4.9.2 Mod for Monster Hunter Wilds (generate and import loadout JSON).",
-      "desc_prev": "一句话配装：mhwilds-loadout-image-json Skill + WildsLoadoutsManager v4.9.2 Mod（MH Wilds 配装截图转 JSON 与导入）"
-    },
-    {
-      "full_name": "camik86/dsh-sound-notify",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "回合结束提示音：DSH 代理完成一轮工作时播放短提示音，可单独关闭子代理提示音并配置声音来源。",
-      "desc_prev": "???????:DSH ?????????????"
+      "desc_now": "Keep the main conversation and a side chat in view together on the same page, without switching back and forth between conversations in the workspace. Start blank or fork the current conversation, then search, pin, rename and archive.",
+      "desc_prev": "Muse-style side chats for DeepSeek Harness: a global drawer and right-sidebar tabs for blank or context-forked conversations with separate history."
     }
   ]
 }
