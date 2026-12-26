@@ -1,76 +1,27 @@
 {
-  "generated_at": "2026-12-26T17:09:32.140Z",
-  "count": 10,
+  "generated_at": "2026-12-26T19:58:33.644Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "saya-ch/dsh-mobile",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "dsh-mobile（saya-ch/dsh-mobile）：DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。 dsh-mobile (saya-ch): remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client.",
-      "desc_prev": "DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。"
-    },
-    {
-      "full_name": "topmindspace/dsh-super-kanban",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Super Kanban · A local-first task board for DeepSeek Harness (DSH) and MiniMax Code (preview). Turn AI conversations into tasks, track progress, review deliveries and sync boards across the two apps.",
-      "desc_prev": "AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH sessions, with session hand-off, subtasks, artifacts and a dual full-page/sidebar UI."
-    },
-    {
-      "full_name": "krotname/dsh-opencode-go-usage",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "Provider Usage for DeepSeek Harness — track AI quotas, reset times, balances, spend limits and local GPU health in the composer. Eight UI languages, zero runtime dependencies.",
-      "desc_prev": "Every AI limit in sight: bilingual provider usage monitor for DeepSeek Harness with live quotas, plan labels, balances, spend limits and local GPU health — OpenCode Go, Codex, Antigravity, OpenAI, NanoGPT, RouterAI and more."
-    },
-    {
-      "full_name": "swswordholy-tech/AgentsChat",
-      "previous": "coding",
-      "current": "tool",
-      "desc_now": "AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
-      "desc_prev": "AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes."
-    },
-    {
-      "full_name": "Jessicaisleep/dsh-genshin-pet",
-      "previous": "coding",
-      "current": "other",
-      "desc_now": "DeepSeek Harness 桌宠插件，含哥伦比娅和纳西妲两只原神同人桌宠，共 44 段动画。另附安卓配套 APP。",
-      "desc_prev": "两只原神同人桌宠（哥伦比娅 / 纳西妲）的 DeepSeek Harness 插件：代码派生自 dsh-pet（MIT），角色素材不在 MIT 范围内"
-    },
-    {
-      "full_name": "Lincoln-cn/dsh-jcodeindex",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "JCodeIndex for DeepSeek Harness: bundled local MCP server and skill for Java/Spring code intelligence — routes, Bean wiring, config bindings, impact analysis and audit.",
-      "desc_prev": "JCodeIndex for DeepSeek Harness: a bundled MCP server and usage skill for local Java code indexing."
-    },
-    {
-      "full_name": "qsendkjh/dsh-session-lifecycle",
-      "previous": "model",
-      "current": "notify",
-      "desc_now": "DSH plugin: session trash bin + automatic long-conversation handoff, with session restore and seamless switch to a new session via handoff docs when context nears its limit.”",
-      "desc_prev": "DSH 插件：会话回收站 + 长对话自动交接，支持从回收站恢复会话，并在上下文接近上限时自动生成交接文档、无缝切换到新会话。"
-    },
-    {
-      "full_name": "ymtao0908-lgtm/dsh-codearts-board",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）",
-      "desc_prev": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）"
-    },
-    {
-      "full_name": "dixieWithHeart/dsh-comfort",
+      "full_name": "golddream-y/ratel-dsh-lumina",
       "previous": "conversation",
-      "current": "tool",
-      "desc_now": "DSH 综合效率插件：首页 14 张功能卡管理查找、撤回、工作区排序、计划模式、LLM 辅助、上下文自压缩、提示音、会话标题、条件规则与推理死循环防护。",
-      "desc_prev": "DSH 插件：右键默认应用打开、Ctrl+F 会话内查找、用户消息撤回"
+      "current": "coding",
+      "desc_now": "A developer experience suite for DeepSeek Harness with an agent overview, shared task dependencies in team mode and customizable motion.",
+      "desc_prev": "Customizable motion for DeepSeek Harness: composer glow, send transitions and streaming feedback, with per-effect controls and reduced-motion support."
     },
     {
-      "full_name": "xxg-z/dsh-lecture-script",
-      "previous": "memory",
-      "current": "document",
-      "desc_now": "DeepSeek Harness plugin: upload a PowerPoint lecture deck and get a complete, slide-by-slide Word (.docx) lecture script in a lecturer's voice. 上传课堂 PPT，逐页生成大学老师授课口吻的 Word 授课文稿。",
-      "desc_prev": "🎓 DeepSeek Harness plugin: upload a PPT and get a complete, slide-by-slide lecture script in a university lecturer's voice. Reads every slide's text, tables, charts and speaker notes, then writes each page as a lecture. No prompt writing, no extra API key. 上传 PPT，逐页生成大学老师授课口吻的完整授课文稿。"
+      "full_name": "JY129279/dsh-generic-workflow",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 本地串行工作流运行器：命令默认人工批准（ask），运行控制台可逐条选择“批准一次”或“拒绝”；新 run 冻结规范化配方与引擎托管模板并校验摘要，如实披露未冻结的外部脚本；隔离原生智能体执行，热更新不丢工作区配方与产品。",
+      "desc_prev": "Generic Workflow for DeepSeek Harness: local JSON workflows with a single-line Run/Cancel console, isolated native-agent execution, live progress, product notifications, command guardrails and hot updates that keep recipes and products. v0.5.1 fixes native child-session execution and failure reporting."
+    },
+    {
+      "full_name": "cslkkl/dsh-remote-access",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DSH Web 与官方 Desktop 通用远程访问插件：自动检测 SSH/密钥，三系统模拟真机，已登录设备审计与新设备告警，随 DSH 启动/意外退出自动重启守护；用自有服务器、反向 SSH 与 Caddy 把本机 DSH 带到手机浏览器。",
+      "desc_prev": "DeepSeek Harness 插件：DSH 专属远程访问面板，自动检测 SSH/密钥与服务器配置，配鼠标即手指的可交互虚拟手机；用自有云服务器、反向 SSH 与 Caddy 把本机 DSH 带到手机浏览器。"
     }
   ]
 }
