@@ -1,55 +1,76 @@
 {
-  "generated_at": "2026-12-26T08:40:23.684Z",
-  "count": 7,
+  "generated_at": "2026-12-26T17:09:32.140Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "mzhz666/dsh-plugin-lingxi",
-      "previous": "tool",
-      "current": "document",
-      "desc_now": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、每日自动签到与专家模式对话 +50；默认纯 HTTP 通道只要登录态不需要本机客户端。含每轮智点消耗显示与三条通道、多账号、模型测速、账号导出导入。⚠️ 使用前请读 README：复用 Cookie 调私有接口有被 WPS 风控封号的风险。",
-      "desc_prev": "把 WPS 灵犀接入 DeepSeek Harness：14 个真实模型、原生工具调用、每日自动签到"
-    },
-    {
-      "full_name": "syswonder/dsh-robonix-plugin",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Robonix plugin for DeepSeek Harness Desktop — MuJoCo + Filament GPU simulation, ready-to-use primitives/services, visual skill authoring, and live hardware debugging",
-      "desc_prev": "Develop Robonix robots in DeepSeek Harness with remote builds, deployment controls and live GPU simulation."
-    },
-    {
-      "full_name": "wjw1-Evan/dsh-provider-usage",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "DSH sidebar widget and standalone macOS panel for DeepSeek balance and OpenCode GO, Command Code, GLM, Kimi and MiniMax quotas.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "Feather1118/dsh-quick-awake",
-      "previous": "model",
-      "current": "web-ui",
-      "desc_now": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH) on Windows. Side-tab edge docking, short replies, answer modes, images, and last-turn token usage.",
-      "desc_prev": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH). Pick or create sessions, get short replies, drag it anywhere, and see last-turn token usage. Windows desktop."
-    },
-    {
-      "full_name": "Pale-mist/dsh-carpool",
-      "previous": "model",
-      "current": "notify",
-      "desc_now": "顺风车 · 零感知能力心跳注入：让 AI 该想起来时想起来、该闭嘴时闭嘴。每对话独立提醒不串台、零后台零 token——区别于全量塞全局提示词的方案 | dsh-carpool: per-conversation capability heartbeat injection for DeepSeek Harness",
-      "desc_prev": "DeepSeek Harness 插件「顺风车」：零感知能力心跳注入——你开口时，把久未提及的本地插件能力递一句给模型，防「忘了有」，省 token；附带 AI记（AI 给自己记备忘的受控通道）。运行时零模型调用。"
-    },
-    {
-      "full_name": "ScienceOE/dafeiyu-cinema",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "Solo-authored open-source DSH cinema plugin: eight video sites, five languages, Edge-first streaming. Personal project; external maintenance and pull requests are not accepted.",
-      "desc_prev": "Open-source DSH sidebar cinema plugin: eight video sites in your workspace, Edge-first streaming, adaptive 40/75 ms frame pacing, persistent encrypted sign-in."
-    },
-    {
-      "full_name": "burnfallon-design/dsh-muse-sidechat",
+      "full_name": "saya-ch/dsh-mobile",
       "previous": "web-ui",
       "current": "tool",
-      "desc_now": "Keep the main conversation and a side chat in view together on the same page, without switching back and forth between conversations in the workspace. Start blank or fork the current conversation, then search, pin, rename and archive.",
-      "desc_prev": "Muse-style side chats for DeepSeek Harness: a global drawer and right-sidebar tabs for blank or context-forked conversations with separate history."
+      "desc_now": "dsh-mobile（saya-ch/dsh-mobile）：DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。 dsh-mobile (saya-ch): remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client.",
+      "desc_prev": "DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。"
+    },
+    {
+      "full_name": "topmindspace/dsh-super-kanban",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Super Kanban · A local-first task board for DeepSeek Harness (DSH) and MiniMax Code (preview). Turn AI conversations into tasks, track progress, review deliveries and sync boards across the two apps.",
+      "desc_prev": "AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH sessions, with session hand-off, subtasks, artifacts and a dual full-page/sidebar UI."
+    },
+    {
+      "full_name": "krotname/dsh-opencode-go-usage",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Provider Usage for DeepSeek Harness — track AI quotas, reset times, balances, spend limits and local GPU health in the composer. Eight UI languages, zero runtime dependencies.",
+      "desc_prev": "Every AI limit in sight: bilingual provider usage monitor for DeepSeek Harness with live quotas, plan labels, balances, spend limits and local GPU health — OpenCode Go, Codex, Antigravity, OpenAI, NanoGPT, RouterAI and more."
+    },
+    {
+      "full_name": "swswordholy-tech/AgentsChat",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
+      "desc_prev": "AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes."
+    },
+    {
+      "full_name": "Jessicaisleep/dsh-genshin-pet",
+      "previous": "coding",
+      "current": "other",
+      "desc_now": "DeepSeek Harness 桌宠插件，含哥伦比娅和纳西妲两只原神同人桌宠，共 44 段动画。另附安卓配套 APP。",
+      "desc_prev": "两只原神同人桌宠（哥伦比娅 / 纳西妲）的 DeepSeek Harness 插件：代码派生自 dsh-pet（MIT），角色素材不在 MIT 范围内"
+    },
+    {
+      "full_name": "Lincoln-cn/dsh-jcodeindex",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "JCodeIndex for DeepSeek Harness: bundled local MCP server and skill for Java/Spring code intelligence — routes, Bean wiring, config bindings, impact analysis and audit.",
+      "desc_prev": "JCodeIndex for DeepSeek Harness: a bundled MCP server and usage skill for local Java code indexing."
+    },
+    {
+      "full_name": "qsendkjh/dsh-session-lifecycle",
+      "previous": "model",
+      "current": "notify",
+      "desc_now": "DSH plugin: session trash bin + automatic long-conversation handoff, with session restore and seamless switch to a new session via handoff docs when context nears its limit.”",
+      "desc_prev": "DSH 插件：会话回收站 + 长对话自动交接，支持从回收站恢复会话，并在上下文接近上限时自动生成交接文档、无缝切换到新会话。"
+    },
+    {
+      "full_name": "ymtao0908-lgtm/dsh-codearts-board",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）",
+      "desc_prev": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）"
+    },
+    {
+      "full_name": "dixieWithHeart/dsh-comfort",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DSH 综合效率插件：首页 14 张功能卡管理查找、撤回、工作区排序、计划模式、LLM 辅助、上下文自压缩、提示音、会话标题、条件规则与推理死循环防护。",
+      "desc_prev": "DSH 插件：右键默认应用打开、Ctrl+F 会话内查找、用户消息撤回"
+    },
+    {
+      "full_name": "xxg-z/dsh-lecture-script",
+      "previous": "memory",
+      "current": "document",
+      "desc_now": "DeepSeek Harness plugin: upload a PowerPoint lecture deck and get a complete, slide-by-slide Word (.docx) lecture script in a lecturer's voice. 上传课堂 PPT，逐页生成大学老师授课口吻的 Word 授课文稿。",
+      "desc_prev": "🎓 DeepSeek Harness plugin: upload a PPT and get a complete, slide-by-slide lecture script in a university lecturer's voice. Reads every slide's text, tables, charts and speaker notes, then writes each page as a lecture. No prompt writing, no extra API key. 上传 PPT，逐页生成大学老师授课口吻的完整授课文稿。"
     }
   ]
 }
