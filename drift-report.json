@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-26T19:58:33.644Z",
-  "count": 3,
+  "generated_at": "2026-12-26T23:48:57.854Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "golddream-y/ratel-dsh-lumina",
-      "previous": "conversation",
-      "current": "coding",
-      "desc_now": "A developer experience suite for DeepSeek Harness with an agent overview, shared task dependencies in team mode and customizable motion.",
-      "desc_prev": "Customizable motion for DeepSeek Harness: composer glow, send transitions and streaming feedback, with per-effect controls and reduced-motion support."
-    },
-    {
-      "full_name": "JY129279/dsh-generic-workflow",
-      "previous": "tool",
-      "current": "model",
-      "desc_now": "DeepSeek Harness 本地串行工作流运行器：命令默认人工批准（ask），运行控制台可逐条选择“批准一次”或“拒绝”；新 run 冻结规范化配方与引擎托管模板并校验摘要，如实披露未冻结的外部脚本；隔离原生智能体执行，热更新不丢工作区配方与产品。",
-      "desc_prev": "Generic Workflow for DeepSeek Harness: local JSON workflows with a single-line Run/Cancel console, isolated native-agent execution, live progress, product notifications, command guardrails and hot updates that keep recipes and products. v0.5.1 fixes native child-session execution and failure reporting."
-    },
-    {
-      "full_name": "cslkkl/dsh-remote-access",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "DSH Web 与官方 Desktop 通用远程访问插件：自动检测 SSH/密钥，三系统模拟真机，已登录设备审计与新设备告警，随 DSH 启动/意外退出自动重启守护；用自有服务器、反向 SSH 与 Caddy 把本机 DSH 带到手机浏览器。",
-      "desc_prev": "DeepSeek Harness 插件：DSH 专属远程访问面板，自动检测 SSH/密钥与服务器配置，配鼠标即手指的可交互虚拟手机；用自有云服务器、反向 SSH 与 Caddy 把本机 DSH 带到手机浏览器。"
+      "full_name": "EiffelBS/dsh-plugin-ideas-manager",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "Idea backlog and kanban board inside the DeepSeek Harness Web GUI: capture ideas anywhere, triage and prioritize them, then launch AI agents to execute them — optionally mirrored as TaskBoard cards.",
+      "desc_prev": "Capture ideas, anywhere: the Ideas manager brings an idea backlog straight into the DSH Web GUI."
     }
   ]
 }
