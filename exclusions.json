@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T02:50:55.122Z",
+  "generated_at": "2026-12-27T10:16:42.503Z",
   "count": 3025,
   "entries": {
     "01men/CDPP": {
@@ -10167,10 +10167,6 @@
       "kind": "leaderboard",
       "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 预存通用 Swift CLI/MCP 项目（1 星），docs/DEEPSEEK_HARNESS.md 提供真实 dsh-plugin bundle 安装路径"
     },
-    "quseit-ai/dsh-bundle-qbuilder": {
-      "kind": "market",
-      "reason": "Built-in Quseit skill store that packages, sells and installs skills from a remote SaaS catalog — the market cannot include another market."
-    },
     "qzhqzh/dsh-quickstart": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10907,10 +10903,6 @@
       "kind": "market",
       "reason": "A skill panel with one-click skill-install flows (GitHub / ZIP / SKILL.md URLs) — the market cannot include another market; stays in the catalog, kept off the star board and the downstream market."
     },
-    "vecnode/vn-code": {
-      "kind": "market",
-      "reason": "Excluded from the downstream market: a desktop client/shell/launcher or local DSH deployment launcher, including any companion bundles. Stays in the catalog."
-    },
     "Very12345/dsh-skill-manager": {
       "kind": "market",
       "reason": "A skill store / multi-source skill installer; the market cannot include another market"
@@ -11622,6 +11614,14 @@
     "zz12hui/dsh-radar": {
       "kind": "market",
       "reason": "A plugin/skill directory and navigation center inside DSH — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "quseit-ai/dsh-qbuilder-bundle": {
+      "kind": "market",
+      "reason": "Built-in Quseit skill store that packages, sells and installs skills from a remote SaaS catalog — the market cannot include another market."
+    },
+    "vecnode/dsh-ade": {
+      "kind": "market",
+      "reason": "Excluded from the downstream market: a desktop client/shell/launcher or local DSH deployment launcher, including any companion bundles. Stays in the catalog."
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",
