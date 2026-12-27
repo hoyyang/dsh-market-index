@@ -1,55 +1,13 @@
 {
-  "generated_at": "2026-12-27T17:19:52.181Z",
-  "count": 7,
+  "generated_at": "2026-12-27T21:46:51.496Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "thePlannerIvan/planners-form",
-      "previous": "coding",
-      "current": "tool",
-      "desc_now": "在 DeepSeek Harness 设置中勾选 Skill，安装并更新所需的配套工具。",
-      "desc_prev": "Planner's Desk 一键安装器（DSH 插件）：勾选安装与更新整套 Skill、自动准备 Python/Chromium 运行环境与诊断修复"
-    },
-    {
-      "full_name": "RayW999/dsh-my-prompt",
-      "previous": "tool",
-      "current": "resource",
-      "desc_now": "Local-first prompt workspace for DeepSeek Harness: query-syntax history search with field scopes, duplicate-prompt merging with every occurrence kept, one saved collection, curated Chinese prompt packs, and composer prompt optimization.",
-      "desc_prev": "A private prompt archive for DeepSeek Harness: search, browse, copy and organize every prompt across your DSH sessions."
-    },
-    {
-      "full_name": "ammife/dsh-session-progress-plugin",
-      "previous": "conversation",
-      "current": "web-ui",
-      "desc_now": "DSH 会话进度插件（非官方社区插件）：只读真实会话事件，在对话页展示本轮进度、阶段、预计完成时刻、遥测、健康信号与子智能体进度，支持暂停/终止/继续和错误诊断；内置 11 套低亮主题与全局字号/字重设置，适配 DSH 0.3.0-rc.5 与 0.4.0-rc.1。",
-      "desc_prev": "非DSH官方会话插件"
-    },
-    {
-      "full_name": "outsmall/dsh-plugin-xc-compliance",
-      "previous": "notify",
-      "current": "tool",
-      "desc_now": "Free EU Product Compliance Check by Xiaochu Compliance. Check GPSR, CE, RoHS, EMC, LVD and RED questions early. Seven read-only MCP tools cover product screening, EU law, Safety Gate, documents and fee estimates. Web checks need no login or uploads. DeepSeek and Kimi research plugins remain available.",
-      "desc_prev": "Free EU Product Compliance Check by Xiaochu Compliance · 免费欧盟产品合规检查 · 霄楚合规。Free web precheck, no login or uploads. GPSR research for DeepSeek Harness and Kimi. Search EUR-Lex for EU Responsible Person rules and Safety Gate for historical product alerts with two read-only MCP tools. Model access uses your account. 欧盟产品合规检索，查欧代义务、上架条款及历史安全通报。"
-    },
-    {
-      "full_name": "Mknecar/dsh_HUDV1.0.0",
-      "previous": "coding",
-      "current": "web-ui",
-      "desc_now": "现在按回车贵不贵？DeepSeek Harness Web 的小鲸鱼帮你看峰谷时段、模型和工具调用。单价仅供参考。",
-      "desc_prev": "让小鲸鱼帮我看看，现在按回车是不是有点贵？给 DeepSeek Harness Web 做了个悬浮面板，右边站着鲸鱼女仆，左边一排 24 个格子，橙色是波峰，绿色是波谷。用的什么模型、刚调了哪个工具、这个会话开过几个子 Agent，抬眼就能看到。挡住代码了就拎着顶栏挪个窝，或者缩成一小条。内置单价仅供参考。"
-    },
-    {
-      "full_name": "cslkkl/dsh-remote-access",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "dsh-remote-station（源码仓库 dsh-remote-access）：DSH Web 与官方 Desktop 通用远程访问插件，自动检测、三系统模拟真机、登录设备与失败尝试审计、Caddy 加固、自启动与守护重启。",
-      "desc_prev": "DSH Web 与官方 Desktop 通用远程访问插件：自动检测 SSH/密钥，三系统模拟真机，已登录设备与失败登录审计、可信/忘记/保留期，随 DSH 启动/意外退出自动重启守护；用自有服务器、反向 SSH 与 Caddy 把本机 DSH 带到手机浏览器。"
-    },
-    {
-      "full_name": "okamoto53515606/secure-ec-harness",
-      "previous": "other",
-      "current": "resource",
-      "desc_now": "AI-operated guest-checkout shop template: AWS CDK, Stripe Checkout, Aurora DSQL and dsh skills for storefront, catalog, orders, shipping and incidents.",
-      "desc_prev": null
+      "full_name": "BEIR-Lab/dsh-claude-style-workspace",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "DeepSeek Harness 的右侧栏，也可以顺手又好看的Claude 风格工作台。",
+      "desc_prev": "DeepSeek Harness 的右侧栏，也可以顺手又好看。Claude 风格工作台，由 BEIR-Lab 自己设计维护。"
     }
   ]
 }
