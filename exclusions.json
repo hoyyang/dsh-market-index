@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T23:48:59.653Z",
-  "count": 3021,
+  "generated_at": "2026-12-27T02:50:55.122Z",
+  "count": 3025,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -7231,6 +7231,42 @@
       "kind": "excluded",
       "reason": "Host-integrity axis 1: hooks llm/stream and rewrites the model stream to switch fallback routes inside the same turn."
     },
+    "jiawood2006/construction-project-management": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Agent Skill (SKILL.md only), no DSH plugin or bundle"
+    },
+    "jiawood2006/de-ai-writer": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Agent Skill (SKILL.md + Python scripts), no DSH plugin or bundle"
+    },
+    "jiawood2006/doc-ocr": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Agent Skill (SKILL.md + Python scripts), no DSH plugin or bundle"
+    },
+    "jiawood2006/ecommerce-material-studio": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Agent Skill (SKILL.md + Python scripts), no DSH plugin or bundle"
+    },
+    "jiawood2006/video-to-text": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Agent Skill (SKILL.md + Python scripts), no DSH plugin or bundle"
+    },
+    "Islamify-ai/islamify-deepseek-plugin": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: remote HTTP MCP configuration (.mcp.json) and SKILL.md only"
+    },
+    "janosseaworthy466/dsh-diagram": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: empty placeholder repository with no plugin code or manifest"
+    },
+    "jeremytenjo/dsh-plugin-infinite-split-tabs": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: raw git source patch against deepseek-harness host source code"
+    },
+    "joe214214/harness-upgrade": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: custom fork/distribution of deepseek-harness with standalone dsh-mm launcher and setup scripts"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -8978,26 +9014,6 @@
     "jianjianzhu/dsh-harness-ui": {
       "kind": "market",
       "reason": "Includes a built-in plugin marketplace (browses the dsh-plugin topic) — the market cannot include another market; stays in the catalog, kept off the star board and the downstream market."
-    },
-    "jiawood2006/construction-project-management": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). hermes-skills 系列纯提示词技能，真 SKILL.md，面向 50+ 宿主的通用技能；0 星"
-    },
-    "jiawood2006/de-ai-writer": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 通用 Agent 技能带真实改写脚本（stdlib Python），Claude/Hermes 多宿主安装；0 星"
-    },
-    "jiawood2006/doc-ocr": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 通用技能带真实 OCR 脚本，文件不出本机；无 DSH 专属构建；0 星"
-    },
-    "jiawood2006/ecommerce-material-studio": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 通用技能带真实图像流水线脚本（Pillow/numpy）；无 DSH 专属构建；0 星"
-    },
-    "jiawood2006/video-to-text": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 通用技能带真实脚本（faster-whisper）；无 DSH 专属构建；0 星"
     },
     "jiefing/HDSL": {
       "kind": "market",

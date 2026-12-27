@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T23:48:57.854Z",
+  "generated_at": "2026-12-27T02:50:53.063Z",
   "count": 1,
   "items": [
     {
-      "full_name": "EiffelBS/dsh-plugin-ideas-manager",
-      "previous": "other",
-      "current": "memory",
-      "desc_now": "Idea backlog and kanban board inside the DeepSeek Harness Web GUI: capture ideas anywhere, triage and prioritize them, then launch AI agents to execute them — optionally mirrored as TaskBoard cards.",
-      "desc_prev": "Capture ideas, anywhere: the Ideas manager brings an idea backlog straight into the DSH Web GUI."
+      "full_name": "chengyayu/dsh-cutdesk",
+      "previous": "web-ui",
+      "current": "agent",
+      "desc_now": "成片工坊 Cutdesk：DSH AI 视频工作台，支持可编辑分镜、参考拆解、MiniMax/万相、多版生成与本机导出 · Open-source AI video workbench for DeepSeek Harness",
+      "desc_prev": "DSH 插件：一句话到短视频。作品由有序片段组成，参考视频可拆成分镜；多服务商多模型、按秒估价、末帧续拍，侧边栏面板 + 智能体工具。"
     }
   ]
 }
