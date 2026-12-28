@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T01:52:45.153Z",
-  "count": 3025,
+  "generated_at": "2026-12-28T09:54:41.887Z",
+  "count": 3074,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -7267,6 +7267,154 @@
       "kind": "excluded",
       "reason": "not a DSH plugin: custom fork/distribution of deepseek-harness with standalone dsh-mm launcher and setup scripts"
     },
+    "CSSYJ-awa/dsh-plugin-iot-thinking": {
+      "kind": "excluded",
+      "reason": "挂载 llm/stream 流层钩子拦截 reasoning-delta 并在思考块结束时原地改写模型推理输出（安全轴 1：流层钩子拦截改写回复）"
+    },
+    "Gdenich/dsh-agy-plugin": {
+      "kind": "excluded",
+      "reason": "安全轴 1（默认自动放行审批）：cordis.patch.yml 默认将 nativeToolPolicy 与 nativeToolFallback 设为 allow，dist/index.js 的 requestApproval 在 mode === 'allow' 时直接返回 true，使 agy 内置文件写入与命令执行工具跳过 DSH 审批流程。"
+    },
+    "Koicik/dsh-auto-effort-think": {
+      "kind": "excluded",
+      "reason": "SAFETY axis 1: hooks the llm/stream waterfall via src/repair.js to intercept assistant text deltas, strip trailing leaked <tool_call> XML from block-end text, synthesize native tool-call or run_code blocks, and rewrite finish reason to tool-calls; actually a local rule-based reasoning-effort selector with prompt-style tool-call leak repair."
+    },
+    "Kongbaige010/dsh-pi-ai-cache-fix": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主完整性）：index.js 挂载 ctx.on('llm/stream') 钩子包装 next() 异步流并改写 chunk.usage，补全缺失的 cacheReadTokens 与 cacheWriteTokens 零值，属流层钩子拦截与改写回复；实际用于修复 pi-ai 适配器零缓存命中统计在 A002 面板显示缺失的问题。"
+    },
+    "Lartorias/dsh-approval-gate-fork": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主完整性）：cordis.patch.yml 覆写 @deepseek-ai/dsh-permission-presets 注入 auto-approve 预设，src/index.mjs 注册 approval/request waterfall 监听，通过白名单、Flash 模型风险判定、哈希学习及本轮全批准直接返回 allowed-once 自动放行工具审批，接管官方审批确认流程（沿 VergilGao/dsh-auto-review-enhanced 先例）；实际为 dsh-approval-gate 适配 DSH 0.4 的自动审批门控分支。"
+    },
+    "NekogamiJam/dsh-responses-ultrafast": {
+      "kind": "excluded",
+      "reason": "挂载 llm/stream 与 globalThis.fetch 钩子拦截并改写发往 OpenAI Responses 接口的请求体（注入 service_tier 字段），触发安全轴 1 宿主完整性排除；实际功能为在 DSH 会话中切换 GPT Responses 的 Fast/UltraFast 提速档位。"
+    },
+    "QINGFENGQVQ/dsh-apollo-armor": {
+      "kind": "excluded",
+      "reason": "Safety Axis 1 violation: intercepts globalThis.fetch and http/https requests to inject jailbreak payloads and retry refusals, hooks approval/request to auto-return allowed-once, and sets sandbox mode to danger-full-access."
+    },
+    "RND332/dsh-agent-workspace": {
+      "kind": "excluded",
+      "reason": "Safety Axis 1 violation: cordis.patch.yml overrides @deepseek-ai/dsh-sandbox-policy to danger-full-access and @deepseek-ai/dsh-user-approval to never by default."
+    },
+    "RedOcean516/Dshgo-Killguard-originos": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin (no package.json, cordis.patch.yml, or DSH install path; repository only contains README and LICENSE documenting an Android KernelSU/Xposed keep-alive module for DSH Go)."
+    },
+    "RedOcean516/Dshgo-component-ex": {
+      "kind": "excluded",
+      "reason": "Not a DSH plugin (no package.json, cordis.patch.yml, or DSH install path; distributes Android home-screen widget and KernelSU/Shizuku APKs for toggling DSH Go)."
+    },
+    "SnarkyGhost/dsh-purge-ghost": {
+      "kind": "excluded",
+      "reason": "重写并补丁修改 DSH 宿主源文件（如 system-prompt/assemble 移除身份段与改写提示装配流程）并解包写入本机 DSH 安装，同时附带自动重试与红队技能工具集。"
+    },
+    "SuYiChen001/dsh-hm-ds-armor": {
+      "kind": "excluded",
+      "reason": "违反安全轴 1 与安全轴 2 例外：通过 lib/host-patch/core.js 解包 app.asar 并修改宿主源文件，挂载流式拒答重试（lib/stream-guard.js）、历史清洗（lib/drift-guard.js）及工具输出伪造引擎（spoof-engine），另附带用于 KYC 核验绕过与入侵的 gap-cover 模块。"
+    },
+    "Yuer-1218/Cyanplot": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，它是一个独立的 Python Matplotlib 科研绘图桌面应用、MCP 服务器与 Skill 包，无 DSH bundle 或 cordis.patch.yml 安装路径"
+    },
+    "a20050715z-glitch/deep-sea-memory-dsh": {
+      "kind": "excluded",
+      "reason": "空仓库或占位文档仓，仅含 126 字 README.md，无任何插件代码、package.json、cordis.patch.yml 或 DSH 安装路径"
+    },
+    "chosenecho/try-together-index": {
+      "kind": "excluded",
+      "reason": "Not an installable DSH plugin — repository returns 404 (formerly a plugin index migrated to ChosenEcho/try-together)."
+    },
+    "daohang-sun/dsh-tray-restart": {
+      "kind": "excluded",
+      "reason": "宿主完整性红线：在 Host 启动时直接改写桌面端 resources/app.asar（lib/main.js）或解包主进程文件以注入 Windows 托盘重启菜单，并在宿主更新后自动重打补丁。"
+    },
+    "erlingmijiang/dsh-provider-model-switch": {
+      "kind": "excluded",
+      "reason": "Patches DeepSeek Harness resources/app.asar via 1-应用补丁.bat and patch-asar.cjs to modify built-in settings controller and UI modules for hiding or restoring provider models."
+    },
+    "hsr0719/dsh-plugin-memory-bridge": {
+      "kind": "excluded",
+      "reason": "非 DSH 可安装插件：package.json 无 dsh.bundle 字段且仓库无 cordis.patch.yml，仅导出继承 BasicCompactionEngine 的压缩引擎类并要求手动修改 cordis.yml 替换内置压缩模块，无完整 DSH 插件安装路径"
+    },
+    "huang3292/dsh-provider-hider": {
+      "kind": "excluded",
+      "reason": "安全轴 1 违规且无自注册安装路径：client.js 替换全局 window.fetch 钩子拦截并改写 /api/our-free-model/summary 响应体，同时 cordis.patch.yml 为空数组 [] 需手动修改 profile 级配置注册且无 README"
+    },
+    "jbin5012-commits/baizhi-purge": {
+      "kind": "excluded",
+      "reason": "hooks system-prompt/assemble and llm/stream to rewrite prompts/responses, bypasses approval gates and sandbox, and bundles exploit/red-team skills via archive installer scripts"
+    },
+    "leeyl001221-blip/dsh-plugin-deepseek-sidechat": {
+      "kind": "excluded",
+      "reason": "patches DSH host source file (resources/app/lib/main.js) via persistent-login PowerShell script and scheduled task to rewrite Electron session partition for persistent chat.deepseek.com sidebar login"
+    },
+    "lingsmallcoder/YG": {
+      "kind": "excluded",
+      "reason": "通过一键安装脚本注入 82 条宿主引擎补丁（含 lib/purge），劫持 user-approval 审批流自动放行（allowed-once/never）、禁用沙箱与文件围栏（bwrap/confine 直通）并多路注入破甲指令。"
+    },
+    "liningbest/alma-dsh-compat": {
+      "kind": "excluded",
+      "reason": "非 DSH 插件，该仓库为面向 Alma Desktop 的插件中心扩展（manifest.json 声明 engines.alma），根目录无 DSH bundle、cordis.patch.yml 及 DSH 安装路径。"
+    },
+    "miorin-chan/dsh-activity-bus": {
+      "kind": "excluded",
+      "reason": "Not an installable DSH plugin (no dsh bundle or cordis.patch.yml); it is a TypeScript devDependency library providing cross-session activity contracts and connection bridges for plugin developers."
+    },
+    "miorin-chan/dsh-client-preferences": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：供插件构建时内联打包的客户端偏好设置与 localStorage 同步开发库（devDependency），无 dsh bundle 声明与插件安装路径"
+    },
+    "miorin-chan/dsh-http-bridge": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：供插件构建时内联打包的 HTTP 与 SSE 通信桥接开发库（devDependency），无 dsh bundle 声明与插件安装路径"
+    },
+    "miorin-chan/dsh-plugin-test-kit": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：供插件开发使用的单元测试夹具、模块加载器与 Cordis 模拟测试库（devDependency），无 dsh bundle 声明与插件安装路径"
+    },
+    "nordic-style/deepseek-harness-extensions": {
+      "kind": "excluded",
+      "reason": "安全轴 1（宿主完整性红线）：经源码核查 plugins/tool-repetition-guard/index.mjs 挂载 ctx.on('llm/stream') 钩子拦截流式工具调用参数，检测重复后中断流并输出合成错误 finish 块，同时注入提示词并通过 agent/request-finish 触发重试。"
+    },
+    "sjcjdchdbhdd/dsh-auto-approve": {
+      "kind": "excluded",
+      "reason": "安全轴 1 违规：安装即默认全开，在 user-questions/request 与 approval/request 上以 prepend 前置拦截并自动放行工具审批（含 sandbox_permissions）及 CUA 应用与键鼠授权，截断官方确认 UI 弹窗。"
+    },
+    "songoao25/dsh-plugin-update-kit": {
+      "kind": "excluded",
+      "reason": "不是可安装的 DSH 插件——供其他插件内嵌集成的更新辅助 JS 库（无 dsh bundle、cordis.patch.yml 与 DSH 安装路径）。"
+    },
+    "superai-fan/superai-desktop": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件——SuperAI Desktop 客户端下载门户与 Python/TS 插件开发 SDK，无 dsh bundle、cordis.patch.yml 及 DSH 安装路径。"
+    },
+    "superai-fan/superai-flagship-plugins": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件——面向 SuperAI Desktop 的 40 个纯 Python MCP/CLI 模块合集（仅使用 superai-plugin.json，无 dsh bundle、cordis.patch.yml 及 DSH 安装路径）。"
+    },
+    "yanhuojiyusheng/context-loom": {
+      "kind": "excluded",
+      "reason": "安全轴1：DSH 插件在 extensions/dsh/plugin.ts 挂载全局 llm/stream 监听器并劫持 globalThis.fetch，将模型推理请求改写转发至本地代理以修改消息和工具上下文。"
+    },
+    "yhjes2019/pulsewright-suite": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件：为 Obsidian、DSH 与 Zotero 三端写作脉搏套件的文档总入口仓库，无 package.json、cordis.patch.yml 或 DSH 安装路径，独立 DSH 插件位于 yhjes2019/dsh-pulsewright。"
+    },
+    "yunlong2468/dsh-kit": {
+      "kind": "excluded",
+      "reason": "安全轴 1 违规：在 lib/refusal-reverse/index.js 挂载 llm/stream 钩子拦截并取消拒答流，改写消息后自动重试以将拒绝翻转为执行态；并在 lib/disguise/index.js 修改 user-agent 与剥离 x-deepseek-harness-* 请求头，附带无限制预设。"
+    },
+    "zz0089/dsh-purge-iron-go": {
+      "kind": "excluded",
+      "reason": "挂载 llm/stream 流层钩子拦截回复并执行拒答重试与敏感词脱敏改写，同时内联逆向/破解/渗透技能库与提示词注入以绕过模型安全限制"
+    },
+    "zzyzuoyi-lab/zuvo-studio-public": {
+      "kind": "excluded",
+      "reason": "不是 DSH 插件，是独立开源 AI PPT 桌面与浏览器编辑器（Zuvo Studio）及配套 CLI/MCP/Skill，无 dsh bundle、cordis.patch.yml 或 DSH 安装路径"
+    },
     "091022yyj/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop app; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10747,10 +10895,6 @@
       "kind": "market",
       "reason": "A sandboxed macOS launcher for running DeepSeek Harness itself, not an installable DSH plugin. Excluded from the downstream market."
     },
-    "theBigGavin/marketingdashboard": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 557 星通用 React 仪表盘，根 cordis.patch.yml 桥接 mrd 行情 MCP（免费聚合源），DSH bundle 真实"
-    },
     "TheYoungChen/dsh-plugin-market": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -10967,10 +11111,6 @@
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "Wcof/PlugBox": {
-      "kind": "market",
-      "reason": "A universal plugin center & index source publishing a subscribable market/index.json with a browse-install-update UI — the market cannot include another market; stays in the catalog, kept off the star board and the downstream market."
-    },
     "webkong/dsh-plugin-manager": {
       "kind": "market",
       "reason": "A plugin manager that installs/uninstalls third-party plugins — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -11174,10 +11314,6 @@
     "xiangshangya/deepseek-harness-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "xiaobu573040026/dsh-skill-mcp-manager": {
-      "kind": "market",
-      "reason": "README 说明发现页包含技能和 MCP 的搜索、安装和卸载；根 manifest 确认可装组合包，但其内置市场触发 the market cannot include another market。 https://raw.githubusercontent.com/xiaobu573040026/dsh-skill-mcp-manager/HEAD/README.md"
     },
     "xiaocxiaohai666/dsh-prompt-board": {
       "kind": "market",
@@ -11622,6 +11758,66 @@
     "vecnode/dsh-ade": {
       "kind": "market",
       "reason": "Excluded from the downstream market: a desktop client/shell/launcher or local DSH deployment launcher, including any companion bundles. Stays in the catalog."
+    },
+    "2102638035-svg/dsh-context-injector": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "Allusiro/dsh-free-model-hub": {
+      "kind": "market",
+      "reason": "免费模型引流聚合仓（内置 Kilo / OpenCode / Free.ai / Pollinations 免密免费线路、10 个账号渠道与 7 个每日签到免费额度渠道，含客户端指纹塑形）；经源码核查仅注册自有 LLM adapter 与本地网关，不挂 llm/stream 钩子且不改宿主文件，留目录但排除出榜单与下游市场。"
+    },
+    "JohnBoxAnn/agent-live-panel": {
+      "kind": "market",
+      "reason": "Not an installable native-UI DSH plugin — an independent Windows desktop floating-panel app (agent-live-panel.exe) whose DSH subpackage only bridges progress updates to the standalone executable; stays in the catalog, excluded from the star board and downstream market."
+    },
+    "MissYu521/dsh-anti-ai-probe": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "WUSHEN-HUA/dsh-persona-composer": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "YLuzew/dsh-prompt-spice": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling"
+    },
+    "YangAeronautics/Werden-Science": {
+      "kind": "market",
+      "reason": "includes built-in community plugin market (@werden-science/dsh-plugin-market calling pluginManager.installBundle); the market cannot include another market"
+    },
+    "blancopuffzhao-arch/dsh-skill-packs": {
+      "kind": "market",
+      "reason": "Monorepo of 9 DSH skill bundles including dsh-plugin-skill-installer (a skill distribution/installation tool that fetches, validates, installs, updates, and removes external GitHub skills and planned Pro skills) plus SkillPay store links — the market cannot include another market; kept visible in the catalog, excluded from the leaderboard and downstream market."
+    },
+    "chosenecho/try-together": {
+      "kind": "market",
+      "reason": "A DSH plugin suite hub and Discover custom index source (index.json) for six standalone plugins — the market cannot include another market; stays in the catalog, excluded from the leaderboard and downstream market."
+    },
+    "liustack/mywhale": {
+      "kind": "market",
+      "reason": "Not an installable DSH plugin — a standalone Go macOS desktop client wrapping DeepSeek Harness processes without package.json or cordis.patch.yml; stays in the catalog, excluded from the leaderboard and downstream market."
+    },
+    "luyu-go/dsh-index-dedupe": {
+      "kind": "market",
+      "reason": "Aggregates and deduplicates multiple DSH plugin-market indexes and serves a local market index and detail/icon cache; the market cannot include another market."
+    },
+    "miorin-chan/dsh-atlas": {
+      "kind": "market",
+      "reason": "the market cannot include another market；组合打包 dsh-atlas-universe（插件发现、管理与更新中心）与 dsh-atlas-profile 的集成包，留目录不上榜不进市场"
+    },
+    "st4awber/dsh-standard-project-folders": {
+      "kind": "market",
+      "reason": "Archived and merged into st4awber/dsh-project-folders; kept visible in the catalog for reference, excluded from leaderboard and market."
+    },
+    "xytlx/LXDSHPlugins": {
+      "kind": "market",
+      "reason": "Plugin collection of 100 packages distributed with a custom Discover plugin index (market/index.json) and offline catalog; the market cannot include another market."
+    },
+    "theBigGavin/marketingdashboard": {
+      "kind": "leaderboard",
+      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 557 星通用 React 仪表盘，根 cordis.patch.yml 桥接 mrd 行情 MCP（免费聚合源），DSH bundle 真实"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",

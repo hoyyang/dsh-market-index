@@ -1,20 +1,83 @@
 {
-  "generated_at": "2026-12-28T01:52:42.867Z",
-  "count": 2,
+  "generated_at": "2026-12-28T09:54:39.966Z",
+  "count": 11,
   "items": [
     {
-      "full_name": "erkanguven/dsh-session-wipe",
-      "previous": "other",
-      "current": "memory",
-      "desc_now": "DSH 0.4 session manager & permanent delete plugin: daily view, pins, tags, notes, native search, Markdown export & batch wipe",
-      "desc_prev": "DSH plugin: permanently delete sessions with preview, crash-safe quarantine and path-fenced cleanup"
+      "full_name": "DanMo661/dsh-visor",
+      "previous": "web-ui",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 极光驾驶舱与 ZCode 工作流工作台：实时 TPS/花费/上下文 HUD + 可复用多智能体工作流(/workflow)，零依赖开箱即用 | Aurora Cockpit HUD & ZCode-style workflows for DeepSeek Harness",
+      "desc_prev": "DSH Visor — DeepSeek Harness 一体化工作流、界面与实时状态增强：ZCode 风格已保存工作流中心与运行卡(/workflow)、极光 TPS/缓存/花费/上下文告警、双栏模型与思考滑杆、子智能体胶囊、GLM 额度双环与权限配色 | ZCode-style workflows, composer controls & live telemetry HUD for DeepSeek Harness"
     },
     {
-      "full_name": "miaoyuanxyz/dsh-myxyz",
+      "full_name": "Missher12/Missher-DSH-Output-Renderer",
+      "previous": "resource",
+      "current": "conversation",
+      "desc_now": "输出外观 · 自定义回复布局、流式渲染和动效。支持 DSH 0.4.0-rc.1，兼容 0.3.0-rc.4。",
+      "desc_prev": "Independent Missher plugin: current source, installable bundle and documentation."
+    },
+    {
+      "full_name": "DrizzleGig/agent-rolecast",
+      "previous": "web-ui",
+      "current": "vision",
+      "desc_now": "Plan Codex and DSH tasks, review file access and estimated usage, then compare revisions and verify results locally. 分配 Agent 任务，逐项确认权限，按改动验收返工稿。",
+      "desc_prev": "Local review panel for Codex and DSH. Approve tasks individually, preview which approvals an edit affects, and check usage by run ID. 逐项核对分工、交接权限和用量。"
+    },
+    {
+      "full_name": "ChingLQasim/drycommit",
       "previous": "other",
-      "current": "memory",
-      "desc_now": "Daily wins for DeepSeek Harness: friendly sound cues, one-click Restart in the avatar menu, headless-first browser habits in the starter memory, memory that sticks (send 4), a first-run letter, and a GitHub-only proxy on Windows.",
-      "desc_prev": null
+      "current": "agent",
+      "desc_now": "Two-Phase Action Rehearsal & Blast-Radius Control Engine for AI Agents",
+      "desc_prev": "Two-Phase Action Rehearsal & Blast-Radius Control Engine for AI Agents"
+    },
+    {
+      "full_name": "qingweimahuadong/dsh-approval-brief",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front.",
+      "desc_prev": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front."
+    },
+    {
+      "full_name": "zyc-joyson/dsh-session-board",
+      "previous": "conversation",
+      "current": "notify",
+      "desc_now": "DeepSeek Harness 插件：会话白板。按轮次折叠/复原（模型看不到某几轮、界面照旧）、从任意轮次分叉、按轮导出脱敏交接包并投递到已有或新建会话；另有任务清单总结与工作区迁移。Hide turns from the model, fork at any turn, export & deliver handoff packs.",
+      "desc_prev": "DeepSeek Harness 插件：会话白板 / 轮次折叠 / 工作区迁移 / 交接包导出"
+    },
+    {
+      "full_name": "WoodMind/dsh-daily-journal",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "A categorized daily report plugin for DeepSeek Harness: edit entries, export Word/Markdown/CSV/Excel, sync calendar and meetings, push to WeCom/Feishu/webhooks, and schedule daily reports.",
+      "desc_prev": "Daily report for DeepSeek Harness: sessions, turns, tool calls, changed files and commits, shown in a right-sidebar tab."
+    },
+    {
+      "full_name": "AIKitLLC/dsh-plugin-rul-sqlite",
+      "previous": "model",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness Cordis plugin for RUL-SQLite code graphs, semantic search, dependency blast-radius analysis and coding-task context.",
+      "desc_prev": "DeepSeek Harness (dsh) Cordis plugin for rul-sqlite (rulite-mcp) persistent codegraph, blast-radius & task context (95-99% token reduction)"
+    },
+    {
+      "full_name": "NateYip/dsh-acp-switch",
+      "previous": "agent",
+      "current": "notify",
+      "desc_now": "在 DeepSeek Harness 中连接和切换本机 ACP Agent",
+      "desc_prev": "在 DeepSeek Harness 中连接和切换本机 ACP Agent"
+    },
+    {
+      "full_name": "JIANKE467/dsh-mcp-approval-manager",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "针对DeepSeek Harness开发的带权限管理的MCP管理器插件",
+      "desc_prev": "MCP server manager with per-tool human approval for DeepSeek Harness: manage MCP servers and require a native permission prompt before each MCP tool call."
+    },
+    {
+      "full_name": "OpenVulcan/dsh-openvulcan",
+      "previous": "vision",
+      "current": "resource",
+      "desc_now": "A DeepSeek Harness (DSH) plugin for managing AI models and accounts across providers, with a signed model catalog, multimodal tools, context compaction, scoped environment variables, and Vulcan themes.",
+      "desc_prev": "DeepSeek Harness (DSH) 插件 • 多供应商与多账号管理、签名模型目录、多模态工具、上下文压缩、环境变量和 Vulcan 主题"
     }
   ]
 }
