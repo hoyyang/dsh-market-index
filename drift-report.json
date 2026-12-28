@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-27T21:46:51.496Z",
-  "count": 1,
+  "generated_at": "2026-12-28T01:52:42.867Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "BEIR-Lab/dsh-claude-style-workspace",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "DeepSeek Harness 的右侧栏，也可以顺手又好看的Claude 风格工作台。",
-      "desc_prev": "DeepSeek Harness 的右侧栏，也可以顺手又好看。Claude 风格工作台，由 BEIR-Lab 自己设计维护。"
+      "full_name": "erkanguven/dsh-session-wipe",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "DSH 0.4 session manager & permanent delete plugin: daily view, pins, tags, notes, native search, Markdown export & batch wipe",
+      "desc_prev": "DSH plugin: permanently delete sessions with preview, crash-safe quarantine and path-fenced cleanup"
+    },
+    {
+      "full_name": "miaoyuanxyz/dsh-myxyz",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "Daily wins for DeepSeek Harness: friendly sound cues, one-click Restart in the avatar menu, headless-first browser habits in the starter memory, memory that sticks (send 4), a first-run letter, and a GitHub-only proxy on Windows.",
+      "desc_prev": null
     }
   ]
 }
