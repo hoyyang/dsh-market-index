@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T20:50:36.104Z",
+  "generated_at": "2026-12-30T01:48:04.785Z",
   "count": 3093,
   "entries": {
     "01men/CDPP": {
@@ -11135,10 +11135,6 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market."
     },
-    "unseentinwill-lab/dsh-skillmaket": {
-      "kind": "market",
-      "reason": "Skill marketplace plugin aggregating SkillPie and Skillhub skills; the market cannot include another market"
-    },
     "unStone/dsh-xray": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
@@ -11182,10 +11178,6 @@
     "vonweller/dsh-skillhub": {
       "kind": "market",
       "reason": "A skill market/store browsing the skillhub.cn catalog — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
-    "vostride/agent-qa": {
-      "kind": "leaderboard",
-      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 833 星通用 QA 产品（CLI/面板/MCP）附 Agent Skills 标准 SKILL.md 组，DSH 经技能标准可装"
     },
     "vritser/dsh-emacs": {
       "kind": "market",
@@ -11894,6 +11886,14 @@
     "zz12hui/dsh-radar": {
       "kind": "market",
       "reason": "A plugin/skill directory and navigation center inside DSH — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "unseentinwill-lab/dsh-skillmarket": {
+      "kind": "market",
+      "reason": "Skill marketplace plugin aggregating SkillPie and Skillhub skills; the market cannot include another market"
+    },
+    "vostride/vostride": {
+      "kind": "leaderboard",
+      "reason": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 833 星通用 QA 产品（CLI/面板/MCP）附 Agent Skills 标准 SKILL.md 组，DSH 经技能标准可装"
     },
     "0Ra1n416/DSH-GUI": {
       "kind": "market",

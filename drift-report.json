@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T20:50:34.292Z",
+  "generated_at": "2026-12-30T01:48:02.861Z",
   "count": 2,
   "items": [
     {
-      "full_name": "Vikrant-Aleph/DSH-FortisLoop",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。 | FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.",
-      "desc_prev": "为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。 | FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop."
+      "full_name": "deemo0666/pallas-phone-control",
+      "previous": "vision",
+      "current": "agent",
+      "desc_now": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, pre-tap pixel verification.",
+      "desc_prev": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, OCR, and pre-tap pixel verification."
     },
     {
-      "full_name": "Ck-epsilon/aura-folio",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "Folio Desktop — 官方 DeepSeek Harness（DSH）的 Windows 桌面入口与官方插件增强",
-      "desc_prev": "AuraFolio — DSH (DeepSeek Harness) 的 Windows 桌面外壳：项目栈 / 回合折叠 / 工具卡 / 主题 + Electron 启动器（MIT，非官方）"
+      "full_name": "dengzhiheng666/dsh-data-studio",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 的原生数据工作室。 连接 Oracle、DuckDB、PostgreSQL、MySQL/MariaDB、SQL Server、Trino、SQLite、Access、Parquet 与 CSV/Excel/JSON 文件；用带 schema 感知补全的 SQL 编辑器写查询，默认只读、逐项审阅 AI 修改，再把结果做成透视表、20 种图表、仪表板、可导出报告，并用带引用的知识库沉淀依据——全程不离开对话。",
+      "desc_prev": "Native Data Studio for DeepSeek Harness — SQL, pivots, 20 chart types, dashboards, reports, automation, agent tools and a bilingual guided tour."
     }
   ]
 }
