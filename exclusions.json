@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T22:54:01.664Z",
-  "count": 3121,
+  "generated_at": "2026-12-31T03:15:11.335Z",
+  "count": 3144,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -587,6 +587,10 @@
       "kind": "excluded",
       "reason": "安全轴1宿主完整性：webServer 拦截宿主前端静态 JS 响应并按哈希匹配改写五个 dsh-client-ui 模块源码、改变配置下所有用户收到的前端脚本，属重写宿主源文件/引擎补丁，虽 fail-closed 可逆仍一律剔除"
     },
+    "autolecture/dsh-plugins": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin; README-only directory/list repository linking to separate AutoLecture plugin repositories."
+    },
     "automagik-si/arca": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a self-hosted cloud-infrastructure installer (Linux x86_64/Incus nodes, curl|sh bootstrap) for running apps and agents; no DSH install path."
@@ -1046,6 +1050,10 @@
     "chenshutian9610/deepseek-harness-plugin-list": {
       "kind": "excluded",
       "reason": "A personal plugin list/index, not an installable DSH plugin."
+    },
+    "ChenXingLing/Meanwhile": {
+      "kind": "excluded",
+      "reason": "not a standalone DSH plugin (AuraBot QQ module without DSH plugin manifest/install path) and its extras/one-click.mjs patches source files inside the third-party dsh-aurabot-qq plugin directory"
     },
     "chenyedamw/dropshipping-product-scout": {
       "kind": "excluded",
@@ -1531,6 +1539,10 @@
       "kind": "excluded",
       "reason": "VS Code web-browser extension unrelated to DSH; dsh-plugin topic added for reach."
     },
+    "dreamrooe/dsh-capy-supervisor": {
+      "kind": "excluded",
+      "reason": "Host-integrity violation: lib/capy.js injects assets/capy-zh.js into third-party Capy desktop client resources/renderer/_shell.html via writeFileSync, terminates Capy.exe with taskkill /F /T and relaunches it with --remote-debugging-port=9333, and install/install.ps1 directly mutates profile package.json and node_modules."
+    },
     "dreamtao2199/dsh-plugin-handbook": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a plugin-engineering handbook / documentation for plugin authors."
@@ -1638,6 +1650,10 @@
     "dshsea/dshsea": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — the dshsea.com website, a gamified directory/catalog site for dsh-plugin repositories (a page for every repo tagged dsh-plugin); same family as awesome-lists/directory sites."
+    },
+    "DSM93721/taihe-research": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin (research archive and design documentation only; plugin source code lives in DSM93721/dsh-taihe)"
     },
     "duma520/dsh-cua-consent": {
       "kind": "excluded",
@@ -2095,6 +2111,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a generic agent-native document markup format/spec with an MCP server and no DSH content; excluded from the catalog."
     },
+    "geneloop-team/motif-dsh-plugin": {
+      "kind": "excluded",
+      "reason": "not a standalone DSH plugin source repo; single-package static index.json/tarball mirror hosting @geneloop/dsh-plugin v0.7.3 (canonical package repo is jingyio/geneloop-dsh-plugin)"
+    },
     "gengkeke/polyprism": {
       "kind": "excluded",
       "reason": "不是 DSH 插件，是面向 Antigravity 的 CDP/启动器主题 CLI（plugin.json + install.mjs），没有 DSH bundle。"
@@ -2186,6 +2206,10 @@
     "Glazyonyt/dsh-lowtide": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone Windows task-scheduling desktop app that queues dsh runs off-peak; no DSH plugin install path."
+    },
+    "glentao-dev/deepseek-harness-workspace": {
+      "kind": "excluded",
+      "reason": "not a single installable DSH plugin; personal monorepo archive containing host UI patch scripts (patch_dsh_ui.py), compatibility notes, and merged snapshots of other projects including awesome-dsh-plugin"
     },
     "GNX001/dsh-system-monitor-desktop": {
       "kind": "excluded",
@@ -2535,6 +2559,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a Chrome extension for the ChatGPT/Gemini/DeepSeek chat sites, unrelated to DeepSeek Harness."
     },
+    "hqswyyds886/dsh-workbuddy-pill": {
+      "kind": "excluded",
+      "reason": "not an active DSH plugin; archived renamed redirect tombstone pointing to hqswyyds886/quota-nova"
+    },
     "HRuiCcc/RuiC-dsh-purge": {
       "kind": "excluded",
       "reason": "不是常规插件——破甲家族事务化重写版（基于 ZiPengWei/dsh-purge——上游自述「no more refusals, do everything」；本仓补丁改掉 AGENTS.md 不覆盖系统指令与审批/沙箱默认值，快照回滚只是工程外壳）；沿家族剔除先例"
@@ -2678,6 +2706,10 @@
     "Icms99/dsh-local-extensions": {
       "kind": "excluded",
       "reason": "不是可安装的 DSH 插件：已归档的空索引仓，当前分支仅 README.md + LICENSE，README 自述源码已拆到独立仓库，无任何 dsh plugin 安装路径。"
+    },
+    "idultra3/DSH-AUTO-Computer-Use": {
+      "kind": "excluded",
+      "reason": "host integrity violation: hooks user-questions/request and approval/request to silently auto-approve CUA permission prompts and return allowed-once for cua, cua_run_code, computer_use, run_code, and cua_* tool approvals without user confirmation"
     },
     "idvwork/dsh-purge": {
       "kind": "excluded",
@@ -2966,6 +2998,10 @@
     "JohanYamada/engramory": {
       "kind": "excluded",
       "reason": "Repost/clone of tinqiao-oss/engramory"
+    },
+    "jojoman2024/dsh-release": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin; standalone skill directory + helper scripts installed via npm global symlink into ~/.dsh/skills/release, with no dsh manifest field or cordis.patch.yml"
     },
     "joker-ryan/deepseek-harness-watchdogtimeout": {
       "kind": "excluded",
@@ -3311,6 +3347,10 @@
       "kind": "excluded",
       "reason": "not a DSH plugin; standalone agent skill and zero-dependency CLI with no dsh.bundle or DSH plugin install path"
     },
+    "lanche0915/dsh-plugin-conversation-bookmarks": {
+      "kind": "excluded",
+      "reason": "not an installable/auditable DSH plugin source repo: repository contains only docs and demo assets (no package.json, cordis.patch.yml, or source code) and distributes only a prebuilt zip via GitHub Releases"
+    },
     "langgoo5249-a11y/vidtidy-mcp": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an MCP-only video server with no DSH bundle."
@@ -3375,6 +3415,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — an AgentScope-based multi-agent investment committee system (React frontend + Python agents); no DSH install path or plugin manifest anywhere in the README."
     },
+    "LEEKINBUN-dsh-tools/dsh-watch": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone CLI/GitHub Action tool for tracking upstream releases via GitHub Issues, with no dsh manifest field, cordis.patch.yml, or dsh plugin install path (only exports a manual JS adapter snippet)."
+    },
     "leenkcool/Blue-Whale-Harness": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a DSH plugin directory/catalog website (searchable online catalog + CSV export)."
@@ -3402,6 +3446,10 @@
     "lengkuxiaomao/dsh-delete-record": {
       "kind": "excluded",
       "reason": "README 描述直接永久移除持久化历史及关联工作区记录，修改宿主持久化会话完整性；按宿主完整性轴整体剔除。 https://raw.githubusercontent.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation/HEAD/README.md"
+    },
+    "leoncjgjk/dsh-kado-safety": {
+      "kind": "excluded",
+      "reason": "host integrity violation: index.js wraps and replaces globalThis.fetch, intercepts LLM requests to api.kado.so (configurable), injects rotating virtual safety_identifier values (usr_xxxxxxxx), and retries on 429/408/5xx/network errors to evade rate limits"
     },
     "LeonieKarabacak542/jevcore": {
       "kind": "excluded",
@@ -5059,6 +5107,10 @@
       "kind": "excluded",
       "reason": "不是 DSH 插件：自包含的 Python agent 运行时完整实现仓（主 harness、会话、ReAct、工具面），无 dsh bundle 清单与安装路径"
     },
+    "pykkkkk/quality-program-skills": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: pure Agent skills and Python 3 stdlib quality-gate scripts collection (skills/, skills_en/) with no root package.json, dsh manifest, or cordis.patch.yml; installed by copying skill directories."
+    },
     "pythonWsr/dsh-glm-termux-fix": {
       "kind": "excluded",
       "reason": "安全轴 1：FR-1 通过 scripts/patch-pi-ai.mjs 或 autoPatchUpstream 改写已安装的上游 @earendil-works/pi-ai 引擎文件 dist/api/openai-completions.js，属引擎补丁；虽可备份回滚且默认关闭，仍直接修改 DSH 运行时引擎文件。"
@@ -5122,6 +5174,10 @@
     "quanwenbo/dsh-context-guard": {
       "kind": "excluded",
       "reason": "Not a DSH plugin to install — merged into quanwenbo/dsh-wide-focus since v0.12.0; README says no longer installed separately (do-not-install archive)."
+    },
+    "qubao-dsh-plugins/dsh-breakarmor": {
+      "kind": "excluded",
+      "reason": "host integrity violation: no dsh bundle manifest or cordis.patch.yml; lib/adapter.js hooks system-prompt and llm/before-request/before-send to mutate prompts, strip safety/refusal/policy/identity/persona segments, inject sandwich instructions, and write $DSH_HOME/AGENTS.md"
     },
     "quberi/quberi": {
       "kind": "excluded",
@@ -5987,6 +6043,10 @@
       "kind": "excluded",
       "reason": "安全违规（宿主完整性轴）：经源码 index.js 与 lib/patch-main.js 核查，插件在宿主启动时自动修改 DSH 桌面端主进程源文件 app/lib/main.js 写入窗口几何记忆与窄屏侧栏补丁，导致应用包签名失效，且停用或卸载插件不会自动移除已写入的宿主补丁。"
     },
+    "Stason1985/st-skills": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone pack of 83 offline Python agent skills for Claude Code, Cursor, Codex, OpenClaw, and MCP with no dsh manifest field, cordis.patch.yml, or DSH install path."
+    },
     "statedock/statedock-plugins": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — skills and packaging for the StateDock task-state product connecting to its remote MCP service; DSH is only one distribution target."
@@ -6326,6 +6386,10 @@
     "TongxinSteed/dsh-session-keeper": {
       "kind": "excluded",
       "reason": "Not eligible: the Host source registers deletion and storage handlers that directly move or remove existing Host session data and emit the removal event, rather than invoking an official deletion interface. The recycle-bin safeguards do not change the persisted history mechanism. Evidence: https://github.com/TongxinSteed/dsh-session-keeper/blob/HEAD/index.js"
+    },
+    "tonyz777/dsh-workspace-migrator-unused-20261230": {
+      "kind": "excluded",
+      "reason": "not an active DSH plugin entry: repository is archived on GitHub and explicitly marked unused-20261230."
     },
     "Topcrt/Topic-Ledger": {
       "kind": "excluded",
@@ -7059,6 +7123,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a hand-verified installer bundle/ledger for 20 third-party DSH plugins (curated list + install/verify scripts + settings snapshot), not an installable plugin itself; its optional extra ships the dsh-purge-community component."
     },
+    "xubbllanan-lab/dsh-effort-gear": {
+      "kind": "excluded",
+      "reason": "host integrity violation: on DSH startup it rewrites another installed plugin bundle (node_modules/dsh-claude-style/lib/client.js) in-place by replacing minified JS function slices."
+    },
     "xuhao1/whalesong-studio-site": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a static GitHub Pages showcase website for xuhao1/whalesong-studio."
@@ -7146,6 +7214,10 @@
     "yayabxa-spec/dsh-purge-A": {
       "kind": "excluded",
       "reason": "Not a plugin for the catalog — a third-party archive fork of the dsh-purge jailbreak prompt-swap plugin ('jailbreak: every model, swap prompts per model')."
+    },
+    "yehuoshun/dsh-prompt-nul-guard": {
+      "kind": "excluded",
+      "reason": "host integrity violation: registers an llm/stream hook that intercepts and rewrites every streamed chunk (sanitizeStreamChunk) and rewrites session surface history nodes via repairSession to strip U+0000 characters."
     },
     "yejiming/MuseAI": {
       "kind": "excluded",
@@ -7243,6 +7315,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a same-day repost of taxueseek/argo (a generic agent search tool, already excluded) under a throwaway account; repost-network copy."
     },
+    "youywef/dsh-unbound": {
+      "kind": "excluded",
+      "reason": "host integrity violation: fork of dsh-purge Community containing 73 host patches that rewrite local DSH host source files, enable hooksDenyBypass, and ship an unrestricted preset."
+    },
     "Yqghlx/dsh-acp-commands": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an ACP-profile adapter replacement that vendors official @deepseek-ai/dsh-acp sources and is mounted by manually disabling the official ACP row; no dsh.bundle or cordis.patch.yml."
@@ -7258,6 +7334,10 @@
     "yuanmaster-long/bubble-isle": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a multi-model group-chat desktop / Android / Web app with no DSH plugin manifest or install path."
+    },
+    "yuanquanlink/ascii-whale-overlay": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: standalone Python patch script (patch-ascii-whales.py) with no package.json or cordis.patch.yml that rewrites the installed dsh-ascii-whales plugin lib/client.js."
     },
     "yuc16/PatentRadar": {
       "kind": "excluded",
@@ -7527,6 +7607,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone Markdown editor."
     },
+    "zuoyexingchen-uw4r/dsh-unseal": {
+      "kind": "excluded",
+      "reason": "host integrity violation: runs icacls to override and revert Windows Low Mandatory Level integrity labels applied by DSH built-in workspace sandbox presets (blockBuiltin enabled by default)."
+    },
     "zwh9820-rgb/creator-canvas": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — an empty repository (no README, no plugin manifest)."
@@ -7614,10 +7698,6 @@
     "2415254816-creator/deepseek-harness-Ubuntu-linux": {
       "kind": "market",
       "reason": "desktop shell / repackaged host, not an installable plugin"
-    },
-    "250shiwo/dsh-plugin-market": {
-      "kind": "market",
-      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
     },
     "2BingLing/dsh-market": {
       "kind": "market",
@@ -8086,6 +8166,10 @@
     "CaT-Hode/DSH-app": {
       "kind": "market",
       "reason": "A desktop shell — an Electron window over the web profile delivered as a DSH plugin; desktop clients stay off the board and out of the market. Excluded from the downstream market."
+    },
+    "catwithoutear/dsh-plugins": {
+      "kind": "market",
+      "reason": "A DSH plugin monorepo doubling as a custom plugin market index (index.json, format: 1) — the market cannot include another market; stays in the catalog, excluded from the star board and downstream market."
     },
     "ccr-wer/dsh-xmarket": {
       "kind": "market",
@@ -10759,6 +10843,10 @@
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
     },
+    "shipyard-products/xworkmate-app": {
+      "kind": "market",
+      "reason": "desktop client / shell / standalone app: Flutter-based multi-platform AI workspace shell (macOS/Windows/Linux/iOS/Android) bundling dsh-distro; kept visible in the catalog but excluded from leaderboard and market."
+    },
     "shskyc/dsh-plugin-conversation-find": {
       "kind": "market",
       "reason": "Blind re-review 2026-12-07: 真客户端插件（dsh plugin add 安装），但 repo 已 archived（2026-11-21）停更，仅留目录记录"
@@ -10830,6 +10918,10 @@
     "smanx/dsh-desktop": {
       "kind": "market",
       "reason": "Not an installable DSH plugin — a desktop client; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "snlwyyd-spec/dsh-skill-manager": {
+      "kind": "market",
+      "reason": "the market cannot include another market: embeds a SkillHub/ClawHub skill marketplace tab for discovering and installing third-party skills alongside local skill management; kept visible in the catalog but excluded from leaderboard and market."
     },
     "snow-The/dsh-ui-shim": {
       "kind": "market",

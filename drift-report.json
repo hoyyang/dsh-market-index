@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30T22:53:59.441Z",
+  "generated_at": "2026-12-31T03:15:09.767Z",
   "count": 2,
   "items": [
     {
-      "full_name": "zeusxx/dsh-prompt-reader",
-      "previous": "coding",
-      "current": "document",
-      "desc_now": "Navigate sent prompts in DeepSeek Harness, copy exact Markdown and export tables for Excel. Edit and compare selected blocks with Composer Live. DSH 已发消息阅读器，按块复制、折叠、带回编辑和对比草稿。",
-      "desc_prev": "Prompt Reader · DSH Markdown reader for sent messages. Read tables and lists, check one prompt’s source and align a schedule in monospace. 已发消息排版，按条核对源码。"
+      "full_name": "mortvyyded/dsh-code-mentor",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Code Mentor for DeepSeek Harness: review code, preview fixes, audit projects and track learning progress. English, Russian and Chinese.",
+      "desc_prev": "Review code, preview fixes and audit selected files in DeepSeek Harness. English and Russian."
     },
     {
-      "full_name": "Stason1985/st-skills",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "83 offline agent skills + seo-audit-4 recipe: Python 3.12 stdlib only, no API keys, no network. Install: npx -y skills add Stason1985/st-skills",
-      "desc_prev": "21 русскоязычных AI-скиллов для агентов — установка одной командой: npx -y @szhmi/st-skills"
+      "full_name": "jia-silence/dsh-bots-chart",
+      "previous": "conversation",
+      "current": "memory",
+      "desc_now": "DSH plugin: multi-bot QQ bridge for desktop pets and isolated guest bots — real @ mentions in both directions, group context, 4h autonomous heartbeat, per-guest memory diary, proactive delivery receipts, and optional dsh-im mention compatibility.",
+      "desc_prev": "DSH plugin: QQ bot bridge for multi-bot chats, pet relay, proactive group messages with structured targets and real @ mentions, receipts, and mention safety."
     }
   ]
 }
