@@ -1,48 +1,90 @@
 {
-  "generated_at": "2027-01-01T06:11:20.129Z",
-  "count": 6,
+  "generated_at": "2027-01-01T18:23:24.103Z",
+  "count": 12,
   "items": [
     {
-      "full_name": "RayW999/dsh-my-prompt",
-      "previous": "resource",
+      "full_name": "unhuman1146/dsh-x",
+      "previous": "model",
       "current": "web-ui",
-      "desc_now": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based prompt packs, optimize prompts in the composer, and manage user/project AGENTS instructions with safe confirmed edits in a redesigned light/dark interface.",
-      "desc_prev": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based curated prompt packs (design, planning, code review and more), and optimize prompts in the composer."
+      "desc_now": "DeepSeek Harness 桌面端与 Web 端增强插件。在输入框里搜模型、拖动滑块调推理、开启 Ultra 多智能体协作或 ∞ 持续模式。用 Tab 采纳下一步建议，随时看上下文占用、Token 热力图和套餐余量。另含项目实践指南、UI Craft 和可选的 Dog 助手。",
+      "desc_prev": "DSH·X 为 DeepSeek Harness 整合模型选择、推理滑块、持续模式、Ultra 协作、个人资料与套餐额度环。"
     },
     {
-      "full_name": "xiaciyiding24/dsh-report-analyst",
-      "previous": "tool",
+      "full_name": "IIN-EC-Lab-of-BUPT/lab-study",
+      "previous": "conversation",
       "current": "coding",
-      "desc_now": "上市公司定期报告解读器插件｜按股票代码与报告期抓取财报，纵向与同业对比、五维评分，并导出六种格式的分析报告。Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats. DSH plugin · MIT.",
-      "desc_prev": "Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats."
+      "desc_now": "读懂 AI 写的代码：用 PageRank 找核心代码，用费曼学习法检验是否学懂，边开发边学习、准备项目面试。A codebase-learning plugin (skill + MCP server) for Claude Code, Codex, Antigravity and DeepSeek Harness.",
+      "desc_prev": "装进 Claude Code / Codex 的学习插件：先说、再讲、再检验，三档难度，跨会话掌握账本"
     },
     {
-      "full_name": "xiaciyiding24/dsh-heshen-chief-secretary",
-      "previous": "tool",
-      "current": "document",
-      "desc_now": "和珅 · 首席秘书与超级智囊插件｜起草公文、纪要与演示文稿，以 186 个纯标准库工具管理会议、台账、招投标、发票与团队任务。Drafts official documents, minutes and decks, and manages meetings, ledgers, tenders, invoices and team tasks through 186 stdlib-only tools. DSH plugin · MIT.",
-      "desc_prev": "Drafts official documents, minutes and decks, and manages meetings, ledgers, tenders, invoices and team tasks through 186 stdlib-only tools."
-    },
-    {
-      "full_name": "xiaciyiding24/dsh-npd-guardian",
-      "previous": "conversation",
+      "full_name": "Winnie-0721/dsh-dialogue-cleanup",
+      "previous": "other",
       "current": "tool",
-      "desc_now": "安澜 · NPD 应对与心理恢复插件｜识别聊天记录中的 15 种操控模式，四级风险分级，给出六部分应对方案、可直接发送的话术与三阶段恢复路线图。Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap. DSH plugin · MIT.",
-      "desc_prev": "Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap."
+      "desc_now": "DeepSeek Harness plugin: safely delete Web sessions through the official workspaceRegistry.deleteSession protocol - pinned/running guards, cascade preview, quick-clean presets, storage size view and audit log. Host + Web client in one package.",
+      "desc_prev": "DeepSeek Harness plugin: delete sessions from the running Web runtime — live store, workspace records, and on-disk artifacts. Host half + web client half in one package."
     },
     {
-      "full_name": "xiaciyiding24/dsh-mind-soothe",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "心理疏导陪伴师插件｜融合 CBT、正念、积极心理学与动机式访谈评估情绪，进行四阶段支持性对话并提供四级危机转介。Assesses emotional state with CBT, mindfulness, positive psychology and motivational interviewing, then runs a four-stage supportive conversation with four-tier crisis referral. DSH plugin · MIT.",
-      "desc_prev": "Assesses emotional state with CBT, mindfulness, positive psychology and motivational interviewing, then runs a four-stage supportive conversation with four-tier crisis referral."
+      "full_name": "yinhangfeng/dsh-lab",
+      "previous": "notify",
+      "current": "vision",
+      "desc_now": "Out-of-tree plugins for DeepSeek Harness (dsh): Dev Kit — a remote, cross-repo development toolkit with switchable task directories, session organization, handoff, outline, quick commands, mobile gestures and a node network (e.g. server DSH using computer use on local DSH); Preset Manager — sync presets from Git",
+      "desc_prev": "Out-of-tree plugins for DeepSeek Harness (dsh): Dev Kit — task directories, session organization, handoff, node network and mobile gestures; Preset Manager — sync presets from Git"
     },
     {
-      "full_name": "HuseyinKirbas/dsh-reverse-engineer",
+      "full_name": "wphhyan/dsh-autocomplete-desktop",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness（DSH）输入框灰字自动补全插件",
+      "desc_prev": "Codex-like composer autocomplete for DeepSeek Harness — gray-text next-message suggestion, Tab to draft, Esc to dismiss (fork of xKahnx/dsh-codex-like-composer-autocomplete)"
+    },
+    {
+      "full_name": "spinetFJ/dsh-qq-supervisor",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "面向 DeepSeek Harness（DSH）的 OneBot 11 QQ 总控插件：一个长期存在的总控会话，从 QQ 管理你的 DSH 会话。",
+      "desc_prev": "OneBot 11 QQ supervisor for DeepSeek Harness: one persistent control session that manages DSH sessions from QQ."
+    },
+    {
+      "full_name": "dinhdev666/dsh-taste",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness plugin bundling taste-skill, ui-ux-pro-max-skill and unslop: ten design, UI/UX and copywriting skills with native search, browser review, copy/motion lint, finish-gate and unslop capture/story tools.",
+      "desc_prev": "DSH Taste is a DeepSeek Harness plugin for the taste-skill design skill: the vendored skill and its checkers ship inside the package, Plugin Manager metadata covers every DSH language, and the project's own features grow beside the port."
+    },
+    {
+      "full_name": "SiMindLabs/SiEvol",
       "previous": "tool",
-      "current": "memory",
-      "desc_now": "Layered reverse-engineering workbench for DeepSeek Harness: triage, ILSpy/Ghidra, Unreal SDK explorer, AOB search, live memory scan (svchost handle-holder for protected games), Frida scripts, ASAR/archives, binary diff, HTTP proxy, playbooks + website mirror/audit/fix.",
-      "desc_prev": "Reverse-engineering workbench for DeepSeek Harness: PE/.NET surveys, strings, ILSpy C# project decompilation, Ghidra headless decompilation, Cheat Engine Lua scripts, one-call analysis reports, and rebuild comparison."
+      "current": "agent",
+      "desc_now": "A self-evolution framework for AI agents that turns execution traces into learning signals.",
+      "desc_prev": "Turn agent execution traces into reviewable decisions and supervised fine-tuning data for tool calls."
+    },
+    {
+      "full_name": "aivu501/dsh-session-archive",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 会话归档管理插件：自动归档、恢复、搜索与带保护的永久删除（Session archive management plugin for DeepSeek Harness）",
+      "desc_prev": "Session archive management plugin for DeepSeek Harness"
+    },
+    {
+      "full_name": "Turroise/dsh-agent-factory",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "[FG-002: D-Mail Bridge (name subject to change)] Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness",
+      "desc_prev": "Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness"
+    },
+    {
+      "full_name": "gujun720/dsh-task-bench",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "Task Bench and Task Board for DeepSeek Harness: session attention, projects, tasks, and linked sessions.",
+      "desc_prev": "Task Bench (任务中心): a panel for DeepSeek Harness with running tasks, items waiting for you, and unread completions."
+    },
+    {
+      "full_name": "vrvtvy/dsh-workspace-file-references",
+      "previous": "resource",
+      "current": "tool",
+      "desc_now": "List files and folders from every directory of a DSH workspace environment in the @ mention menu.",
+      "desc_prev": "在对话框输入 @ 引用文件时，同时列出会话工作区环境中所有目录的文件和文件夹，而不只是主工作目录。"
     }
   ]
 }
