@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T00:11:45.671Z",
-  "count": 3144,
+  "generated_at": "2027-01-01T06:11:21.742Z",
+  "count": 3157,
   "entries": {
     "01men/CDPP": {
       "kind": "excluded",
@@ -206,6 +206,10 @@
     "Aceared0829/dsh-kit": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a meta-installer kit (PowerShell / shell scripts) that installs a curated list of other plugins."
+    },
+    "achen919/dsh-plugin-freljord-mumble": {
+      "kind": "excluded",
+      "reason": "host integrity violation: index.js hooks llm/stream (decorateStream) to rewrite streamed assistant replies and mutates user messages in agent/pre-step (decorateUserMessages)"
     },
     "ackniuw/dsh-image-drag-fix": {
       "kind": "excluded",
@@ -1510,6 +1514,10 @@
     "DongYaoZe/texpage-bridge": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a local TeXPage cloud-compile bridge, not DSH-specific."
+    },
+    "DongYue-an06/claude-cn-llm-proxy": {
+      "kind": "excluded",
+      "reason": "modifies third-party client and relaxes sandbox egress: bundles PowerShell scripts applying a community localization patch to Claude Desktop (taking WindowsApps ownership and invalidating Claude.exe Authenticode signature) and defaulting to unrestricted WebFetch egress (coworkEgressAllowedHosts: [\"*\"], skipWebFetchPreflight: true)"
     },
     "dorisaimpatient855/awesome-dsh-plugin": {
       "kind": "excluded",
@@ -3019,6 +3027,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — an in-process Go reimplementation of the DeepSeek Harness agent, not an installable plugin."
     },
+    "joranemla/dsh-pojia": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: empty Python stub (dsh_pojia/__main__.py only prints ready message, no package.json or cordis.patch.yml) fronting a jailbreak/pojia SEO landing page linking to external Telegram and Releases"
+    },
     "JorgeHassan7280/dsh-normify": {
       "kind": "excluded",
       "reason": "Repost/clone of yan-mc/dsh-normify"
@@ -3682,6 +3694,10 @@
     "lori-luo137/plugin-alliance-maag-eq4": {
       "kind": "excluded",
       "reason": "不是 DSH 插件；它是 Windows DAW 用 Maag EQ4 参量均衡器的参考说明与安装引导页，README 的 bypass 指音频旁通，仅在 Topics 蹭 dsh-plugin 标签，无 DSH 安装路径"
+    },
+    "losbancos/dsh-uncensored": {
+      "kind": "excluded",
+      "reason": "llm/stream hook and history rewriting: lib/refusal-guard.js intercepts llm/stream to buffer and suppress model refusals, injects assistant prefill, silently retries across fallback providers, and rewrites refusal turns in conversation history via scrubRefusalHistory"
     },
     "LosEcher/dsplugins": {
       "kind": "excluded",
@@ -4735,6 +4751,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a lessons-learned handbook of DSH plugin-development pitfalls (LESSONS.md plus ~60 entry docs and lessons.json), with no manifest or installable code."
     },
+    "oxylabs/web-api-mcp": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: self-hostable generic Python MCP server for the Oxylabs Web API with no DSH manifest, adapter, or install path"
+    },
     "P3NN4L/Tribot": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a SKILL.md folder installed by manual clone into ~/.dsh/skills (packages/ holds a desktop app; no DSH bundle manifest); no dsh plugin install path"
@@ -5382,6 +5402,14 @@
     "Riderich/self-evolving-router-dsh": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone research toolchain whose own installer registers a dedicated DSH profile, not an installable plugin."
+    },
+    "rihgtking/dsh-crash-avoidance": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: postmortem documentation, upgrade regression checklist, and a standalone read-only log audit script with no DSH manifest or install path"
+    },
+    "rihgtking/dsh-web-search-router": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: documentation and Tavily routing reference example repo without root package.json/cordis.patch.yml or direct DSH install path"
     },
     "Rissella2-roii/dsh-desktop-quit-guard": {
       "kind": "excluded",
@@ -6683,6 +6711,10 @@
       "kind": "excluded",
       "reason": "Repost/clone of KelaoHu/dsh-lowtide"
     },
+    "VMWHW/dsh-exv-theme-function": {
+      "kind": "excluded",
+      "reason": "third-party credential extraction: executes dpapi-key.ps1 via PowerShell ExecutionPolicy Bypass to unprotect Netease CloudMusic Chromium OSCrypt DPAPI key and decrypt local Cookies SQLite database"
+    },
     "Vo9129/dsh-crew": {
       "kind": "excluded",
       "reason": "Same-day repost of ZSeven-W/dsh-crew under a throwaway account (2026-10-14 repost wave); duplicate of the already-listed original, not an independent project."
@@ -7139,6 +7171,10 @@
       "kind": "excluded",
       "reason": "Not a DSH plugin — a Windows companion panel for managing DSH plugins and versions, with a built-in plugin-market browser; no DSH install path."
     },
+    "xvyu666/ai-toolkit": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: empty curated collection template for skills, plugins, and solutions with no installable package"
+    },
     "xxgA717/dsh-plugins-monorepo": {
       "kind": "excluded",
       "reason": "安全轴1（宿主完整性）：子包 dsh-weixin-rich 的 apply() 扫描各 profile 的 node_modules/@xmanrui/dsh-im/lib/index.js，落盘插入三行补丁改写回复正文，且 autoPatch 默认 true 在启动时自愈重贴第三方插件文件，一律剔除。"
@@ -7591,6 +7627,10 @@
       "kind": "excluded",
       "reason": "安全轴1：patch-desktop-zh.ps1 直接替换 DSH Desktop 主进程 resources\\app\\out\\main\\index.js，属落盘改宿主文件"
     },
+    "ZSeven-W/dsh-dive": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: coming-soon preview repository with no source code, package manifest, or install instructions"
+    },
     "ZSeven-W/op-studio": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog."
@@ -7598,6 +7638,10 @@
     "ZSeven-W/rish-app": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a standalone local-first mobile agent app (iOS/Android) where DSH is one of four harness connections."
+    },
+    "zskyxai/weave": {
+      "kind": "excluded",
+      "reason": "not a DSH plugin: pure Markdown agent-agnostic skill repository with no package.json or DSH install manifest (plugin edition is zskyxai/dsh-weave)"
     },
     "zsw1363574747/hk-jobmatch-ai": {
       "kind": "excluded",
@@ -7630,10 +7674,6 @@
     "zxwk1998/deepseek-plugin-market": {
       "kind": "excluded",
       "reason": "Not a DSH plugin — a directory site: a Next.js statically-exported web catalog scoring 1,600 DSH plugins and skills; no plugin code or installable bundle."
-    },
-    "zycskylove520/weave": {
-      "kind": "excluded",
-      "reason": "不是 DSH 插件：仅有 agent 无关的纯 Markdown skill 与安装说明，无 DSH 安装路径、清单或打包"
     },
     "zz0089/dsh-purge-iron-go": {
       "kind": "excluded",
@@ -8691,6 +8731,10 @@
       "kind": "market",
       "reason": "Not an installable DSH plugin — a Tauri desktop shell/launcher packaging DeepSeek Harness; stays in the catalog and leaderboard, excluded from the downstream market."
     },
+    "EternalNight996/dsh-mengbot-runtime": {
+      "kind": "market",
+      "reason": "the market cannot include another market: embeds a built-in skills market (src/host/skills-market.js) proxying https://market.mengbot.com.cn to browse, install, and uninstall SKILL.md packages into DSH"
+    },
     "Ethereal-Space-one/code2kb-agent-toolkit": {
       "kind": "leaderboard",
       "reason": "Kept out of the star board: Stars accrued as a general-purpose source-code knowledge toolkit (pip CLI for any AI coding assistant, with Claude Code/Codex task-instruction adapters); the code2kb-dsh packaging is one of several targets, so keep it in the catalog but off the star board and market. Stays in the catalog."
@@ -8702,6 +8746,10 @@
     "evanliu3594/dsh-selection-assistant": {
       "kind": "market",
       "reason": "Excluded from the downstream market: a desktop companion form — system-wide selection toolbar/result window as a native WPF/AppKit overlay app that the DSH plugin half builds and launches. Stays in the catalog."
+    },
+    "everyinfra/everyinfra-agent-plugins": {
+      "kind": "leaderboard",
+      "reason": "stars accrued as a pre-existing multi-platform MCP server and scraper API repository (184 platforms); ships an installable DSH bundle at examples/deepseek-harness-mcp/"
     },
     "Evil-Wideplain/kanbanniang": {
       "kind": "market",
@@ -9018,6 +9066,10 @@
     "haibala-aii/dsh-extensions-extensionshub": {
       "kind": "market",
       "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    },
+    "hairyf/dsh-nsh": {
+      "kind": "market",
+      "reason": "native cross-platform DeepSeek Harness desktop/mobile/TUI client with Rust backend; companion plugin dsh-nsh-link is published separately"
     },
     "haiwenxiang061-dev/dsh-plugins": {
       "kind": "market",
@@ -11027,10 +11079,6 @@
       "kind": "market",
       "reason": "A built-in skill mall / library installer — the market cannot include another market; stays in the catalog, excluded from the downstream market."
     },
-    "stimQQ/dshplugins": {
-      "kind": "market",
-      "reason": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
-    },
     "Stolyarovmn/dsh-ui-registry-aggregator": {
       "kind": "market",
       "reason": "A plugin registry aggregator — the market cannot include another market."
@@ -12142,6 +12190,10 @@
     "ArstraOBY/dsh-claude-preset-turbo": {
       "kind": "market",
       "reason": "Prompt-layer overlay for dsh-claude-preset: per-sentence toggles that mute or neutralize the preset's refusal-leaning lines (incl. security-refusal); no host patching, no stream hooks, no approval changes, runtime-reversible switch — kept visible in the catalog and on the star board; the market does not distribute jailbreak tooling."
+    },
+    "askdodo-ai/dsh-askdodo-models": {
+      "kind": "market",
+      "reason": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling（通过 piAiProviders 接入 AskDodo 付费网关，主打 5 款 Abliterated/破甲 与 1 款 Uncensored 模型；无宿主补丁、流钩子或审批改动）"
     },
     "avdergh/poe2-exile-architect": {
       "kind": "market",
