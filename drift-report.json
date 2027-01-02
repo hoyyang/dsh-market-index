@@ -1,13 +1,41 @@
 {
-  "generated_at": "2027-01-01T22:00:12.542Z",
-  "count": 1,
+  "generated_at": "2027-01-02T09:37:03.509Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "OUMPi/Alog",
-      "previous": "conversation",
+      "full_name": "mohammadatiq472-source/dsh-tripo-connector",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "DSH Tripo Connector / Avatar Studio v2.0 — Trilingual (EN/中文/日本語) pure-Rust toolchain: Tripo Studio OAuth 2.1 & MCP stdio, H3.5 50k-80k pipeline, VRM 1.0 millisecond 4-gate QA, Blender 5.2 workers & Rust WASM WebGL2 3D IDE.",
+      "desc_prev": "Connect Tripo Studio's remote MCP server to DSH (MCP, not the Tripo API): on-demand mcp__tripo__* tools, proxy & 401 retry, and lazy AI sign-in on your Studio subscription."
+    },
+    {
+      "full_name": "JIANKE467/dsh-mcp-approval-manager",
+      "previous": "coding",
       "current": "tool",
-      "desc_now": "Turn long AI chats into a living project blueprint.",
-      "desc_prev": "Turn long AI chats into a living project blueprint."
+      "desc_now": "DeepSeek Harness 的 MCP 管理器，支持 MCP权限管理与逐工具审批。按工具选择直接使用或每次询问，批量设置权限，为新工具指定默认规则。支持 OAuth 登录和本地调用记录。",
+      "desc_prev": "针对DeepSeek Harness开发的带权限管理的MCP管理器插件"
+    },
+    {
+      "full_name": "wdwy045131451/dsh-plugin-bun",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "Bun 运行时插件：装上即自动安装，有新版一键升级 | Bun runtime plugin: installs Bun automatically, one-tap upgrade when an update exists (dsh-go & DSH web/desktop)",
+      "desc_prev": "Bun 运行时插件：装上即自动安装 Bun，手机端有状态条与面板、网页端有输入框胶囊；界面只显示版本，平时只有「检查更新」，查到有新版才出现一键升级 | Bun runtime for dsh-go & DSH web/desktop: installs Bun automatically; shows the current version and offers a one-tap upgrade when an update exists"
+    },
+    {
+      "full_name": "Ck-epsilon/aura-folio",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Folio Desktop: an unofficial Windows desktop app and 14-plugin bundle for DeepSeek Harness (DSH) — frameless window, tray, phone remote, manual signed updates, Constructivist theme and more.",
+      "desc_prev": "Folio Desktop — 官方 DeepSeek Harness（DSH）的 Windows 桌面入口与官方插件增强"
+    },
+    {
+      "full_name": "fenix19830717a-sudo/methodology-pack",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "dsh-methodology：可验证推理与自主闭环的 DSH 方法论引擎 · 契约/图谱与证据/引擎核验/验收台账/策略门 · DSH plugin",
+      "desc_prev": "DeepSeek Harness 认知方法插件 · 可叠加预设、任务图谱、前提审计、反例传播与证据验证 | DSH plugin"
     }
   ]
 }
